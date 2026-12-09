@@ -1,0 +1,61 @@
+{
+  "accuracy": {
+    "gnn": 0.9296875,
+    "pdb": 0.79296875,
+    "rewired_mean": 0.020399305555555556,
+    "gnn_perimeter3": 0.953125,
+    "pdb_perimeter3": 0.8971354166666666,
+    "gnn_source3": 0.10416666666666667,
+    "linear_lookahead": 0.8522135416666666
+  },
+  "paired": {
+    "pdb": {
+      "difference": 0.13671875,
+      "ci95": [
+        0.10807291666666667,
+        0.16666666666666666
+      ]
+    },
+    "rewired_mean": {
+      "difference": 0.9092881944444443,
+      "ci95": [
+        0.8906141493055556,
+        0.927517361111111
+      ]
+    },
+    "gnn_source3": {
+      "difference": 0.8255208333333334,
+      "ci95": [
+        0.796875,
+        0.8528645833333334
+      ]
+    },
+    "linear_lookahead": {
+      "difference": 0.07747395833333333,
+      "ci95": [
+        0.053385416666666664,
+        0.1015625
+      ]
+    }
+  },
+  "perimeter3_contrast": {
+    "difference": 0.055989583333333336,
+    "ci95": [
+      0.036458333333333336,
+      0.07682291666666667
+    ]
+  },
+  "by_classical_tie": {
+    "True": {
+      "count": 33,
+      "gnn": 0.8787878787878788,
+      "classical": 0.6363636363636364
+    },
+    "False": {
+      "count": 735,
+      "gnn": 0.9319727891156463,
+      "classical": 0.8
+    }
+  },
+  "method": "A depth-three goal table plus the full radius-two graph gives exact first actions for every state at true distance <=5. At true distance 6 it has no entries in the query neighborhood, so the prespecified PDB or GNN ranks the first move."
+}

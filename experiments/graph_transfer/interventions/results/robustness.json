@@ -1,0 +1,225 @@
+{
+  "dimensions": {
+    "3": {
+      "aggregated": {
+        "grid_fraction": 0.578125,
+        "rewired_fraction": 0.5179036458333333,
+        "paired_gain": 0.06022135416666667,
+        "ci95": [
+          0.03287760416666668,
+          0.091796875
+        ]
+      },
+      "per_seed": {
+        "0": {
+          "grid_fraction": 0.5546875,
+          "rewired_fraction": 0.50390625,
+          "paired_gain": 0.05078125,
+          "ci95": [
+            0.015625,
+            0.087890625
+          ],
+          "grid_count": 71,
+          "rewired_counts": [
+            64,
+            65,
+            64,
+            62,
+            68,
+            64,
+            65,
+            64
+          ]
+        },
+        "1": {
+          "grid_fraction": 0.5703125,
+          "rewired_fraction": 0.529296875,
+          "paired_gain": 0.041015625,
+          "ci95": [
+            0.0029296875,
+            0.0830078125
+          ],
+          "grid_count": 73,
+          "rewired_counts": [
+            70,
+            66,
+            68,
+            68,
+            69,
+            68,
+            66,
+            67
+          ]
+        },
+        "2": {
+          "grid_fraction": 0.609375,
+          "rewired_fraction": 0.5205078125,
+          "paired_gain": 0.0888671875,
+          "ci95": [
+            0.044921875,
+            0.138671875
+          ],
+          "grid_count": 78,
+          "rewired_counts": [
+            67,
+            64,
+            67,
+            67,
+            66,
+            68,
+            67,
+            67
+          ]
+        }
+      }
+    },
+    "4": {
+      "aggregated": {
+        "grid_fraction": 0.5104166666666666,
+        "rewired_fraction": 0.4684244791666667,
+        "paired_gain": 0.0419921875,
+        "ci95": [
+          0.01985677083333334,
+          0.06510416666666667
+        ]
+      },
+      "per_seed": {
+        "0": {
+          "grid_fraction": 0.453125,
+          "rewired_fraction": 0.4453125,
+          "paired_gain": 0.0078125,
+          "ci95": [
+            -0.01171875,
+            0.0302734375
+          ],
+          "grid_count": 58,
+          "rewired_counts": [
+            57,
+            56,
+            57,
+            57,
+            59,
+            56,
+            57,
+            57
+          ]
+        },
+        "1": {
+          "grid_fraction": 0.5234375,
+          "rewired_fraction": 0.498046875,
+          "paired_gain": 0.025390625,
+          "ci95": [
+            -0.0068359375,
+            0.0615234375
+          ],
+          "grid_count": 67,
+          "rewired_counts": [
+            65,
+            61,
+            66,
+            64,
+            60,
+            64,
+            66,
+            64
+          ]
+        },
+        "2": {
+          "grid_fraction": 0.5546875,
+          "rewired_fraction": 0.4619140625,
+          "paired_gain": 0.0927734375,
+          "ci95": [
+            0.041015625,
+            0.14748535156249964
+          ],
+          "grid_count": 71,
+          "rewired_counts": [
+            56,
+            57,
+            61,
+            56,
+            60,
+            57,
+            62,
+            64
+          ]
+        }
+      }
+    },
+    "5": {
+      "aggregated": {
+        "grid_fraction": 0.453125,
+        "rewired_fraction": 0.43912760416666663,
+        "paired_gain": 0.013997395833333336,
+        "ci95": [
+          -0.008463541666666657,
+          0.03646647135416656
+        ]
+      },
+      "per_seed": {
+        "0": {
+          "grid_fraction": 0.484375,
+          "rewired_fraction": 0.484375,
+          "paired_gain": 0.0,
+          "ci95": [
+            -0.02734375,
+            0.025390625
+          ],
+          "grid_count": 62,
+          "rewired_counts": [
+            61,
+            64,
+            61,
+            62,
+            63,
+            61,
+            61,
+            63
+          ]
+        },
+        "1": {
+          "grid_fraction": 0.46875,
+          "rewired_fraction": 0.4423828125,
+          "paired_gain": 0.0263671875,
+          "ci95": [
+            0.0009765625,
+            0.0556640625
+          ],
+          "grid_count": 60,
+          "rewired_counts": [
+            55,
+            58,
+            59,
+            55,
+            58,
+            56,
+            57,
+            55
+          ]
+        },
+        "2": {
+          "grid_fraction": 0.40625,
+          "rewired_fraction": 0.390625,
+          "paired_gain": 0.015625,
+          "ci95": [
+            -0.0390625,
+            0.0712890625
+          ],
+          "grid_count": 52,
+          "rewired_counts": [
+            52,
+            49,
+            46,
+            46,
+            50,
+            52,
+            54,
+            51
+          ]
+        }
+      }
+    }
+  },
+  "additional_verified": 3832,
+  "additional_attempts": 8064
+}

@@ -1,0 +1,98 @@
+{
+  "test_seed": 4861934,
+  "bootstrap_seed": 182501,
+  "original_known_test_states": 384,
+  "original_training_hashes": 2046,
+  "saved_head_sha256": {
+    "readouts_5d.npz": "03d67046eee46376ed81de8e697864bbbc31254236454e37fd5c056de960093d",
+    "relation_readouts_5d_seed281.npz": "edcfdea81bbbaaf7692751b7d03b1f696c12d8e63303538bcb6535bcea653504",
+    "relation_readouts_5d_seed367.npz": "eca8ff7870f6a33a59f11a756b33962f22cbf6e56ad71efd616d008f25155401"
+  },
+  "protocol_sha256": "1f2f0b4e73f6c27f987768f67b1f16f53b3327fe2f043205ef7f64be8d216958",
+  "cases_sha256": "69b37979fc58f8e5d80973de34fe1637ce01647c3bbb1762e7a918d711481e03",
+  "counts": {
+    "source": [
+      80,
+      76
+    ],
+    "source_rewired": [
+      53,
+      53
+    ],
+    "random": [
+      53,
+      63
+    ],
+    "random_rewired": [
+      48,
+      50
+    ],
+    "source_cycled": [
+      67,
+      73
+    ],
+    "random_cycled": [
+      57,
+      62
+    ]
+  },
+  "paired": {
+    "topology_interaction": {
+      "estimate": 0.125,
+      "ci95": [
+        0.05078125,
+        0.19921875
+      ],
+      "ci97_5": [
+        0.0390625,
+        0.2109375
+      ]
+    },
+    "operator_cycle_interaction": {
+      "estimate": 0.07421875,
+      "ci95": [
+        0.0,
+        0.15234375
+      ],
+      "ci97_5": [
+        -0.01171875,
+        0.16015625
+      ]
+    },
+    "source_minus_source_rewired": {
+      "estimate": 0.1953125,
+      "ci95": [
+        0.125,
+        0.265625
+      ],
+      "ci97_5": [
+        0.1171875,
+        0.27734375
+      ]
+    },
+    "source_minus_random": {
+      "estimate": 0.15625,
+      "ci95": [
+        0.09765625,
+        0.21875
+      ],
+      "ci97_5": [
+        0.08984375,
+        0.2265625
+      ]
+    },
+    "source_minus_source_cycled": {
+      "estimate": 0.0625,
+      "ci95": [
+        0.00390625,
+        0.12109375
+      ],
+      "ci97_5": [
+        -0.00390625,
+        0.1328125
+      ]
+    }
+  },
+  "complete": 735,
+  "trials": 1536
+}

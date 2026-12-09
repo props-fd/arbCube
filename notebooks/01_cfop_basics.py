@@ -13,7 +13,11 @@ def _():
     from matplotlib.ticker import MaxNLocator
     import pandas as pd
 
-    from arbcube.bpe import bpe_move_block_lengths, bpe_solution_length_curve
+    from arbcube.bpe import (
+        bpe_move_block_lengths,
+        bpe_solution_length_curve,
+        learn_move_bpe,
+    )
     from arbcube.data import load_solutions
 
     return (
@@ -21,6 +25,7 @@ def _():
         MaxNLocator,
         bpe_move_block_lengths,
         bpe_solution_length_curve,
+        learn_move_bpe,
         load_solutions,
         mo,
         pd,
@@ -168,6 +173,50 @@ def _(MaxNLocator, mo, move_block_lengths, plt):
     )
     _ax.xaxis.set_major_locator(MaxNLocator(integer=True))
     _ax.yaxis.set_major_locator(MaxNLocator(integer=True))
+    _fig.tight_layout()
+    plt.close(_fig)
+    _fig
+    return
+
+
+@app.cell
+def _(mo):
+    mo.md("""
+    ### Sequence length ordered by frequency
+
+    Each bar is a learned move block containing two or more moves. The most
+    frequently used block is on the left; bar height is its length in moves.
+    Frequency counts uses in the final BPE segmentation of the loaded solutions.
+    The merge slider above selects the move library for this plot too.
+    """)
+    return
+
+
+@app.cell
+def _(bpe_merges, learn_move_bpe, solutions):
+    ranked_move_blocks = learn_move_bpe(
+        solutions.solution, num_merges=bpe_merges.value,
+    ).sort_values(
+        ["BPE uses", "Occurrences", "Sequence"],
+        ascending=[False, False, True], ignore_index=True,
+    )
+    return (ranked_move_blocks,)
+
+
+@app.cell
+def _(MaxNLocator, mo, plt, ranked_move_blocks):
+    mo.stop(ranked_move_blocks.empty, mo.md("No multi-move blocks were learned at this merge budget."))
+    _ranks = range(1, len(ranked_move_blocks) + 1)
+    _fig, _ax = plt.subplots(figsize=(10, 3.5))
+    _ax.bar(_ranks, ranked_move_blocks.Moves, color="#2563eb", width=0.9)
+    _ax.set(
+        title="Learned move block length by frequency rank",
+        xlabel="Frequency rank (most frequent first)", ylabel="Moves per block",
+        xlim=(0.5, len(ranked_move_blocks) + 0.5), ylim=(0, None),
+    )
+    _ax.xaxis.set_major_locator(MaxNLocator(integer=True))
+    _ax.yaxis.set_major_locator(MaxNLocator(integer=True))
+    _ax.grid(axis="y", alpha=0.2)
     _fig.tight_layout()
     plt.close(_fig)
     _fig

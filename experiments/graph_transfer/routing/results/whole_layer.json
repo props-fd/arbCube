@@ -1,0 +1,229 @@
+{
+  "training": {
+    "learned_0": {
+      "test_nll": 0.0021688404958695173,
+      "spectator_coefficient": -1.0732383728027344
+    },
+    "plane_only_0": {
+      "test_nll": 0.0016223499551415443,
+      "spectator_coefficient": 0.0
+    },
+    "learned_1": {
+      "test_nll": 0.001875707763247192,
+      "spectator_coefficient": -1.1416423320770264
+    },
+    "plane_only_1": {
+      "test_nll": 0.00133950961753726,
+      "spectator_coefficient": 0.0
+    },
+    "learned_2": {
+      "test_nll": 0.0021823544520884752,
+      "spectator_coefficient": -1.1953563690185547
+    },
+    "plane_only_2": {
+      "test_nll": 0.0013619086239486933,
+      "spectator_coefficient": 0.0
+    }
+  },
+  "edges": {
+    "3": {
+      "learned_0": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "plane_only_0": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "disabled_0": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "learned_1": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "plane_only_1": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "disabled_1": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "learned_2": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "plane_only_2": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "disabled_2": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      }
+    },
+    "4": {
+      "learned_0": {
+        "active_correct": 3888,
+        "active_total": 3888,
+        "exact_actions": 48,
+        "actions": 48,
+        "bijective_actions": 48
+      },
+      "plane_only_0": {
+        "active_correct": 1008,
+        "active_total": 3888,
+        "exact_actions": 0,
+        "actions": 48,
+        "bijective_actions": 0
+      },
+      "disabled_0": {
+        "active_correct": 1008,
+        "active_total": 3888,
+        "exact_actions": 0,
+        "actions": 48,
+        "bijective_actions": 0
+      },
+      "learned_1": {
+        "active_correct": 3888,
+        "active_total": 3888,
+        "exact_actions": 48,
+        "actions": 48,
+        "bijective_actions": 48
+      },
+      "plane_only_1": {
+        "active_correct": 1008,
+        "active_total": 3888,
+        "exact_actions": 0,
+        "actions": 48,
+        "bijective_actions": 0
+      },
+      "disabled_1": {
+        "active_correct": 1008,
+        "active_total": 3888,
+        "exact_actions": 0,
+        "actions": 48,
+        "bijective_actions": 0
+      },
+      "learned_2": {
+        "active_correct": 3888,
+        "active_total": 3888,
+        "exact_actions": 48,
+        "actions": 48,
+        "bijective_actions": 48
+      },
+      "plane_only_2": {
+        "active_correct": 1008,
+        "active_total": 3888,
+        "exact_actions": 0,
+        "actions": 48,
+        "bijective_actions": 0
+      },
+      "disabled_2": {
+        "active_correct": 1008,
+        "active_total": 3888,
+        "exact_actions": 0,
+        "actions": 48,
+        "bijective_actions": 0
+      }
+    },
+    "5": {
+      "learned_0": {
+        "active_correct": 35640,
+        "active_total": 35640,
+        "exact_actions": 120,
+        "actions": 120,
+        "bijective_actions": 120
+      },
+      "plane_only_0": {
+        "active_correct": 2520,
+        "active_total": 35640,
+        "exact_actions": 0,
+        "actions": 120,
+        "bijective_actions": 0
+      },
+      "disabled_0": {
+        "active_correct": 2520,
+        "active_total": 35640,
+        "exact_actions": 0,
+        "actions": 120,
+        "bijective_actions": 0
+      },
+      "learned_1": {
+        "active_correct": 35640,
+        "active_total": 35640,
+        "exact_actions": 120,
+        "actions": 120,
+        "bijective_actions": 120
+      },
+      "plane_only_1": {
+        "active_correct": 2520,
+        "active_total": 35640,
+        "exact_actions": 0,
+        "actions": 120,
+        "bijective_actions": 0
+      },
+      "disabled_1": {
+        "active_correct": 2520,
+        "active_total": 35640,
+        "exact_actions": 0,
+        "actions": 120,
+        "bijective_actions": 0
+      },
+      "learned_2": {
+        "active_correct": 35640,
+        "active_total": 35640,
+        "exact_actions": 120,
+        "actions": 120,
+        "bijective_actions": 120
+      },
+      "plane_only_2": {
+        "active_correct": 2520,
+        "active_total": 35640,
+        "exact_actions": 0,
+        "actions": 120,
+        "bijective_actions": 0
+      },
+      "disabled_2": {
+        "active_correct": 2520,
+        "active_total": 35640,
+        "exact_actions": 0,
+        "actions": 120,
+        "bijective_actions": 0
+      }
+    }
+  },
+  "solves": {
+    "4": 91,
+    "5": 103
+  }
+}

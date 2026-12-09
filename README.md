@@ -248,6 +248,8 @@ quantile bands. It starts at the unmerged baseline and follows the selected
 merge budget. These lengths measure compression on the loaded training corpus,
 not held-out performance. A histogram below shows moves per block for the
 selected move library, counting each distinct block once, including single moves.
+A further plot orders learned multi-move blocks from most to least frequently
+used in the final BPE segmentation, with bar heights showing moves per block.
 
 ## Managing dependencies
 

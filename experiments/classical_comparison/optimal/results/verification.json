@@ -1,0 +1,37 @@
+{
+  "compact_paths.jsonl": {
+    "starts": 1024,
+    "shortest_full_paths": 5120,
+    "unique_to_study": 1024
+  },
+  "confirmation_paths.jsonl": {
+    "starts": 256,
+    "shortest_full_paths": 1024,
+    "unique_to_study": 256
+  },
+  "contact_paths.jsonl": {
+    "starts": 256,
+    "shortest_full_paths": 1536,
+    "unique_to_study": 256
+  },
+  "pair_paths.jsonl": {
+    "starts": 256,
+    "shortest_full_paths": 512,
+    "unique_to_study": 256
+  },
+  "paths.jsonl": {
+    "starts": 128,
+    "shortest_full_paths": 256,
+    "unique_to_study": 128
+  },
+  "practical_paths.jsonl": {
+    "starts": 256,
+    "shortest_full_paths": 3840,
+    "unique_to_study": 256
+  },
+  "hand_audit.jsonl": {
+    "starts": 1024,
+    "shortest_full_paths": 7168,
+    "unique_to_study": 0
+  }
+}

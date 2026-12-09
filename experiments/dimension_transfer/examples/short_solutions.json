@@ -1,0 +1,32 @@
+[
+  {
+    "dimension": 3,
+    "case": 1,
+    "depth": 8,
+    "method": "archive gnn",
+    "scramble": "CAb aBC aBC bAC BAC cAb ABc CAB",
+    "solution": "CAb ABC cAB bAc BAc aBc aBc CAB",
+    "length": 8,
+    "start": "aCaBaBBCACACbBaAabcacAbacccCCbbBcaaCcBBABCACAbbAcAbcBb"
+  },
+  {
+    "dimension": 4,
+    "case": 30,
+    "depth": 8,
+    "method": "archive gnn",
+    "scramble": "bAC aBc ACD ABC DAc DAc aBC bAd",
+    "solution": "bAD ABc DAc DAc ACd bAc",
+    "length": 6,
+    "start": "addcddcddaaAaaAaaAaaAaaAaaAdbbdbbdbbbaacCACACBAAccddCdCdCCCDccddCdCdCCCDBBBBBBBBBdbbdbbdbbbaacCACACBAAccCdDdDdDCCcccCdDdDdDCCcBBBBBBBBBabbcbbcbbbAdCcacacBaDbbbaDcDcDBBBbbbaDcDcDBBBDDADDCDDCDDADDADDAccCAAaAAaccCAAaAAa"
+  },
+  {
+    "dimension": 5,
+    "case": 15,
+    "depth": 8,
+    "method": "patch axes_0",
+    "scramble": "aDE ABC CAd aBD dBC bAE CAE bAc",
+    "solution": "bAe bCE CAe dBc aBd CAD aDe ABc",
+    "length": 8,
+    "start": "aCCccbccbaCCccbccbaCCccbccbaaaaaaaaaaaaaaaaaaDEEEEEEDDaaaaaaaaaaaaaaaaaaDEEEEEEDDCBBebCebCCBBebCebCCBBebCebCdeedeedeebAAEDaAaABDDbAAEDaAaABDDbAAEDaAaABDDDEEDEEDEEeeeccccccbbbdDdDdDBBBbbbdDdDdDBBBbddaAdDdeBaaEBcCCCCCCeeeccccccbbbdDdDdDBBBbbbdDdDdDBBBbddaAdDdecaaEBcBCCBCCcccEEEEEEcccEEEEEEccbABBABBCBBebCebCCBBebCebCCBBebCebCeeedeedeebAAdDaAaABDDbAAdDaAaABDDbAAdDaAaABDDEEEDEEDEEbbbccccccdddeEeEeEDDDdddeEeEeEDDDbddaAdDdeBaaEBcCCCCCCbbbccccccdddeEeEeEDDDdddeEeEeEDDDbddaAdDdecaaEBcBCCBCCcccBBBBBBcccBBBBBBccbABBABBBBBaaaaaaBBBbbbbbbBBBbbbbbbdddEEEEEECCCEeDdDdBBBAAAEeEeDdaaaAAAEeEeDdaaaDDDDDDeeeCCCbbbbbbdddeEeEeEDDDdddeEeEeEDDDbddaAdDdeBaaEBcCCCCCCCCCbbbbbbdddeEeEeEDDDdddeEeEeEDDDbddaAdDdecaaEBcBCCBCCbbbccccccbbbccccccccbABBABBAAACCCCCCcccCCCCCCcccCCCCCCAAAAAAAAAAAAAAAAAAdeeeeeeddAAAAAAAAAAAAAAAAAAdeeeeeedd"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "attempts": 2304,
+  "full_solutions": 1134,
+  "3d_full_solutions": 435,
+  "4d_full_solutions": 371,
+  "5d_full_solutions": 328,
+  "identical_grid_checkpoint_tensors": 9
+}

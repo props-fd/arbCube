@@ -1,0 +1,273 @@
+{
+  "dataset": "antbob/rubiks-cube-cfop-solutions v1",
+  "creator": "https://github.com/antbob/qub3rt",
+  "selection": "First 200 records of each training shard 0..9. Shard 99 excluded.",
+  "sources": [
+    {
+      "file": "training.0",
+      "rows_mined": 200,
+      "file_sha256": "ae77df98cf0cf3740f663f286d6a0a65be9feb3922fd17c94fbd6f3ee6635229"
+    },
+    {
+      "file": "training.1",
+      "rows_mined": 200,
+      "file_sha256": "a10fc0ecf3ef83e8a8acf48d4da2ac111ca6b63c3289ca560428e0efa9033dc9"
+    },
+    {
+      "file": "training.2",
+      "rows_mined": 200,
+      "file_sha256": "38abbe4907f477a72f7ebe2fcf204231dafb8622073ccc990ca5772a4caa8fc4"
+    },
+    {
+      "file": "training.3",
+      "rows_mined": 200,
+      "file_sha256": "27d2723431d3efe7066e1ef59b7d74a982bbf5efa81a91903f642f6031a0b5dd"
+    },
+    {
+      "file": "training.4",
+      "rows_mined": 200,
+      "file_sha256": "6f44144a78eff5fe4773f625a377fecf51d7e43ea1335ce6d499cf080c126e9e"
+    },
+    {
+      "file": "training.5",
+      "rows_mined": 200,
+      "file_sha256": "13185f3138c89c08c51b96ca49b2a570058aa9e7707d56c0405e91e38a16b9de"
+    },
+    {
+      "file": "training.6",
+      "rows_mined": 200,
+      "file_sha256": "5d24aba481915ea4b42f3574208043b251e927b092dddfe153eaac5e1aae90da"
+    },
+    {
+      "file": "training.7",
+      "rows_mined": 200,
+      "file_sha256": "8e6c588dc7a8e5ea161b368bbb3faaf380e03d35e4d7efef2162c67c974d712b"
+    },
+    {
+      "file": "training.8",
+      "rows_mined": 200,
+      "file_sha256": "a4e54bdee57bb284f511c0e01195e86051cb8468e14d5bfb422cd2f3d2b3d887"
+    },
+    {
+      "file": "training.9",
+      "rows_mined": 200,
+      "file_sha256": "5c34c4039009f49d544b002b9970f2fc8c6cca28de33bac7cdd3ea660a3c15e9"
+    }
+  ],
+  "verified_solves": 2000,
+  "source_id_sha256": "4d290299f71a5c5a21a3cd999be9b9af3d89fdafac2f27770cd2226c31f06992",
+  "nonidentity_milestone_segments": 7636,
+  "unique_permutations_observed": 251,
+  "method": "Between consecutive F2L-solved checkpoints, group equivalent nonidentity sticker permutations; reserve U/U'/U2, rank remaining inverse pairs by aggregate observed frequency. Use the most frequent spelling of the more common direction, synthesize the inverse; increase pair budget only if needed to span the full subgroup.",
+  "coverage_attempts": [
+    {
+      "inverse_pairs_beyond_U": 8,
+      "states_reached": 62208
+    }
+  ],
+  "library_prefix_ablation": [
+    {
+      "inverse_pairs_beyond_U": 0,
+      "actions": 3,
+      "reachable_from_solved": 4,
+      "diameter_in_reachable_component": 1
+    },
+    {
+      "inverse_pairs_beyond_U": 1,
+      "actions": 5,
+      "reachable_from_solved": 20736,
+      "diameter_in_reachable_component": 14
+    },
+    {
+      "inverse_pairs_beyond_U": 2,
+      "actions": 7,
+      "reachable_from_solved": 20736,
+      "diameter_in_reachable_component": 12
+    },
+    {
+      "inverse_pairs_beyond_U": 3,
+      "actions": 9,
+      "reachable_from_solved": 62208,
+      "diameter_in_reachable_component": 8
+    },
+    {
+      "inverse_pairs_beyond_U": 4,
+      "actions": 11,
+      "reachable_from_solved": 62208,
+      "diameter_in_reachable_component": 7
+    },
+    {
+      "inverse_pairs_beyond_U": 5,
+      "actions": 13,
+      "reachable_from_solved": 62208,
+      "diameter_in_reachable_component": 6
+    },
+    {
+      "inverse_pairs_beyond_U": 6,
+      "actions": 15,
+      "reachable_from_solved": 62208,
+      "diameter_in_reachable_component": 6
+    },
+    {
+      "inverse_pairs_beyond_U": 7,
+      "actions": 17,
+      "reachable_from_solved": 62208,
+      "diameter_in_reachable_component": 6
+    },
+    {
+      "inverse_pairs_beyond_U": 8,
+      "actions": 19,
+      "reachable_from_solved": 62208,
+      "diameter_in_reachable_component": 5
+    }
+  ],
+  "actions": [
+    {
+      "algorithm": "U",
+      "face_turns": 1,
+      "permutation_occurrences": 1029,
+      "exact_spelling_occurrences": 1029,
+      "inverse_action": 1
+    },
+    {
+      "algorithm": "U'",
+      "face_turns": 1,
+      "permutation_occurrences": 1555,
+      "exact_spelling_occurrences": 1555,
+      "inverse_action": 0
+    },
+    {
+      "algorithm": "U2",
+      "face_turns": 1,
+      "permutation_occurrences": 1040,
+      "exact_spelling_occurrences": 1040,
+      "inverse_action": 2
+    },
+    {
+      "algorithm": "R U B U' B' R'",
+      "face_turns": 6,
+      "permutation_occurrences": 178,
+      "exact_spelling_occurrences": 178,
+      "inverse_action": 4
+    },
+    {
+      "algorithm": "R B U B' U' R'",
+      "face_turns": 6,
+      "permutation_occurrences": 0,
+      "exact_spelling_occurrences": 0,
+      "inverse_action": 3
+    },
+    {
+      "algorithm": "L F U F' U' L'",
+      "face_turns": 6,
+      "permutation_occurrences": 155,
+      "exact_spelling_occurrences": 155,
+      "inverse_action": 6
+    },
+    {
+      "algorithm": "L U F U' F' L'",
+      "face_turns": 6,
+      "permutation_occurrences": 0,
+      "exact_spelling_occurrences": 0,
+      "inverse_action": 5
+    },
+    {
+      "algorithm": "F' U' L U F U' F' L' F",
+      "face_turns": 9,
+      "permutation_occurrences": 38,
+      "exact_spelling_occurrences": 38,
+      "inverse_action": 8
+    },
+    {
+      "algorithm": "F' L F U F' U' L' U F",
+      "face_turns": 9,
+      "permutation_occurrences": 38,
+      "exact_spelling_occurrences": 38,
+      "inverse_action": 7
+    },
+    {
+      "algorithm": "B' R' F R' F' R2 B",
+      "face_turns": 7,
+      "permutation_occurrences": 43,
+      "exact_spelling_occurrences": 43,
+      "inverse_action": 10
+    },
+    {
+      "algorithm": "B' R2 F R F' R B",
+      "face_turns": 7,
+      "permutation_occurrences": 30,
+      "exact_spelling_occurrences": 30,
+      "inverse_action": 9
+    },
+    {
+      "algorithm": "L F U' F' U' F U F' L'",
+      "face_turns": 9,
+      "permutation_occurrences": 72,
+      "exact_spelling_occurrences": 72,
+      "inverse_action": 12
+    },
+    {
+      "algorithm": "L F U' F' U F U F' L'",
+      "face_turns": 9,
+      "permutation_occurrences": 0,
+      "exact_spelling_occurrences": 0,
+      "inverse_action": 11
+    },
+    {
+      "algorithm": "R U R' F2 D' L U' L' U L' D F2",
+      "face_turns": 12,
+      "permutation_occurrences": 41,
+      "exact_spelling_occurrences": 41,
+      "inverse_action": 14
+    },
+    {
+      "algorithm": "F2 D' L U' L U L' D F2 R U' R'",
+      "face_turns": 12,
+      "permutation_occurrences": 26,
+      "exact_spelling_occurrences": 26,
+      "inverse_action": 13
+    },
+    {
+      "algorithm": "F U F' U' F' L F L'",
+      "face_turns": 8,
+      "permutation_occurrences": 65,
+      "exact_spelling_occurrences": 65,
+      "inverse_action": 16
+    },
+    {
+      "algorithm": "L F' L' F U F U' F'",
+      "face_turns": 8,
+      "permutation_occurrences": 0,
+      "exact_spelling_occurrences": 0,
+      "inverse_action": 15
+    },
+    {
+      "algorithm": "B U' B U B U B U' B' U' B2",
+      "face_turns": 11,
+      "permutation_occurrences": 35,
+      "exact_spelling_occurrences": 35,
+      "inverse_action": 18
+    },
+    {
+      "algorithm": "B2 U B U B' U' B' U' B' U B'",
+      "face_turns": 11,
+      "permutation_occurrences": 27,
+      "exact_spelling_occurrences": 27,
+      "inverse_action": 17
+    }
+  ],
+  "number_of_states": 62208,
+  "number_of_actions": 19,
+  "diameter_macro_steps": 5,
+  "distance_histogram": [
+    1,
+    19,
+    323,
+    4981,
+    41197,
+    15687
+  ],
+  "corner_projection_states": 648,
+  "edge_projection_states": 192,
+  "selected_permutation_occurrences": 4372
+}

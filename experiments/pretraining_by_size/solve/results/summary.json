@@ -1,0 +1,2520 @@
+{
+  "sizes": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "budgets": [
+    32,
+    256,
+    1024
+  ],
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "lengths": [
+    4,
+    6,
+    10
+  ],
+  "bootstrap_draws": 10000,
+  "by_size_budget": [
+    {
+      "size": 2,
+      "budget": 32,
+      "cases": 192,
+      "paired_runs": 576,
+      "transfer_solved": 315,
+      "scratch_solved": 255,
+      "transfer_rate": 0.546875,
+      "scratch_rate": 0.4427083333333333,
+      "delta": 0.10416666666666667,
+      "ci95": [
+        0.053819444444444496,
+        0.1527777777777778
+      ],
+      "two_way_ci95": [
+        0.05034722222222223,
+        0.1597222222222222
+      ],
+      "transfer_only": 79,
+      "scratch_only": 19,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.546875,
+          "scratch_rate": 0.453125
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.546875,
+          "scratch_rate": 0.4583333333333333
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.546875,
+          "scratch_rate": 0.4166666666666667
+        }
+      ],
+      "transfer_median_solution_length": 4.0,
+      "scratch_median_solution_length": 4.0
+    },
+    {
+      "size": 2,
+      "budget": 256,
+      "cases": 192,
+      "paired_runs": 576,
+      "transfer_solved": 324,
+      "scratch_solved": 296,
+      "transfer_rate": 0.5625,
+      "scratch_rate": 0.5138888888888888,
+      "delta": 0.04861111111111111,
+      "ci95": [
+        0.01388888888888884,
+        0.08680555555555552
+      ],
+      "two_way_ci95": [
+        0.010416666666666704,
+        0.08854166666666669
+      ],
+      "transfer_only": 36,
+      "scratch_only": 8,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.5625,
+          "scratch_rate": 0.5
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.5625,
+          "scratch_rate": 0.5208333333333334
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.5625,
+          "scratch_rate": 0.5208333333333334
+        }
+      ],
+      "transfer_median_solution_length": 4.0,
+      "scratch_median_solution_length": 4.0
+    },
+    {
+      "size": 2,
+      "budget": 1024,
+      "cases": 192,
+      "paired_runs": 576,
+      "transfer_solved": 336,
+      "scratch_solved": 335,
+      "transfer_rate": 0.5833333333333334,
+      "scratch_rate": 0.5815972222222222,
+      "delta": 0.001736111111111111,
+      "ci95": [
+        -0.019097222222222248,
+        0.02256944444444438
+      ],
+      "two_way_ci95": [
+        -0.02083333333333326,
+        0.02256944444444442
+      ],
+      "transfer_only": 7,
+      "scratch_only": 6,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.5833333333333334,
+          "scratch_rate": 0.5833333333333334
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.5833333333333334,
+          "scratch_rate": 0.5833333333333334
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.5833333333333334,
+          "scratch_rate": 0.578125
+        }
+      ],
+      "transfer_median_solution_length": 4.0,
+      "scratch_median_solution_length": 4.0
+    },
+    {
+      "size": 3,
+      "budget": 32,
+      "cases": 192,
+      "paired_runs": 576,
+      "transfer_solved": 365,
+      "scratch_solved": 329,
+      "transfer_rate": 0.6336805555555556,
+      "scratch_rate": 0.5711805555555556,
+      "delta": 0.0625,
+      "ci95": [
+        0.022569444444444458,
+        0.10416666666666667
+      ],
+      "two_way_ci95": [
+        0.015625,
+        0.11284722222222221
+      ],
+      "transfer_only": 51,
+      "scratch_only": 15,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.6302083333333334,
+          "scratch_rate": 0.5625
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.6354166666666666,
+          "scratch_rate": 0.5989583333333334
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.6354166666666666,
+          "scratch_rate": 0.5520833333333334
+        }
+      ],
+      "transfer_median_solution_length": 4.0,
+      "scratch_median_solution_length": 4.0
+    },
+    {
+      "size": 3,
+      "budget": 256,
+      "cases": 192,
+      "paired_runs": 576,
+      "transfer_solved": 342,
+      "scratch_solved": 338,
+      "transfer_rate": 0.59375,
+      "scratch_rate": 0.5868055555555556,
+      "delta": 0.006944444444444444,
+      "ci95": [
+        -0.02777777777777783,
+        0.041666666666666706
+      ],
+      "two_way_ci95": [
+        -0.032986111111111084,
+        0.046875
+      ],
+      "transfer_only": 23,
+      "scratch_only": 19,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.59375,
+          "scratch_rate": 0.5677083333333334
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.59375,
+          "scratch_rate": 0.59375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.59375,
+          "scratch_rate": 0.5989583333333334
+        }
+      ],
+      "transfer_median_solution_length": 4.0,
+      "scratch_median_solution_length": 4.0
+    },
+    {
+      "size": 3,
+      "budget": 1024,
+      "cases": 192,
+      "paired_runs": 576,
+      "transfer_solved": 348,
+      "scratch_solved": 360,
+      "transfer_rate": 0.6041666666666666,
+      "scratch_rate": 0.625,
+      "delta": -0.020833333333333332,
+      "ci95": [
+        -0.04166666666666674,
+        -0.005208333333333259
+      ],
+      "two_way_ci95": [
+        -0.04166666666666674,
+        -0.005208333333333259
+      ],
+      "transfer_only": 0,
+      "scratch_only": 12,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.6041666666666666,
+          "scratch_rate": 0.625
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.6041666666666666,
+          "scratch_rate": 0.625
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.6041666666666666,
+          "scratch_rate": 0.625
+        }
+      ],
+      "transfer_median_solution_length": 4.0,
+      "scratch_median_solution_length": 4.0
+    },
+    {
+      "size": 4,
+      "budget": 32,
+      "cases": 192,
+      "paired_runs": 576,
+      "transfer_solved": 374,
+      "scratch_solved": 257,
+      "transfer_rate": 0.6493055555555556,
+      "scratch_rate": 0.4461805555555556,
+      "delta": 0.203125,
+      "ci95": [
+        0.14583333333333331,
+        0.26388888888888884
+      ],
+      "two_way_ci95": [
+        0.14236111111111113,
+        0.2639322916666661
+      ],
+      "transfer_only": 130,
+      "scratch_only": 13,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.65625,
+          "scratch_rate": 0.453125
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.640625,
+          "scratch_rate": 0.4270833333333333
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.6510416666666666,
+          "scratch_rate": 0.4583333333333333
+        }
+      ],
+      "transfer_median_solution_length": 6.0,
+      "scratch_median_solution_length": 4.0
+    },
+    {
+      "size": 4,
+      "budget": 256,
+      "cases": 192,
+      "paired_runs": 576,
+      "transfer_solved": 367,
+      "scratch_solved": 335,
+      "transfer_rate": 0.6371527777777778,
+      "scratch_rate": 0.5815972222222222,
+      "delta": 0.05555555555555555,
+      "ci95": [
+        0.003472222222222246,
+        0.10937499999999996
+      ],
+      "two_way_ci95": [
+        0.00347222222222221,
+        0.109375
+      ],
+      "transfer_only": 59,
+      "scratch_only": 27,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.640625,
+          "scratch_rate": 0.5833333333333334
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.6354166666666666,
+          "scratch_rate": 0.578125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.6354166666666666,
+          "scratch_rate": 0.5833333333333334
+        }
+      ],
+      "transfer_median_solution_length": 4.0,
+      "scratch_median_solution_length": 4.0
+    },
+    {
+      "size": 4,
+      "budget": 1024,
+      "cases": 192,
+      "paired_runs": 576,
+      "transfer_solved": 385,
+      "scratch_solved": 372,
+      "transfer_rate": 0.6684027777777778,
+      "scratch_rate": 0.6458333333333334,
+      "delta": 0.022569444444444444,
+      "ci95": [
+        -0.008680555555555617,
+        0.055555555555555615
+      ],
+      "two_way_ci95": [
+        -0.01041666666666663,
+        0.05729166666666663
+      ],
+      "transfer_only": 23,
+      "scratch_only": 10,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.6666666666666666,
+          "scratch_rate": 0.6458333333333334
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.671875,
+          "scratch_rate": 0.6458333333333334
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.6666666666666666,
+          "scratch_rate": 0.6458333333333334
+        }
+      ],
+      "transfer_median_solution_length": 6.0,
+      "scratch_median_solution_length": 5.0
+    },
+    {
+      "size": 5,
+      "budget": 32,
+      "cases": 192,
+      "paired_runs": 576,
+      "transfer_solved": 394,
+      "scratch_solved": 362,
+      "transfer_rate": 0.6840277777777778,
+      "scratch_rate": 0.6284722222222222,
+      "delta": 0.05555555555555555,
+      "ci95": [
+        0.00868055555555558,
+        0.10069444444444446
+      ],
+      "two_way_ci95": [
+        0.005208333333333333,
+        0.1041666666666667
+      ],
+      "transfer_only": 56,
+      "scratch_only": 24,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.6822916666666666,
+          "scratch_rate": 0.6145833333333334
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.6875,
+          "scratch_rate": 0.6458333333333334
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.6822916666666666,
+          "scratch_rate": 0.625
+        }
+      ],
+      "transfer_median_solution_length": 6.0,
+      "scratch_median_solution_length": 5.0
+    },
+    {
+      "size": 5,
+      "budget": 256,
+      "cases": 192,
+      "paired_runs": 576,
+      "transfer_solved": 398,
+      "scratch_solved": 353,
+      "transfer_rate": 0.6909722222222222,
+      "scratch_rate": 0.6128472222222222,
+      "delta": 0.078125,
+      "ci95": [
+        0.032986111111111126,
+        0.12673611111111113
+      ],
+      "two_way_ci95": [
+        0.032986111111111084,
+        0.12673611111111116
+      ],
+      "transfer_only": 58,
+      "scratch_only": 13,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.6875,
+          "scratch_rate": 0.6197916666666666
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.6927083333333334,
+          "scratch_rate": 0.609375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.6927083333333334,
+          "scratch_rate": 0.609375
+        }
+      ],
+      "transfer_median_solution_length": 6.0,
+      "scratch_median_solution_length": 4.0
+    },
+    {
+      "size": 5,
+      "budget": 1024,
+      "cases": 192,
+      "paired_runs": 576,
+      "transfer_solved": 406,
+      "scratch_solved": 384,
+      "transfer_rate": 0.7048611111111112,
+      "scratch_rate": 0.6666666666666666,
+      "delta": 0.03819444444444445,
+      "ci95": [
+        0.006944444444444457,
+        0.07291666666666663
+      ],
+      "two_way_ci95": [
+        0.006944444444444457,
+        0.07291666666666663
+      ],
+      "transfer_only": 28,
+      "scratch_only": 6,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.703125,
+          "scratch_rate": 0.6666666666666666
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.7083333333333334,
+          "scratch_rate": 0.6666666666666666
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.703125,
+          "scratch_rate": 0.6666666666666666
+        }
+      ],
+      "transfer_median_solution_length": 6.0,
+      "scratch_median_solution_length": 6.0
+    }
+  ],
+  "by_depth": [
+    {
+      "size": 2,
+      "budget": 32,
+      "walk": 4,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 171,
+      "scratch_solved": 174,
+      "transfer_rate": 0.890625,
+      "scratch_rate": 0.90625,
+      "delta": -0.015625,
+      "ci95": [
+        -0.09375,
+        0.057291666666666664
+      ],
+      "two_way_ci95": [
+        -0.109375,
+        0.078125
+      ],
+      "transfer_only": 10,
+      "scratch_only": 13,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.890625,
+          "scratch_rate": 0.9375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.890625,
+          "scratch_rate": 0.9375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.890625,
+          "scratch_rate": 0.84375
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "budget": 32,
+      "walk": 6,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 134,
+      "scratch_solved": 80,
+      "transfer_rate": 0.6979166666666666,
+      "scratch_rate": 0.4166666666666667,
+      "delta": 0.28125,
+      "ci95": [
+        0.16666666666666666,
+        0.3958333333333333
+      ],
+      "two_way_ci95": [
+        0.16145833333333334,
+        0.4010416666666667
+      ],
+      "transfer_only": 60,
+      "scratch_only": 6,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.703125,
+          "scratch_rate": 0.421875
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.703125,
+          "scratch_rate": 0.4375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.6875,
+          "scratch_rate": 0.390625
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "budget": 32,
+      "walk": 10,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 10,
+      "scratch_solved": 1,
+      "transfer_rate": 0.052083333333333336,
+      "scratch_rate": 0.005208333333333333,
+      "delta": 0.046875,
+      "ci95": [
+        0.005208333333333333,
+        0.09895833333333333
+      ],
+      "two_way_ci95": [
+        0.0,
+        0.10416666666666667
+      ],
+      "transfer_only": 9,
+      "scratch_only": 0,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.046875,
+          "scratch_rate": 0.0
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.046875,
+          "scratch_rate": 0.0
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.0625,
+          "scratch_rate": 0.015625
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "budget": 256,
+      "walk": 4,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 183,
+      "scratch_solved": 180,
+      "transfer_rate": 0.953125,
+      "scratch_rate": 0.9375,
+      "delta": 0.015625,
+      "ci95": [
+        0.0,
+        0.046875
+      ],
+      "two_way_ci95": [
+        0.0,
+        0.046875
+      ],
+      "transfer_only": 3,
+      "scratch_only": 0,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.953125,
+          "scratch_rate": 0.9375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.953125,
+          "scratch_rate": 0.9375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.953125,
+          "scratch_rate": 0.9375
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "budget": 256,
+      "walk": 6,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 135,
+      "scratch_solved": 114,
+      "transfer_rate": 0.703125,
+      "scratch_rate": 0.59375,
+      "delta": 0.109375,
+      "ci95": [
+        0.010416666666666666,
+        0.20833333333333334
+      ],
+      "two_way_ci95": [
+        0.005208333333333333,
+        0.21875
+      ],
+      "transfer_only": 29,
+      "scratch_only": 8,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.703125,
+          "scratch_rate": 0.5625
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.703125,
+          "scratch_rate": 0.609375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.703125,
+          "scratch_rate": 0.609375
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "budget": 256,
+      "walk": 10,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 6,
+      "scratch_solved": 2,
+      "transfer_rate": 0.03125,
+      "scratch_rate": 0.010416666666666666,
+      "delta": 0.020833333333333332,
+      "ci95": [
+        0.0,
+        0.057291666666666664
+      ],
+      "two_way_ci95": [
+        0.0,
+        0.0625
+      ],
+      "transfer_only": 4,
+      "scratch_only": 0,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.03125,
+          "scratch_rate": 0.0
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.03125,
+          "scratch_rate": 0.015625
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.03125,
+          "scratch_rate": 0.015625
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "budget": 1024,
+      "walk": 4,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 186,
+      "scratch_solved": 189,
+      "transfer_rate": 0.96875,
+      "scratch_rate": 0.984375,
+      "delta": -0.015625,
+      "ci95": [
+        -0.046875,
+        0.0
+      ],
+      "two_way_ci95": [
+        -0.046875,
+        0.0
+      ],
+      "transfer_only": 0,
+      "scratch_only": 3,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.984375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.984375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.984375
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "budget": 1024,
+      "walk": 6,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 135,
+      "scratch_solved": 132,
+      "transfer_rate": 0.703125,
+      "scratch_rate": 0.6875,
+      "delta": 0.015625,
+      "ci95": [
+        -0.03125,
+        0.0625
+      ],
+      "two_way_ci95": [
+        -0.03125,
+        0.0625
+      ],
+      "transfer_only": 6,
+      "scratch_only": 3,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.703125,
+          "scratch_rate": 0.6875
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.703125,
+          "scratch_rate": 0.6875
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.703125,
+          "scratch_rate": 0.6875
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "budget": 1024,
+      "walk": 10,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 15,
+      "scratch_solved": 14,
+      "transfer_rate": 0.078125,
+      "scratch_rate": 0.07291666666666667,
+      "delta": 0.005208333333333333,
+      "ci95": [
+        0.0,
+        0.015625
+      ],
+      "two_way_ci95": [
+        0.0,
+        0.03125
+      ],
+      "transfer_only": 1,
+      "scratch_only": 0,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.078125,
+          "scratch_rate": 0.078125
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.078125,
+          "scratch_rate": 0.078125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.078125,
+          "scratch_rate": 0.0625
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "budget": 32,
+      "walk": 4,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 189,
+      "scratch_solved": 187,
+      "transfer_rate": 0.984375,
+      "scratch_rate": 0.9739583333333334,
+      "delta": 0.010416666666666666,
+      "ci95": [
+        0.0,
+        0.03125
+      ],
+      "two_way_ci95": [
+        0.0,
+        0.041666666666666664
+      ],
+      "transfer_only": 2,
+      "scratch_only": 0,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.984375,
+          "scratch_rate": 0.96875
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.984375,
+          "scratch_rate": 0.96875
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.984375,
+          "scratch_rate": 0.984375
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "budget": 32,
+      "walk": 6,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 138,
+      "scratch_solved": 123,
+      "transfer_rate": 0.71875,
+      "scratch_rate": 0.640625,
+      "delta": 0.078125,
+      "ci95": [
+        -0.005208333333333333,
+        0.16666666666666666
+      ],
+      "two_way_ci95": [
+        -0.015625,
+        0.17708333333333334
+      ],
+      "transfer_only": 24,
+      "scratch_only": 9,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.71875,
+          "scratch_rate": 0.609375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.71875,
+          "scratch_rate": 0.6875
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.71875,
+          "scratch_rate": 0.625
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "budget": 32,
+      "walk": 10,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 38,
+      "scratch_solved": 19,
+      "transfer_rate": 0.19791666666666666,
+      "scratch_rate": 0.09895833333333333,
+      "delta": 0.09895833333333333,
+      "ci95": [
+        0.015625,
+        0.1875
+      ],
+      "two_way_ci95": [
+        0.0,
+        0.203125
+      ],
+      "transfer_only": 25,
+      "scratch_only": 6,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.1875,
+          "scratch_rate": 0.109375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.203125,
+          "scratch_rate": 0.140625
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.203125,
+          "scratch_rate": 0.046875
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "budget": 256,
+      "walk": 4,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 189,
+      "scratch_solved": 185,
+      "transfer_rate": 0.984375,
+      "scratch_rate": 0.9635416666666666,
+      "delta": 0.020833333333333332,
+      "ci95": [
+        0.0,
+        0.057291666666666664
+      ],
+      "two_way_ci95": [
+        0.0,
+        0.0625
+      ],
+      "transfer_only": 4,
+      "scratch_only": 0,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.984375,
+          "scratch_rate": 0.953125
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.984375,
+          "scratch_rate": 0.96875
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.984375,
+          "scratch_rate": 0.96875
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "budget": 256,
+      "walk": 6,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 123,
+      "scratch_solved": 131,
+      "transfer_rate": 0.640625,
+      "scratch_rate": 0.6822916666666666,
+      "delta": -0.041666666666666664,
+      "ci95": [
+        -0.10416666666666667,
+        0.010416666666666666
+      ],
+      "two_way_ci95": [
+        -0.109375,
+        0.015625
+      ],
+      "transfer_only": 3,
+      "scratch_only": 11,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.640625,
+          "scratch_rate": 0.65625
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.640625,
+          "scratch_rate": 0.6875
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.640625,
+          "scratch_rate": 0.703125
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "budget": 256,
+      "walk": 10,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 30,
+      "scratch_solved": 22,
+      "transfer_rate": 0.15625,
+      "scratch_rate": 0.11458333333333333,
+      "delta": 0.041666666666666664,
+      "ci95": [
+        -0.036458333333333336,
+        0.13020833333333334
+      ],
+      "two_way_ci95": [
+        -0.041666666666666664,
+        0.13020833333333334
+      ],
+      "transfer_only": 16,
+      "scratch_only": 8,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.15625,
+          "scratch_rate": 0.09375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.15625,
+          "scratch_rate": 0.125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.15625,
+          "scratch_rate": 0.125
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "budget": 1024,
+      "walk": 4,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 189,
+      "scratch_solved": 189,
+      "transfer_rate": 0.984375,
+      "scratch_rate": 0.984375,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "transfer_only": 0,
+      "scratch_only": 0,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.984375,
+          "scratch_rate": 0.984375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.984375,
+          "scratch_rate": 0.984375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.984375,
+          "scratch_rate": 0.984375
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "budget": 1024,
+      "walk": 6,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 126,
+      "scratch_solved": 135,
+      "transfer_rate": 0.65625,
+      "scratch_rate": 0.703125,
+      "delta": -0.046875,
+      "ci95": [
+        -0.109375,
+        0.0
+      ],
+      "two_way_ci95": [
+        -0.109375,
+        0.0
+      ],
+      "transfer_only": 0,
+      "scratch_only": 9,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.65625,
+          "scratch_rate": 0.703125
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.65625,
+          "scratch_rate": 0.703125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.65625,
+          "scratch_rate": 0.703125
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "budget": 1024,
+      "walk": 10,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 33,
+      "scratch_solved": 36,
+      "transfer_rate": 0.171875,
+      "scratch_rate": 0.1875,
+      "delta": -0.015625,
+      "ci95": [
+        -0.046875,
+        0.0
+      ],
+      "two_way_ci95": [
+        -0.046875,
+        0.0
+      ],
+      "transfer_only": 0,
+      "scratch_only": 3,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.171875,
+          "scratch_rate": 0.1875
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.171875,
+          "scratch_rate": 0.1875
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.171875,
+          "scratch_rate": 0.1875
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "budget": 32,
+      "walk": 4,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 186,
+      "scratch_solved": 164,
+      "transfer_rate": 0.96875,
+      "scratch_rate": 0.8541666666666666,
+      "delta": 0.11458333333333333,
+      "ci95": [
+        0.052083333333333336,
+        0.1875
+      ],
+      "two_way_ci95": [
+        0.041666666666666664,
+        0.203125
+      ],
+      "transfer_only": 22,
+      "scratch_only": 0,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.890625
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.8125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.859375
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "budget": 32,
+      "walk": 6,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 139,
+      "scratch_solved": 76,
+      "transfer_rate": 0.7239583333333334,
+      "scratch_rate": 0.3958333333333333,
+      "delta": 0.328125,
+      "ci95": [
+        0.21875,
+        0.4427083333333333
+      ],
+      "two_way_ci95": [
+        0.21354166666666666,
+        0.4479166666666667
+      ],
+      "transfer_only": 65,
+      "scratch_only": 2,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.734375,
+          "scratch_rate": 0.375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.703125,
+          "scratch_rate": 0.390625
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.734375,
+          "scratch_rate": 0.421875
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "budget": 32,
+      "walk": 10,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 49,
+      "scratch_solved": 17,
+      "transfer_rate": 0.2552083333333333,
+      "scratch_rate": 0.08854166666666667,
+      "delta": 0.16666666666666666,
+      "ci95": [
+        0.052083333333333336,
+        0.2864583333333333
+      ],
+      "two_way_ci95": [
+        0.046875,
+        0.2864583333333333
+      ],
+      "transfer_only": 43,
+      "scratch_only": 11,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.265625,
+          "scratch_rate": 0.09375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.25,
+          "scratch_rate": 0.078125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.25,
+          "scratch_rate": 0.09375
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "budget": 256,
+      "walk": 4,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 186,
+      "scratch_solved": 180,
+      "transfer_rate": 0.96875,
+      "scratch_rate": 0.9375,
+      "delta": 0.03125,
+      "ci95": [
+        0.0,
+        0.078125
+      ],
+      "two_way_ci95": [
+        0.0,
+        0.078125
+      ],
+      "transfer_only": 6,
+      "scratch_only": 0,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.9375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.9375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.9375
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "budget": 256,
+      "walk": 6,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 139,
+      "scratch_solved": 115,
+      "transfer_rate": 0.7239583333333334,
+      "scratch_rate": 0.5989583333333334,
+      "delta": 0.125,
+      "ci95": [
+        0.026041666666666668,
+        0.234375
+      ],
+      "two_way_ci95": [
+        0.025911458333333453,
+        0.234375
+      ],
+      "transfer_only": 31,
+      "scratch_only": 7,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.71875,
+          "scratch_rate": 0.609375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.734375,
+          "scratch_rate": 0.59375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.71875,
+          "scratch_rate": 0.59375
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "budget": 256,
+      "walk": 10,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 42,
+      "scratch_solved": 40,
+      "transfer_rate": 0.21875,
+      "scratch_rate": 0.20833333333333334,
+      "delta": 0.010416666666666666,
+      "ci95": [
+        -0.10416666666666667,
+        0.11979166666666667
+      ],
+      "two_way_ci95": [
+        -0.10416666666666667,
+        0.125
+      ],
+      "transfer_only": 22,
+      "scratch_only": 20,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.234375,
+          "scratch_rate": 0.203125
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.203125,
+          "scratch_rate": 0.203125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.21875,
+          "scratch_rate": 0.21875
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "budget": 1024,
+      "walk": 4,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 186,
+      "scratch_solved": 186,
+      "transfer_rate": 0.96875,
+      "scratch_rate": 0.96875,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "transfer_only": 0,
+      "scratch_only": 0,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.96875
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.96875
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.96875
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "budget": 1024,
+      "walk": 6,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 150,
+      "scratch_solved": 147,
+      "transfer_rate": 0.78125,
+      "scratch_rate": 0.765625,
+      "delta": 0.015625,
+      "ci95": [
+        -0.046875,
+        0.078125
+      ],
+      "two_way_ci95": [
+        -0.046875,
+        0.078125
+      ],
+      "transfer_only": 9,
+      "scratch_only": 6,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.78125,
+          "scratch_rate": 0.765625
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.78125,
+          "scratch_rate": 0.765625
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.78125,
+          "scratch_rate": 0.765625
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "budget": 1024,
+      "walk": 10,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 49,
+      "scratch_solved": 39,
+      "transfer_rate": 0.2552083333333333,
+      "scratch_rate": 0.203125,
+      "delta": 0.052083333333333336,
+      "ci95": [
+        -0.015625,
+        0.125
+      ],
+      "two_way_ci95": [
+        -0.015625,
+        0.125
+      ],
+      "transfer_only": 14,
+      "scratch_only": 4,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.25,
+          "scratch_rate": 0.203125
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.265625,
+          "scratch_rate": 0.203125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.25,
+          "scratch_rate": 0.203125
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "budget": 32,
+      "walk": 4,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 182,
+      "scratch_solved": 181,
+      "transfer_rate": 0.9479166666666666,
+      "scratch_rate": 0.9427083333333334,
+      "delta": 0.005208333333333333,
+      "ci95": [
+        -0.041666666666666664,
+        0.046875
+      ],
+      "two_way_ci95": [
+        -0.046875,
+        0.052083333333333336
+      ],
+      "transfer_only": 5,
+      "scratch_only": 4,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.953125,
+          "scratch_rate": 0.953125
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.9375,
+          "scratch_rate": 0.9375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.953125,
+          "scratch_rate": 0.9375
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "budget": 32,
+      "walk": 6,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 150,
+      "scratch_solved": 128,
+      "transfer_rate": 0.78125,
+      "scratch_rate": 0.6666666666666666,
+      "delta": 0.11458333333333333,
+      "ci95": [
+        0.010416666666666666,
+        0.21354166666666666
+      ],
+      "two_way_ci95": [
+        0.005208333333333333,
+        0.21875
+      ],
+      "transfer_only": 32,
+      "scratch_only": 10,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.78125,
+          "scratch_rate": 0.640625
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.78125,
+          "scratch_rate": 0.6875
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.78125,
+          "scratch_rate": 0.671875
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "budget": 32,
+      "walk": 10,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 62,
+      "scratch_solved": 53,
+      "transfer_rate": 0.3229166666666667,
+      "scratch_rate": 0.2760416666666667,
+      "delta": 0.046875,
+      "ci95": [
+        -0.03125,
+        0.13020833333333334
+      ],
+      "two_way_ci95": [
+        -0.036458333333333336,
+        0.13541666666666666
+      ],
+      "transfer_only": 19,
+      "scratch_only": 10,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.3125,
+          "scratch_rate": 0.25
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.34375,
+          "scratch_rate": 0.3125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.3125,
+          "scratch_rate": 0.265625
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "budget": 256,
+      "walk": 4,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 182,
+      "scratch_solved": 180,
+      "transfer_rate": 0.9479166666666666,
+      "scratch_rate": 0.9375,
+      "delta": 0.010416666666666666,
+      "ci95": [
+        -0.015625,
+        0.046875
+      ],
+      "two_way_ci95": [
+        -0.020833333333333332,
+        0.046875
+      ],
+      "transfer_only": 3,
+      "scratch_only": 1,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.9375,
+          "scratch_rate": 0.9375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.953125,
+          "scratch_rate": 0.9375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.953125,
+          "scratch_rate": 0.9375
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "budget": 256,
+      "walk": 6,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 156,
+      "scratch_solved": 123,
+      "transfer_rate": 0.8125,
+      "scratch_rate": 0.640625,
+      "delta": 0.171875,
+      "ci95": [
+        0.08854166666666667,
+        0.265625
+      ],
+      "two_way_ci95": [
+        0.08854166666666667,
+        0.26575520833333144
+      ],
+      "transfer_only": 33,
+      "scratch_only": 0,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.8125,
+          "scratch_rate": 0.65625
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.8125,
+          "scratch_rate": 0.640625
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.8125,
+          "scratch_rate": 0.625
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "budget": 256,
+      "walk": 10,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 60,
+      "scratch_solved": 50,
+      "transfer_rate": 0.3125,
+      "scratch_rate": 0.2604166666666667,
+      "delta": 0.052083333333333336,
+      "ci95": [
+        -0.046875,
+        0.15625
+      ],
+      "two_way_ci95": [
+        -0.046875,
+        0.15625
+      ],
+      "transfer_only": 22,
+      "scratch_only": 12,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.3125,
+          "scratch_rate": 0.265625
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.3125,
+          "scratch_rate": 0.25
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.3125,
+          "scratch_rate": 0.265625
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "budget": 1024,
+      "walk": 4,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 186,
+      "scratch_solved": 186,
+      "transfer_rate": 0.96875,
+      "scratch_rate": 0.96875,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "transfer_only": 0,
+      "scratch_only": 0,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.96875
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.96875
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.96875,
+          "scratch_rate": 0.96875
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "budget": 1024,
+      "walk": 6,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 160,
+      "scratch_solved": 148,
+      "transfer_rate": 0.8333333333333334,
+      "scratch_rate": 0.7708333333333334,
+      "delta": 0.0625,
+      "ci95": [
+        -0.005208333333333333,
+        0.13541666666666666
+      ],
+      "two_way_ci95": [
+        -0.005208333333333333,
+        0.140625
+      ],
+      "transfer_only": 15,
+      "scratch_only": 3,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.828125,
+          "scratch_rate": 0.78125
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.84375,
+          "scratch_rate": 0.765625
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.828125,
+          "scratch_rate": 0.765625
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "budget": 1024,
+      "walk": 10,
+      "cases": 64,
+      "paired_runs": 192,
+      "transfer_solved": 60,
+      "scratch_solved": 50,
+      "transfer_rate": 0.3125,
+      "scratch_rate": 0.2604166666666667,
+      "delta": 0.052083333333333336,
+      "ci95": [
+        -0.015625,
+        0.125
+      ],
+      "two_way_ci95": [
+        -0.015625,
+        0.125
+      ],
+      "transfer_only": 13,
+      "scratch_only": 3,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.3125,
+          "scratch_rate": 0.25
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.3125,
+          "scratch_rate": 0.265625
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.3125,
+          "scratch_rate": 0.265625
+        }
+      ]
+    }
+  ],
+  "by_budget": [
+    {
+      "budget": 32,
+      "cases": 768,
+      "paired_runs": 2304,
+      "transfer_solved": 1448,
+      "scratch_solved": 1203,
+      "transfer_rate": 0.6284722222222222,
+      "scratch_rate": 0.5221354166666666,
+      "delta": 0.10633680555555555,
+      "ci95": [
+        0.08159722222222225,
+        0.13064236111111113
+      ],
+      "two_way_ci95": [
+        0.07942708333333337,
+        0.13324652777777776
+      ],
+      "transfer_only": 316,
+      "scratch_only": 71,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.62890625,
+          "scratch_rate": 0.5208333333333334
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.6276041666666666,
+          "scratch_rate": 0.5325520833333334
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.62890625,
+          "scratch_rate": 0.5130208333333334
+        }
+      ]
+    },
+    {
+      "budget": 256,
+      "cases": 768,
+      "paired_runs": 2304,
+      "transfer_solved": 1431,
+      "scratch_solved": 1322,
+      "transfer_rate": 0.62109375,
+      "scratch_rate": 0.5737847222222222,
+      "delta": 0.047309027777777776,
+      "ci95": [
+        0.026464843749999988,
+        0.06858723958333324
+      ],
+      "two_way_ci95": [
+        0.025173611111111122,
+        0.0703125
+      ],
+      "transfer_only": 176,
+      "scratch_only": 67,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.62109375,
+          "scratch_rate": 0.5677083333333334
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.62109375,
+          "scratch_rate": 0.5755208333333334
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.62109375,
+          "scratch_rate": 0.578125
+        }
+      ]
+    },
+    {
+      "budget": 1024,
+      "cases": 768,
+      "paired_runs": 2304,
+      "transfer_solved": 1475,
+      "scratch_solved": 1451,
+      "transfer_rate": 0.6401909722222222,
+      "scratch_rate": 0.6297743055555556,
+      "delta": 0.010416666666666666,
+      "ci95": [
+        -0.00347222222222221,
+        0.024305555555555507
+      ],
+      "two_way_ci95": [
+        -0.00347222222222221,
+        0.02388237847222211
+      ],
+      "transfer_only": 58,
+      "scratch_only": 34,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.6393229166666666,
+          "scratch_rate": 0.6302083333333334
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.6419270833333334,
+          "scratch_rate": 0.6302083333333334
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.6393229166666666,
+          "scratch_rate": 0.62890625
+        }
+      ]
+    }
+  ],
+  "by_pooled_depth": [
+    {
+      "budget": 32,
+      "walk": 4,
+      "cases": 256,
+      "paired_runs": 768,
+      "transfer_solved": 728,
+      "scratch_solved": 706,
+      "transfer_rate": 0.9479166666666666,
+      "scratch_rate": 0.9192708333333334,
+      "delta": 0.028645833333333332,
+      "ci95": [
+        0.0,
+        0.057291666666666664
+      ],
+      "two_way_ci95": [
+        -0.00390625,
+        0.0625
+      ],
+      "transfer_only": 39,
+      "scratch_only": 17,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.94921875,
+          "scratch_rate": 0.9375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.9453125,
+          "scratch_rate": 0.9140625
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.94921875,
+          "scratch_rate": 0.90625
+        }
+      ]
+    },
+    {
+      "budget": 32,
+      "walk": 6,
+      "cases": 256,
+      "paired_runs": 768,
+      "transfer_solved": 561,
+      "scratch_solved": 407,
+      "transfer_rate": 0.73046875,
+      "scratch_rate": 0.5299479166666666,
+      "delta": 0.20052083333333334,
+      "ci95": [
+        0.1484375,
+        0.2526041666666667
+      ],
+      "two_way_ci95": [
+        0.14192708333333334,
+        0.2591145833333333
+      ],
+      "transfer_only": 181,
+      "scratch_only": 27,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.734375,
+          "scratch_rate": 0.51171875
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.7265625,
+          "scratch_rate": 0.55078125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.73046875,
+          "scratch_rate": 0.52734375
+        }
+      ]
+    },
+    {
+      "budget": 32,
+      "walk": 10,
+      "cases": 256,
+      "paired_runs": 768,
+      "transfer_solved": 159,
+      "scratch_solved": 90,
+      "transfer_rate": 0.20703125,
+      "scratch_rate": 0.1171875,
+      "delta": 0.08984375,
+      "ci95": [
+        0.046875,
+        0.13411458333333334
+      ],
+      "two_way_ci95": [
+        0.045572916666666664,
+        0.13671875
+      ],
+      "transfer_only": 96,
+      "scratch_only": 27,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.203125,
+          "scratch_rate": 0.11328125
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.2109375,
+          "scratch_rate": 0.1328125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.20703125,
+          "scratch_rate": 0.10546875
+        }
+      ]
+    },
+    {
+      "budget": 256,
+      "walk": 4,
+      "cases": 256,
+      "paired_runs": 768,
+      "transfer_solved": 740,
+      "scratch_solved": 725,
+      "transfer_rate": 0.9635416666666666,
+      "scratch_rate": 0.9440104166666666,
+      "delta": 0.01953125,
+      "ci95": [
+        0.00390625,
+        0.0390625
+      ],
+      "two_way_ci95": [
+        0.00390625,
+        0.0390625
+      ],
+      "transfer_only": 16,
+      "scratch_only": 1,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.9609375,
+          "scratch_rate": 0.94140625
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.96484375,
+          "scratch_rate": 0.9453125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.96484375,
+          "scratch_rate": 0.9453125
+        }
+      ]
+    },
+    {
+      "budget": 256,
+      "walk": 6,
+      "cases": 256,
+      "paired_runs": 768,
+      "transfer_solved": 553,
+      "scratch_solved": 483,
+      "transfer_rate": 0.7200520833333334,
+      "scratch_rate": 0.62890625,
+      "delta": 0.09114583333333333,
+      "ci95": [
+        0.048177083333333336,
+        0.13671875
+      ],
+      "two_way_ci95": [
+        0.046875,
+        0.13671875
+      ],
+      "transfer_only": 96,
+      "scratch_only": 26,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.71875,
+          "scratch_rate": 0.62109375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.72265625,
+          "scratch_rate": 0.6328125
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.71875,
+          "scratch_rate": 0.6328125
+        }
+      ]
+    },
+    {
+      "budget": 256,
+      "walk": 10,
+      "cases": 256,
+      "paired_runs": 768,
+      "transfer_solved": 138,
+      "scratch_solved": 114,
+      "transfer_rate": 0.1796875,
+      "scratch_rate": 0.1484375,
+      "delta": 0.03125,
+      "ci95": [
+        -0.01171875,
+        0.07552083333333333
+      ],
+      "two_way_ci95": [
+        -0.013020833333333334,
+        0.07682291666666667
+      ],
+      "transfer_only": 64,
+      "scratch_only": 40,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.18359375,
+          "scratch_rate": 0.140625
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.17578125,
+          "scratch_rate": 0.1484375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.1796875,
+          "scratch_rate": 0.15625
+        }
+      ]
+    },
+    {
+      "budget": 1024,
+      "walk": 4,
+      "cases": 256,
+      "paired_runs": 768,
+      "transfer_solved": 747,
+      "scratch_solved": 750,
+      "transfer_rate": 0.97265625,
+      "scratch_rate": 0.9765625,
+      "delta": -0.00390625,
+      "ci95": [
+        -0.01171875,
+        0.0
+      ],
+      "two_way_ci95": [
+        -0.01171875,
+        0.0
+      ],
+      "transfer_only": 0,
+      "scratch_only": 3,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.97265625,
+          "scratch_rate": 0.9765625
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.97265625,
+          "scratch_rate": 0.9765625
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.97265625,
+          "scratch_rate": 0.9765625
+        }
+      ]
+    },
+    {
+      "budget": 1024,
+      "walk": 6,
+      "cases": 256,
+      "paired_runs": 768,
+      "transfer_solved": 571,
+      "scratch_solved": 562,
+      "transfer_rate": 0.7434895833333334,
+      "scratch_rate": 0.7317708333333334,
+      "delta": 0.01171875,
+      "ci95": [
+        -0.01953125,
+        0.041666666666666664
+      ],
+      "two_way_ci95": [
+        -0.01953125,
+        0.04296875
+      ],
+      "transfer_only": 30,
+      "scratch_only": 21,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.7421875,
+          "scratch_rate": 0.734375
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.74609375,
+          "scratch_rate": 0.73046875
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.7421875,
+          "scratch_rate": 0.73046875
+        }
+      ]
+    },
+    {
+      "budget": 1024,
+      "walk": 10,
+      "cases": 256,
+      "paired_runs": 768,
+      "transfer_solved": 157,
+      "scratch_solved": 139,
+      "transfer_rate": 0.20442708333333334,
+      "scratch_rate": 0.18098958333333334,
+      "delta": 0.0234375,
+      "ci95": [
+        -0.0026041666666666665,
+        0.049479166666666664
+      ],
+      "two_way_ci95": [
+        -0.0026041666666666665,
+        0.05078125
+      ],
+      "transfer_only": 28,
+      "scratch_only": 10,
+      "seed_rates": [
+        {
+          "seed": 11,
+          "transfer_rate": 0.203125,
+          "scratch_rate": 0.1796875
+        },
+        {
+          "seed": 29,
+          "transfer_rate": 0.20703125,
+          "scratch_rate": 0.18359375
+        },
+        {
+          "seed": 47,
+          "transfer_rate": 0.203125,
+          "scratch_rate": 0.1796875
+        }
+      ]
+    }
+  ],
+  "change_with_more_labels": [
+    {
+      "sizes": [
+        2
+      ],
+      "contrast": -0.10243055555555554,
+      "ci95": [
+        -0.15104166666666669,
+        -0.053819444444444364
+      ],
+      "two_way_ci95": [
+        -0.15798611111111108,
+        -0.04687500000000011
+      ]
+    },
+    {
+      "sizes": [
+        3
+      ],
+      "contrast": -0.08333333333333333,
+      "ci95": [
+        -0.13194444444444442,
+        -0.038194444444444454
+      ],
+      "two_way_ci95": [
+        -0.14062499999999997,
+        -0.031250000000000076
+      ]
+    },
+    {
+      "sizes": [
+        4
+      ],
+      "contrast": -0.18055555555555558,
+      "ci95": [
+        -0.25,
+        -0.11284722222222228
+      ],
+      "two_way_ci95": [
+        -0.2517361111111111,
+        -0.11284722222222214
+      ]
+    },
+    {
+      "sizes": [
+        5
+      ],
+      "contrast": -0.01736111111111111,
+      "ci95": [
+        -0.06944444444444449,
+        0.034722222222222245
+      ],
+      "two_way_ci95": [
+        -0.07465277777777779,
+        0.039930555555555546
+      ]
+    },
+    {
+      "sizes": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "contrast": -0.09592013888888888,
+      "ci95": [
+        -0.12413194444444448,
+        -0.06901041666666663
+      ],
+      "two_way_ci95": [
+        -0.12630208333333334,
+        -0.06640624999999993
+      ]
+    }
+  ],
+  "size5_minus_size2": [
+    {
+      "budget": 32,
+      "contrast": -0.048611111111111126,
+      "ci95": [
+        -0.11631944444444443,
+        0.019097222222222227
+      ],
+      "two_way_ci95": [
+        -0.12326388888888896,
+        0.022569444444444475
+      ]
+    },
+    {
+      "budget": 256,
+      "contrast": 0.029513888888888885,
+      "ci95": [
+        -0.027777777777777846,
+        0.08854166666666669
+      ],
+      "two_way_ci95": [
+        -0.032986111111111126,
+        0.09375
+      ]
+    },
+    {
+      "budget": 1024,
+      "contrast": 0.036458333333333336,
+      "ci95": [
+        -0.0017361111111110865,
+        0.07638888888888888
+      ],
+      "two_way_ci95": [
+        -0.0017361111111110494,
+        0.07638888888888891
+      ]
+    }
+  ],
+  "size_slope_per_unit": [
+    {
+      "budget": 32,
+      "contrast": -0.0005208333333333338,
+      "ci95": [
+        -0.02187499999999998,
+        0.02083333333333333
+      ],
+      "two_way_ci95": [
+        -0.02465277777777777,
+        0.022916666666666686
+      ]
+    },
+    {
+      "budget": 256,
+      "contrast": 0.013715277777777776,
+      "ci95": [
+        -0.004687500000000003,
+        0.03263888888888886
+      ],
+      "two_way_ci95": [
+        -0.006597222222222216,
+        0.03402777777777779
+      ]
+    },
+    {
+      "budget": 1024,
+      "contrast": 0.015277777777777777,
+      "ci95": [
+        0.0034722222222222285,
+        0.02777777777777779
+      ],
+      "two_way_ci95": [
+        0.0031250000000000223,
+        0.027951388888888887
+      ]
+    }
+  ]
+}

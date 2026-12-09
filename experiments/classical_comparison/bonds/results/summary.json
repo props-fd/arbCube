@@ -1,0 +1,327 @@
+{
+  "val": {
+    "sum": {
+      "solved": 15,
+      "cpu": 0.08939099999999978,
+      "expanded": 1972,
+      "by_depth": [
+        14,
+        1,
+        0
+      ]
+    },
+    "square": {
+      "solved": 13,
+      "cpu": 0.09140400000000026,
+      "expanded": 2004,
+      "by_depth": [
+        12,
+        1,
+        0
+      ]
+    },
+    "max": {
+      "solved": 13,
+      "cpu": 0.09193300000000004,
+      "expanded": 2004,
+      "by_depth": [
+        12,
+        1,
+        0
+      ]
+    },
+    "stickers": {
+      "solved": 8,
+      "cpu": 0.14581600000000017,
+      "expanded": 2084,
+      "by_depth": [
+        8,
+        0,
+        0
+      ]
+    },
+    "soft": {
+      "solved": 8,
+      "cpu": 0.10655899999999852,
+      "expanded": 2084,
+      "by_depth": [
+        7,
+        1,
+        0
+      ]
+    },
+    "3d_graph": {
+      "solved": 49,
+      "cpu": 0.2201070000000005,
+      "expanded": 1436,
+      "by_depth": [
+        19,
+        15,
+        15
+      ]
+    },
+    "4d_graph": {
+      "solved": 54,
+      "cpu": 0.2012020000000001,
+      "expanded": 1348,
+      "by_depth": [
+        19,
+        18,
+        17
+      ]
+    },
+    "4d_node": {
+      "solved": 5,
+      "cpu": 0.3395859999999997,
+      "expanded": 2132,
+      "by_depth": [
+        4,
+        1,
+        0
+      ]
+    },
+    "frame": {
+      "solved": 3,
+      "cpu": 0.39047699999999796,
+      "expanded": 2164,
+      "by_depth": [
+        3,
+        0,
+        0
+      ]
+    },
+    "bonds": {
+      "solved": 45,
+      "cpu": 0.2687590000000024,
+      "expanded": 1492,
+      "by_depth": [
+        19,
+        13,
+        13
+      ]
+    },
+    "coherence": {
+      "solved": 26,
+      "cpu": 0.3038620000000014,
+      "expanded": 1796,
+      "by_depth": [
+        13,
+        9,
+        4
+      ]
+    },
+    "local": {
+      "solved": 44,
+      "cpu": 0.27799299999999816,
+      "expanded": 1508,
+      "by_depth": [
+        18,
+        13,
+        13
+      ]
+    },
+    "3d_graph+pdb0.35": {
+      "solved": 27,
+      "cpu": 0.3935920000000004,
+      "expanded": 1780,
+      "by_depth": [
+        18,
+        6,
+        3
+      ]
+    },
+    "3d_graph+pdb0.65": {
+      "solved": 46,
+      "cpu": 0.30376799999999893,
+      "expanded": 1484,
+      "by_depth": [
+        19,
+        14,
+        13
+      ]
+    },
+    "4d_graph+pdb0.35": {
+      "solved": 30,
+      "cpu": 0.3674890000000026,
+      "expanded": 1732,
+      "by_depth": [
+        18,
+        7,
+        5
+      ]
+    },
+    "4d_graph+pdb0.65": {
+      "solved": 50,
+      "cpu": 0.30722800000000206,
+      "expanded": 1412,
+      "by_depth": [
+        19,
+        17,
+        14
+      ]
+    },
+    "4d_node+pdb0.35": {
+      "solved": 11,
+      "cpu": 0.4548580000000024,
+      "expanded": 2036,
+      "by_depth": [
+        10,
+        1,
+        0
+      ]
+    },
+    "4d_node+pdb0.65": {
+      "solved": 9,
+      "cpu": 0.44909399999999877,
+      "expanded": 2068,
+      "by_depth": [
+        8,
+        1,
+        0
+      ]
+    }
+  },
+  "test": {
+    "bonds": {
+      "solved": 123,
+      "cpu": 0.857971,
+      "expanded": 5080,
+      "by_depth": [
+        54,
+        42,
+        27
+      ]
+    },
+    "sum": {
+      "solved": 34,
+      "cpu": 0.2896250000000027,
+      "expanded": 6544,
+      "by_depth": [
+        29,
+        3,
+        2
+      ]
+    },
+    "3d_graph": {
+      "solved": 142,
+      "cpu": 0.6874059999999966,
+      "expanded": 4792,
+      "by_depth": [
+        58,
+        47,
+        37
+      ]
+    },
+    "4d_node+pdb0.35": {
+      "solved": 29,
+      "cpu": 1.3602030000000038,
+      "expanded": 6632,
+      "by_depth": [
+        27,
+        1,
+        1
+      ]
+    },
+    "4d_graph": {
+      "solved": 168,
+      "cpu": 0.6403700000000008,
+      "expanded": 4360,
+      "by_depth": [
+        63,
+        59,
+        46
+      ]
+    },
+    "bonds_w16": {
+      "solved": 152,
+      "cpu": 2.3868159999999996,
+      "expanded": 17856,
+      "by_depth": [
+        61,
+        53,
+        38
+      ]
+    },
+    "bonds_w64": {
+      "solved": 169,
+      "cpu": 8.995329000000003,
+      "expanded": 63168,
+      "by_depth": [
+        64,
+        57,
+        48
+      ]
+    }
+  },
+  "confirmation": {
+    "bonds": {
+      "solved": 119,
+      "cpu": 0.9808079999999855,
+      "expanded": 5144,
+      "by_depth": [
+        57,
+        34,
+        28
+      ]
+    },
+    "3d_graph": {
+      "solved": 137,
+      "cpu": 0.8781220000000012,
+      "expanded": 4856,
+      "by_depth": [
+        61,
+        43,
+        33
+      ]
+    },
+    "4d_node+pdb0.35": {
+      "solved": 34,
+      "cpu": 1.6419900000000034,
+      "expanded": 6536,
+      "by_depth": [
+        29,
+        5,
+        0
+      ]
+    },
+    "4d_graph": {
+      "solved": 162,
+      "cpu": 0.8066280000000212,
+      "expanded": 4464,
+      "by_depth": [
+        61,
+        54,
+        47
+      ]
+    },
+    "bonds_w16": {
+      "solved": 146,
+      "cpu": 2.5284700000000058,
+      "expanded": 18304,
+      "by_depth": [
+        61,
+        48,
+        37
+      ]
+    },
+    "bonds_w64": {
+      "solved": 167,
+      "cpu": 9.441725999999985,
+      "expanded": 64192,
+      "by_depth": [
+        64,
+        55,
+        48
+      ]
+    }
+  },
+  "selected": {
+    "classical": "bonds",
+    "graph": "4d_graph",
+    "zero_target": "3d_graph",
+    "node_only": "4d_node+pdb0.35",
+    "pdb": "sum",
+    "hand": "bonds"
+  },
+  "validation_cpu_ratio": 0.7486335341328041
+}

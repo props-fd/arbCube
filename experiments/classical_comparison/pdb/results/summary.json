@@ -1,0 +1,1407 @@
+{
+  "paths_4d": {
+    "n": 192,
+    "methods": {
+      "sum": {
+        "solved": 41,
+        "per_walk": [
+          32,
+          7,
+          2
+        ],
+        "expanded": 7368,
+        "cpu_seconds": 0.38592599999998534
+      },
+      "square": {
+        "solved": 34,
+        "per_walk": [
+          28,
+          4,
+          2
+        ],
+        "expanded": 7584,
+        "cpu_seconds": 0.3888140000000053
+      },
+      "max": {
+        "solved": 33,
+        "per_walk": [
+          26,
+          6,
+          1
+        ],
+        "expanded": 7616,
+        "cpu_seconds": 0.3836920000000248
+      },
+      "stickers": {
+        "solved": 27,
+        "per_walk": [
+          23,
+          3,
+          1
+        ],
+        "expanded": 7784,
+        "cpu_seconds": 0.6056819999999821
+      },
+      "soft": {
+        "solved": 23,
+        "per_walk": [
+          22,
+          1,
+          0
+        ],
+        "expanded": 7896,
+        "cpu_seconds": 0.42735299999998766
+      },
+      "gnn": {
+        "solved": 54,
+        "per_walk": [
+          37,
+          13,
+          4
+        ],
+        "expanded": 7032,
+        "cpu_seconds": 5.033075999999976
+      },
+      "hybrid": {
+        "solved": 54,
+        "per_walk": [
+          38,
+          13,
+          3
+        ],
+        "expanded": 7016,
+        "cpu_seconds": 5.64364599999999
+      }
+    },
+    "contrasts": {
+      "hybrid minus sum": {
+        "difference": 0.06770833333333333,
+        "ci95": [
+          0.020833333333333332,
+          0.11979166666666667
+        ],
+        "ci97_5": [
+          0.010416666666666666,
+          0.125
+        ],
+        "win": 19,
+        "loss": 6
+      },
+      "hybrid minus square": {
+        "difference": 0.10416666666666667,
+        "ci95": [
+          0.046875,
+          0.16145833333333334
+        ],
+        "ci97_5": [
+          0.036458333333333336,
+          0.171875
+        ],
+        "win": 28,
+        "loss": 8
+      },
+      "hybrid minus max": {
+        "difference": 0.109375,
+        "ci95": [
+          0.046875,
+          0.171875
+        ],
+        "ci97_5": [
+          0.036458333333333336,
+          0.18229166666666666
+        ],
+        "win": 32,
+        "loss": 11
+      },
+      "hybrid minus stickers": {
+        "difference": 0.140625,
+        "ci95": [
+          0.09375,
+          0.1875
+        ],
+        "ci97_5": [
+          0.08854166666666667,
+          0.19791666666666666
+        ],
+        "win": 27,
+        "loss": 0
+      },
+      "hybrid minus soft": {
+        "difference": 0.16145833333333334,
+        "ci95": [
+          0.109375,
+          0.21354166666666666
+        ],
+        "ci97_5": [
+          0.10416666666666667,
+          0.22395833333333334
+        ],
+        "win": 32,
+        "loss": 1
+      },
+      "hybrid minus gnn": {
+        "difference": 0.0,
+        "ci95": [
+          -0.015625,
+          0.015625
+        ],
+        "ci97_5": [
+          -0.015625,
+          0.015625
+        ],
+        "win": 1,
+        "loss": 1
+      },
+      "hybrid minus hybrid": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci97_5": [
+          0.0,
+          0.0
+        ],
+        "win": 0,
+        "loss": 0
+      }
+    },
+    "examples": {
+      "6": {
+        "case": 63,
+        "scramble": "DBC ACD BAd dAC aBc aCd",
+        "solution": "aBd aCD dAc BAD ACd DBc"
+      },
+      "8": {
+        "case": 112,
+        "scramble": "DBC aCD DAc cBD dAB BAC CAb aBD",
+        "solution": "aBd CAB BAc dAb cBd DAC aCd DBc"
+      },
+      "10": {
+        "case": 169,
+        "scramble": "DBc CAB ABd dAC ACD ABd cBD ABD cBD bAd",
+        "solution": "bAD cBD cBD ACd dAc ABD CAb DBC"
+      }
+    },
+    "verified_paths": 266
+  },
+  "paths_5d": {
+    "n": 192,
+    "methods": {
+      "sum": {
+        "solved": 61,
+        "per_walk": [
+          41,
+          17,
+          3
+        ],
+        "expanded": 6872,
+        "cpu_seconds": 1.5208349999998987
+      },
+      "square": {
+        "solved": 63,
+        "per_walk": [
+          41,
+          19,
+          3
+        ],
+        "expanded": 6824,
+        "cpu_seconds": 1.5125700000000393
+      },
+      "max": {
+        "solved": 50,
+        "per_walk": [
+          35,
+          13,
+          2
+        ],
+        "expanded": 7176,
+        "cpu_seconds": 1.6200149999999738
+      },
+      "stickers": {
+        "solved": 39,
+        "per_walk": [
+          32,
+          5,
+          2
+        ],
+        "expanded": 7464,
+        "cpu_seconds": 4.4211560000000105
+      },
+      "soft": {
+        "solved": 34,
+        "per_walk": [
+          26,
+          8,
+          0
+        ],
+        "expanded": 7616,
+        "cpu_seconds": 1.7120979999999548
+      },
+      "gnn": {
+        "solved": 62,
+        "per_walk": [
+          41,
+          13,
+          8
+        ],
+        "expanded": 6888,
+        "cpu_seconds": 15.435774000000038
+      },
+      "hybrid": {
+        "solved": 88,
+        "per_walk": [
+          53,
+          26,
+          9
+        ],
+        "expanded": 6168,
+        "cpu_seconds": 14.947854999999969
+      }
+    },
+    "contrasts": {
+      "hybrid minus sum": {
+        "difference": 0.140625,
+        "ci95": [
+          0.09375,
+          0.19270833333333334
+        ],
+        "ci97_5": [
+          0.08854166666666667,
+          0.19791666666666666
+        ],
+        "win": 27,
+        "loss": 0
+      },
+      "hybrid minus square": {
+        "difference": 0.13020833333333334,
+        "ci95": [
+          0.07291666666666667,
+          0.1875
+        ],
+        "ci97_5": [
+          0.06770833333333333,
+          0.19791666666666666
+        ],
+        "win": 30,
+        "loss": 5
+      },
+      "hybrid minus max": {
+        "difference": 0.19791666666666666,
+        "ci95": [
+          0.13541666666666666,
+          0.2604166666666667
+        ],
+        "ci97_5": [
+          0.13020833333333334,
+          0.2708333333333333
+        ],
+        "win": 42,
+        "loss": 4
+      },
+      "hybrid minus stickers": {
+        "difference": 0.2552083333333333,
+        "ci95": [
+          0.19270833333333334,
+          0.3177083333333333
+        ],
+        "ci97_5": [
+          0.18229166666666666,
+          0.328125
+        ],
+        "win": 52,
+        "loss": 3
+      },
+      "hybrid minus soft": {
+        "difference": 0.28125,
+        "ci95": [
+          0.21875,
+          0.34375
+        ],
+        "ci97_5": [
+          0.21354166666666666,
+          0.3541666666666667
+        ],
+        "win": 54,
+        "loss": 0
+      },
+      "hybrid minus gnn": {
+        "difference": 0.13541666666666666,
+        "ci95": [
+          0.078125,
+          0.19270833333333334
+        ],
+        "ci97_5": [
+          0.06770833333333333,
+          0.203125
+        ],
+        "win": 32,
+        "loss": 6
+      },
+      "hybrid minus hybrid": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci97_5": [
+          0.0,
+          0.0
+        ],
+        "win": 0,
+        "loss": 0
+      }
+    },
+    "examples": {
+      "6": {
+        "case": 53,
+        "scramble": "EAD CAB dAC aDE bAc bAE",
+        "solution": "bAe bAC aDe dAc CAb EAd"
+      },
+      "8": {
+        "case": 128,
+        "scramble": "CAB aBC cDE DBE eAc dAe DAb bCe",
+        "solution": "bCE dAE DAB eAC DBe cDe aBc CAb"
+      },
+      "10": {
+        "case": 184,
+        "scramble": "DCE ABd bAd eAC CBe dAc eBC cDe cBE EBC",
+        "solution": "EBc cBe cDE eBc dAC CBE eAc bAD ABD DCe"
+      }
+    },
+    "verified_paths": 397
+  },
+  "strong_test": {
+    "n": 192,
+    "methods": {
+      "sum_w4_g0": {
+        "solved": 41,
+        "per_walk": [
+          28,
+          13,
+          0
+        ],
+        "expanded": 7157,
+        "cpu_seconds": 0.6716759999999979
+      },
+      "square_w4_g0": {
+        "solved": 37,
+        "per_walk": [
+          23,
+          12,
+          2
+        ],
+        "expanded": 7340,
+        "cpu_seconds": 0.679687000000019
+      },
+      "max_w4_g0": {
+        "solved": 39,
+        "per_walk": [
+          27,
+          11,
+          1
+        ],
+        "expanded": 7265,
+        "cpu_seconds": 0.7011800000000044
+      },
+      "stickers_w4_g0": {
+        "solved": 37,
+        "per_walk": [
+          28,
+          9,
+          0
+        ],
+        "expanded": 7290,
+        "cpu_seconds": 0.8721089999999592
+      },
+      "soft_w4_g0": {
+        "solved": 31,
+        "per_walk": [
+          23,
+          8,
+          0
+        ],
+        "expanded": 7509,
+        "cpu_seconds": 0.7562799999999683
+      },
+      "gnn_w4_g1": {
+        "solved": 65,
+        "per_walk": [
+          41,
+          20,
+          4
+        ],
+        "expanded": 6336,
+        "cpu_seconds": 3.9551440000000113
+      },
+      "stickers_w4_g0.75": {
+        "solved": 68,
+        "per_walk": [
+          42,
+          22,
+          4
+        ],
+        "expanded": 6249,
+        "cpu_seconds": 4.618066000000027
+      },
+      "stickers_w32_g0": {
+        "solved": 94,
+        "per_walk": [
+          56,
+          31,
+          7
+        ],
+        "expanded": 40839,
+        "cpu_seconds": 2.9846019999999527
+      },
+      "sum_w32_g0": {
+        "solved": 105,
+        "per_walk": [
+          56,
+          39,
+          10
+        ],
+        "expanded": 38378,
+        "cpu_seconds": 3.0973400000000026
+      }
+    },
+    "contrasts": {
+      "stickers_w4_g0.75 minus sum_w4_g0": {
+        "difference": 0.140625,
+        "ci95": [
+          0.08333333333333333,
+          0.19791666666666666
+        ],
+        "ci97_5": [
+          0.078125,
+          0.20833333333333334
+        ],
+        "win": 31,
+        "loss": 4
+      },
+      "stickers_w4_g0.75 minus square_w4_g0": {
+        "difference": 0.16145833333333334,
+        "ci95": [
+          0.09895833333333333,
+          0.22395833333333334
+        ],
+        "ci97_5": [
+          0.08854166666666667,
+          0.234375
+        ],
+        "win": 38,
+        "loss": 7
+      },
+      "stickers_w4_g0.75 minus max_w4_g0": {
+        "difference": 0.15104166666666666,
+        "ci95": [
+          0.08854166666666667,
+          0.21354166666666666
+        ],
+        "ci97_5": [
+          0.078125,
+          0.22395833333333334
+        ],
+        "win": 36,
+        "loss": 7
+      },
+      "stickers_w4_g0.75 minus stickers_w4_g0": {
+        "difference": 0.16145833333333334,
+        "ci95": [
+          0.109375,
+          0.21875
+        ],
+        "ci97_5": [
+          0.10416666666666667,
+          0.22395833333333334
+        ],
+        "win": 32,
+        "loss": 1
+      },
+      "stickers_w4_g0.75 minus soft_w4_g0": {
+        "difference": 0.19270833333333334,
+        "ci95": [
+          0.13541666666666666,
+          0.25
+        ],
+        "ci97_5": [
+          0.13020833333333334,
+          0.2604166666666667
+        ],
+        "win": 39,
+        "loss": 2
+      },
+      "stickers_w4_g0.75 minus gnn_w4_g1": {
+        "difference": 0.015625,
+        "ci95": [
+          0.0,
+          0.036458333333333336
+        ],
+        "ci97_5": [
+          0.0,
+          0.036458333333333336
+        ],
+        "win": 3,
+        "loss": 0
+      },
+      "stickers_w4_g0.75 minus stickers_w4_g0.75": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci97_5": [
+          0.0,
+          0.0
+        ],
+        "win": 0,
+        "loss": 0
+      },
+      "stickers_w4_g0.75 minus stickers_w32_g0": {
+        "difference": -0.13541666666666666,
+        "ci95": [
+          -0.19270833333333334,
+          -0.078125
+        ],
+        "ci97_5": [
+          -0.203125,
+          -0.07291666666666667
+        ],
+        "win": 5,
+        "loss": 31
+      },
+      "stickers_w4_g0.75 minus sum_w32_g0": {
+        "difference": -0.19270833333333334,
+        "ci95": [
+          -0.2552083333333333,
+          -0.13020833333333334
+        ],
+        "ci97_5": [
+          -0.265625,
+          -0.11979166666666667
+        ],
+        "win": 5,
+        "loss": 42
+      }
+    },
+    "examples": {
+      "8": {
+        "case": 108,
+        "scramble": "CBd CAb CAd ABC BAC CBD bCD DAb",
+        "solution": "DAB bCd CBd BAc ABc CAB CBd CBd"
+      },
+      "10": {
+        "case": 183,
+        "scramble": "bAc CAb BAD CAb BCd aBd CBD DBC bAD aCd",
+        "solution": "aCD bAd DBc aBD CBd BCD CAB BAd CAB bAC"
+      }
+    },
+    "verified_paths": 517
+  },
+  "time_test_5d": {
+    "n": 192,
+    "methods": {
+      "square_w4_g0.5": {
+        "solved": 88,
+        "per_walk": [
+          53,
+          26,
+          9
+        ],
+        "expanded": 6168,
+        "cpu_seconds": 15.542993000000038
+      },
+      "stickers_w64_g0": {
+        "solved": 134,
+        "per_walk": [
+          62,
+          48,
+          24
+        ],
+        "expanded": 78656,
+        "cpu_seconds": 14.885838000000078
+      },
+      "square_w4_g0": {
+        "solved": 63,
+        "per_walk": [
+          41,
+          19,
+          3
+        ],
+        "expanded": 6824,
+        "cpu_seconds": 1.8538719999998818
+      }
+    },
+    "contrasts": {
+      "square_w4_g0.5 minus square_w4_g0.5": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci97_5": [
+          0.0,
+          0.0
+        ],
+        "win": 0,
+        "loss": 0
+      },
+      "square_w4_g0.5 minus stickers_w64_g0": {
+        "difference": -0.23958333333333334,
+        "ci95": [
+          -0.3020833333333333,
+          -0.17708333333333334
+        ],
+        "ci97_5": [
+          -0.3125,
+          -0.16666666666666666
+        ],
+        "win": 3,
+        "loss": 49
+      },
+      "square_w4_g0.5 minus square_w4_g0": {
+        "difference": 0.13020833333333334,
+        "ci95": [
+          0.07291666666666667,
+          0.1875
+        ],
+        "ci97_5": [
+          0.06770833333333333,
+          0.19791666666666666
+        ],
+        "win": 30,
+        "loss": 5
+      }
+    },
+    "examples": {
+      "8": {
+        "case": 113,
+        "scramble": "ABe BAC BAD DAe aBD bCd CBe bCE",
+        "solution": "bCe CBE bCD aBd DAE BAc BCD ABE"
+      },
+      "10": {
+        "case": 183,
+        "scramble": "CBe aCD bAc BAD aDE ECD cAB ACe BAD dAb",
+        "solution": "dAB BAd ACE cAb ECd aDe BAd bAC aCd CBE"
+      }
+    },
+    "verified_paths": 285
+  },
+  "cache_test": {
+    "n": 192,
+    "methods": {
+      "graph_w4": {
+        "solved": 84,
+        "per_walk": [
+          54,
+          25,
+          5
+        ],
+        "expanded": 5632,
+        "cpu_seconds": 0.5543030000000098
+      },
+      "node_w4": {
+        "solved": 78,
+        "per_walk": [
+          54,
+          19,
+          5
+        ],
+        "expanded": 5841,
+        "cpu_seconds": 0.5359510000000096
+      },
+      "sum_w4": {
+        "solved": 59,
+        "per_walk": [
+          48,
+          7,
+          4
+        ],
+        "expanded": 6452,
+        "cpu_seconds": 0.5682180000000123
+      },
+      "square_w4": {
+        "solved": 58,
+        "per_walk": [
+          45,
+          11,
+          2
+        ],
+        "expanded": 6499,
+        "cpu_seconds": 0.5726220000000257
+      },
+      "graph_w16": {
+        "solved": 112,
+        "per_walk": [
+          61,
+          37,
+          14
+        ],
+        "expanded": 18187,
+        "cpu_seconds": 1.298338000000017
+      },
+      "node_w16": {
+        "solved": 107,
+        "per_walk": [
+          61,
+          35,
+          11
+        ],
+        "expanded": 18776,
+        "cpu_seconds": 1.315863999999996
+      },
+      "sum_w16": {
+        "solved": 86,
+        "per_walk": [
+          58,
+          22,
+          6
+        ],
+        "expanded": 21346,
+        "cpu_seconds": 1.4873319999999879
+      },
+      "square_w16": {
+        "solved": 88,
+        "per_walk": [
+          58,
+          22,
+          8
+        ],
+        "expanded": 21173,
+        "cpu_seconds": 1.505995999999982
+      },
+      "graph_w32": {
+        "solved": 128,
+        "per_walk": [
+          62,
+          40,
+          26
+        ],
+        "expanded": 32596,
+        "cpu_seconds": 2.246585999999983
+      },
+      "node_w32": {
+        "solved": 121,
+        "per_walk": [
+          62,
+          39,
+          20
+        ],
+        "expanded": 34080,
+        "cpu_seconds": 2.314674000000025
+      },
+      "sum_w32": {
+        "solved": 102,
+        "per_walk": [
+          62,
+          31,
+          9
+        ],
+        "expanded": 38309,
+        "cpu_seconds": 2.5509780000000024
+      },
+      "square_w32": {
+        "solved": 98,
+        "per_walk": [
+          60,
+          26,
+          12
+        ],
+        "expanded": 39556,
+        "cpu_seconds": 2.6552869999999924
+      }
+    },
+    "contrasts": {
+      "graph_w32 minus graph_w4": {
+        "difference": 0.22916666666666666,
+        "ci95": [
+          0.171875,
+          0.2864583333333333
+        ],
+        "ci97_5": [
+          0.16666666666666666,
+          0.296875
+        ],
+        "win": 44,
+        "loss": 0
+      },
+      "graph_w32 minus node_w4": {
+        "difference": 0.2604166666666667,
+        "ci95": [
+          0.203125,
+          0.3229166666666667
+        ],
+        "ci97_5": [
+          0.19270833333333334,
+          0.3333333333333333
+        ],
+        "win": 50,
+        "loss": 0
+      },
+      "graph_w32 minus sum_w4": {
+        "difference": 0.359375,
+        "ci95": [
+          0.296875,
+          0.4270833333333333
+        ],
+        "ci97_5": [
+          0.2864583333333333,
+          0.4375
+        ],
+        "win": 69,
+        "loss": 0
+      },
+      "graph_w32 minus square_w4": {
+        "difference": 0.3645833333333333,
+        "ci95": [
+          0.296875,
+          0.4322916666666667
+        ],
+        "ci97_5": [
+          0.2864583333333333,
+          0.4427083333333333
+        ],
+        "win": 71,
+        "loss": 1
+      },
+      "graph_w32 minus graph_w16": {
+        "difference": 0.08333333333333333,
+        "ci95": [
+          0.046875,
+          0.11979166666666667
+        ],
+        "ci97_5": [
+          0.041666666666666664,
+          0.125
+        ],
+        "win": 16,
+        "loss": 0
+      },
+      "graph_w32 minus node_w16": {
+        "difference": 0.109375,
+        "ci95": [
+          0.06770833333333333,
+          0.15104166666666666
+        ],
+        "ci97_5": [
+          0.0625,
+          0.16145833333333334
+        ],
+        "win": 21,
+        "loss": 0
+      },
+      "graph_w32 minus sum_w16": {
+        "difference": 0.21875,
+        "ci95": [
+          0.16145833333333334,
+          0.2760416666666667
+        ],
+        "ci97_5": [
+          0.15625,
+          0.2864583333333333
+        ],
+        "win": 43,
+        "loss": 1
+      },
+      "graph_w32 minus square_w16": {
+        "difference": 0.20833333333333334,
+        "ci95": [
+          0.15104166666666666,
+          0.265625
+        ],
+        "ci97_5": [
+          0.14583333333333334,
+          0.2760416666666667
+        ],
+        "win": 41,
+        "loss": 1
+      },
+      "graph_w32 minus graph_w32": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci97_5": [
+          0.0,
+          0.0
+        ],
+        "win": 0,
+        "loss": 0
+      },
+      "graph_w32 minus node_w32": {
+        "difference": 0.036458333333333336,
+        "ci95": [
+          0.005208333333333333,
+          0.07291666666666667
+        ],
+        "ci97_5": [
+          0.0,
+          0.078125
+        ],
+        "win": 9,
+        "loss": 2
+      },
+      "graph_w32 minus sum_w32": {
+        "difference": 0.13541666666666666,
+        "ci95": [
+          0.08854166666666667,
+          0.1875
+        ],
+        "ci97_5": [
+          0.078125,
+          0.19270833333333334
+        ],
+        "win": 28,
+        "loss": 2
+      },
+      "graph_w32 minus square_w32": {
+        "difference": 0.15625,
+        "ci95": [
+          0.10416666666666667,
+          0.20833333333333334
+        ],
+        "ci97_5": [
+          0.09895833333333333,
+          0.21875
+        ],
+        "win": 32,
+        "loss": 2
+      }
+    },
+    "examples": {
+      "8": {
+        "case": 127,
+        "scramble": "bAD BAc BAd DBc DAc aBc cAb BCd",
+        "solution": "BCD cAB aBC DAb BAC DAC BCD bAd"
+      },
+      "10": {
+        "case": 184,
+        "scramble": "DBC CBd bAD aBD ABd bCd dAC dAb DAb DAc",
+        "solution": "DAB dAc dBC DBC bCD ABD aBd bAd CBD DBc"
+      }
+    },
+    "verified_paths": 1121
+  },
+  "cache_confirmation_test": {
+    "n": 384,
+    "methods": {
+      "graph_w32": {
+        "solved": 288,
+        "per_walk": [
+          126,
+          103,
+          59
+        ],
+        "expanded": 58002,
+        "cpu_seconds": 4.132819999999988
+      },
+      "node_w32": {
+        "solved": 270,
+        "per_walk": [
+          124,
+          97,
+          49
+        ],
+        "expanded": 62151,
+        "cpu_seconds": 4.087415000000032
+      },
+      "source_graph_w32": {
+        "solved": 284,
+        "per_walk": [
+          124,
+          102,
+          58
+        ],
+        "expanded": 59076,
+        "cpu_seconds": 4.0780519999999285
+      },
+      "source_node_w32": {
+        "solved": 261,
+        "per_walk": [
+          125,
+          92,
+          44
+        ],
+        "expanded": 64326,
+        "cpu_seconds": 4.3819250000000665
+      },
+      "sum_w32": {
+        "solved": 207,
+        "per_walk": [
+          116,
+          67,
+          24
+        ],
+        "expanded": 76902,
+        "cpu_seconds": 5.309858999999975
+      },
+      "square_w32": {
+        "solved": 182,
+        "per_walk": [
+          110,
+          53,
+          19
+        ],
+        "expanded": 83404,
+        "cpu_seconds": 5.65723000000002
+      },
+      "classic:-1:2:no_w32": {
+        "solved": 203,
+        "per_walk": [
+          116,
+          64,
+          23
+        ],
+        "expanded": 77999,
+        "cpu_seconds": 5.231364999999961
+      },
+      "classic:-1:2:no_w24": {
+        "solved": 192,
+        "per_walk": [
+          114,
+          57,
+          21
+        ],
+        "expanded": 60824,
+        "cpu_seconds": 4.2448050000001345
+      },
+      "hand_t2": {
+        "solved": 357,
+        "per_walk": [
+          127,
+          126,
+          104
+        ],
+        "expanded": 42962,
+        "cpu_seconds": 2.4865499999999914
+      },
+      "local_t2": {
+        "solved": 358,
+        "per_walk": [
+          128,
+          126,
+          104
+        ],
+        "expanded": 42722,
+        "cpu_seconds": 2.4873979999999936
+      },
+      "pair_t1": {
+        "solved": 264,
+        "per_walk": [
+          120,
+          95,
+          49
+        ],
+        "expanded": 64535,
+        "cpu_seconds": 11.600108999999973
+      }
+    },
+    "contrasts": {
+      "graph_w32 minus graph_w32": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci97_5": [
+          0.0,
+          0.0
+        ],
+        "win": 0,
+        "loss": 0
+      },
+      "graph_w32 minus node_w32": {
+        "difference": 0.046875,
+        "ci95": [
+          0.026041666666666668,
+          0.0703125
+        ],
+        "ci97_5": [
+          0.0234375,
+          0.07291666666666667
+        ],
+        "win": 19,
+        "loss": 1
+      },
+      "graph_w32 minus source_graph_w32": {
+        "difference": 0.010416666666666666,
+        "ci95": [
+          -0.013020833333333334,
+          0.033854166666666664
+        ],
+        "ci97_5": [
+          -0.015625,
+          0.036458333333333336
+        ],
+        "win": 12,
+        "loss": 8
+      },
+      "graph_w32 minus source_node_w32": {
+        "difference": 0.0703125,
+        "ci95": [
+          0.044270833333333336,
+          0.09895833333333333
+        ],
+        "ci97_5": [
+          0.0390625,
+          0.1015625
+        ],
+        "win": 29,
+        "loss": 2
+      },
+      "graph_w32 minus sum_w32": {
+        "difference": 0.2109375,
+        "ci95": [
+          0.171875,
+          0.2526041666666667
+        ],
+        "ci97_5": [
+          0.16666666666666666,
+          0.2578125
+        ],
+        "win": 82,
+        "loss": 1
+      },
+      "graph_w32 minus square_w32": {
+        "difference": 0.2760416666666667,
+        "ci95": [
+          0.23177083333333334,
+          0.3203125
+        ],
+        "ci97_5": [
+          0.2265625,
+          0.328125
+        ],
+        "win": 107,
+        "loss": 1
+      },
+      "graph_w32 minus classic:-1:2:no_w32": {
+        "difference": 0.22135416666666666,
+        "ci95": [
+          0.1796875,
+          0.265625
+        ],
+        "ci97_5": [
+          0.17447916666666666,
+          0.2708333333333333
+        ],
+        "win": 88,
+        "loss": 3
+      },
+      "graph_w32 minus classic:-1:2:no_w24": {
+        "difference": 0.25,
+        "ci95": [
+          0.20833333333333334,
+          0.2942708333333333
+        ],
+        "ci97_5": [
+          0.20052083333333334,
+          0.2994791666666667
+        ],
+        "win": 99,
+        "loss": 3
+      },
+      "graph_w32 minus hand_t2": {
+        "difference": -0.1796875,
+        "ci95": [
+          -0.21875,
+          -0.140625
+        ],
+        "ci97_5": [
+          -0.2265625,
+          -0.1328125
+        ],
+        "win": 6,
+        "loss": 75
+      },
+      "graph_w32 minus local_t2": {
+        "difference": -0.18229166666666666,
+        "ci95": [
+          -0.22135416666666666,
+          -0.14322916666666666
+        ],
+        "ci97_5": [
+          -0.2265625,
+          -0.13802083333333334
+        ],
+        "win": 4,
+        "loss": 74
+      },
+      "graph_w32 minus pair_t1": {
+        "difference": 0.0625,
+        "ci95": [
+          0.028645833333333332,
+          0.09895833333333333
+        ],
+        "ci97_5": [
+          0.0234375,
+          0.10416666666666667
+        ],
+        "win": 36,
+        "loss": 12
+      },
+      "source_graph_w32 minus graph_w32": {
+        "difference": -0.010416666666666666,
+        "ci95": [
+          -0.033854166666666664,
+          0.013020833333333334
+        ],
+        "ci97_5": [
+          -0.036458333333333336,
+          0.015625
+        ],
+        "win": 8,
+        "loss": 12
+      },
+      "source_graph_w32 minus node_w32": {
+        "difference": 0.036458333333333336,
+        "ci95": [
+          0.005208333333333333,
+          0.06516927083332766
+        ],
+        "ci97_5": [
+          0.0026041666666666665,
+          0.0703125
+        ],
+        "win": 25,
+        "loss": 11
+      },
+      "source_graph_w32 minus source_graph_w32": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci97_5": [
+          0.0,
+          0.0
+        ],
+        "win": 0,
+        "loss": 0
+      },
+      "source_graph_w32 minus source_node_w32": {
+        "difference": 0.059895833333333336,
+        "ci95": [
+          0.028645833333333332,
+          0.09114583333333333
+        ],
+        "ci97_5": [
+          0.0234375,
+          0.09635416666666667
+        ],
+        "win": 32,
+        "loss": 9
+      },
+      "source_graph_w32 minus sum_w32": {
+        "difference": 0.20052083333333334,
+        "ci95": [
+          0.16145833333333334,
+          0.2421875
+        ],
+        "ci97_5": [
+          0.15625,
+          0.24739583333333334
+        ],
+        "win": 80,
+        "loss": 3
+      },
+      "source_graph_w32 minus square_w32": {
+        "difference": 0.265625,
+        "ci95": [
+          0.22395833333333334,
+          0.3098958333333333
+        ],
+        "ci97_5": [
+          0.21875,
+          0.3177083333333333
+        ],
+        "win": 103,
+        "loss": 1
+      },
+      "source_graph_w32 minus classic:-1:2:no_w32": {
+        "difference": 0.2109375,
+        "ci95": [
+          0.171875,
+          0.2526041666666667
+        ],
+        "ci97_5": [
+          0.1640625,
+          0.2578125
+        ],
+        "win": 83,
+        "loss": 2
+      },
+      "source_graph_w32 minus classic:-1:2:no_w24": {
+        "difference": 0.23958333333333334,
+        "ci95": [
+          0.19791666666666666,
+          0.28125
+        ],
+        "ci97_5": [
+          0.19270833333333334,
+          0.2890625
+        ],
+        "win": 94,
+        "loss": 2
+      },
+      "source_graph_w32 minus hand_t2": {
+        "difference": -0.19010416666666666,
+        "ci95": [
+          -0.23177083333333334,
+          -0.1484375
+        ],
+        "ci97_5": [
+          -0.23697916666666666,
+          -0.14322916666666666
+        ],
+        "win": 7,
+        "loss": 80
+      },
+      "source_graph_w32 minus local_t2": {
+        "difference": -0.19270833333333334,
+        "ci95": [
+          -0.23177083333333334,
+          -0.15364583333333334
+        ],
+        "ci97_5": [
+          -0.23958333333333334,
+          -0.14583333333333334
+        ],
+        "win": 5,
+        "loss": 79
+      },
+      "source_graph_w32 minus pair_t1": {
+        "difference": 0.052083333333333336,
+        "ci95": [
+          0.013020833333333334,
+          0.09114583333333333
+        ],
+        "ci97_5": [
+          0.0078125,
+          0.09895833333333333
+        ],
+        "win": 40,
+        "loss": 20
+      }
+    },
+    "examples": {
+      "6": {
+        "case": 115,
+        "scramble": "cAD ABD cBD bAc aBd ACd",
+        "solution": "ACD aBD bAC ABd cAB cBd"
+      },
+      "8": {
+        "case": 248,
+        "scramble": "BAD CAd aBc ABd cAD DAc ABC BAC",
+        "solution": "BAc ABc DAC cAd aBC ABD CAD BAd"
+      },
+      "10": {
+        "case": 383,
+        "scramble": "aBD ABd ABc bAC BAc DAB ABC cAB BAd aCD",
+        "solution": "aCd BAD cAb ABc DAb bAc BAC ABD ACd aBd"
+      }
+    },
+    "verified_paths": 2866
+  }
+}

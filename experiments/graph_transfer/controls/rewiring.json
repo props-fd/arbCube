@@ -1,0 +1,6 @@
+{
+  "permutation": [8, 1, 6, 3, 4, 5, 0, 7, 2],
+  "original_undirected_edges": 12,
+  "retained_undirected_edges": 6,
+  "rng_seed": 78117
+}

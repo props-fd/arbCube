@@ -1,0 +1,93 @@
+{
+  "archive_sha256": "5bb89a55cfcc1133c61c997a8b1f2d197657c38f4cc08b3b7414174706f683bf",
+  "checkpoint": "cubetransfer/out_slot/gnn_333.pt",
+  "checkpoint_sha256": "e49a07be1c12b4504e92b0cae70b993dc53e0abbafff926eb7c92c547a828139",
+  "seed": 8365173,
+  "width": 32,
+  "slack": 4,
+  "batch_size": 3,
+  "python": "3.10.20",
+  "torch": "2.12.0",
+  "numpy": "2.2.6",
+  "device": "cpu",
+  "threads": 1,
+  "parameters": {
+    "pretrained": 350084,
+    "stickers": 0,
+    "switch": 350084
+  },
+  "puzzles": {
+    "444": {
+      "slots": 56,
+      "stickers": 96,
+      "moves": 18,
+      "inner_moves": 12
+    },
+    "555": {
+      "slots": 98,
+      "stickers": 150,
+      "moves": 24,
+      "inner_moves": 12
+    }
+  },
+  "elapsed_seconds": {
+    "444/4/outer/pretrained": 1.476598915993236,
+    "444/4/outer/stickers": 0.01640320901060477,
+    "444/4/outer/switch": 1.6046970000024885,
+    "444/4/inner/pretrained": 2.2614757499832194,
+    "444/4/inner/stickers": 0.02692766601103358,
+    "444/4/inner/switch": 2.0311551250051707,
+    "444/6/outer/pretrained": 2.662747042020783,
+    "444/6/outer/stickers": 0.04220224998425692,
+    "444/6/outer/switch": 2.7119033329945523,
+    "444/6/inner/pretrained": 4.649273707997054,
+    "444/6/inner/stickers": 0.039285791979637,
+    "444/6/inner/switch": 4.712530791992322,
+    "555/4/outer/pretrained": 3.100965374993393,
+    "555/4/outer/stickers": 0.03903791698394343,
+    "555/4/outer/switch": 3.358014875004301,
+    "555/4/inner/pretrained": 4.252722040982917,
+    "555/4/inner/stickers": 0.03570945802493952,
+    "555/4/inner/switch": 3.6420205000031274,
+    "555/6/outer/pretrained": 7.116735834017163,
+    "555/6/outer/stickers": 0.0787179580074735,
+    "555/6/outer/switch": 7.965606541984016,
+    "555/6/inner/pretrained": 9.032380166987423,
+    "555/6/inner/stickers": 0.08785979202366434,
+    "555/6/inner/switch": 8.922247374983272
+  },
+  "route_counts": {
+    "444/4/outer": {
+      "pretrained": 1215,
+      "stickers": 2105
+    },
+    "444/4/inner": {
+      "pretrained": 116,
+      "stickers": 4228
+    },
+    "444/6/outer": {
+      "pretrained": 2322,
+      "stickers": 3494
+    },
+    "444/6/inner": {
+      "pretrained": 78,
+      "stickers": 10282
+    },
+    "555/4/outer": {
+      "pretrained": 1128,
+      "stickers": 2688
+    },
+    "555/4/inner": {
+      "pretrained": 161,
+      "stickers": 3911
+    },
+    "555/6/outer": {
+      "pretrained": 1522,
+      "stickers": 7478
+    },
+    "555/6/inner": {
+      "pretrained": 170,
+      "stickers": 9918
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "test": {
+    "3d_graph": {
+      "solves": 142,
+      "paired_gain": 0.09895833333333333,
+      "ci95": [
+        0.036458333333333336,
+        0.16145833333333334
+      ],
+      "only_graph": 28,
+      "only_rule": 9
+    },
+    "4d_graph": {
+      "solves": 168,
+      "paired_gain": 0.234375,
+      "ci95": [
+        0.17708333333333334,
+        0.296875
+      ],
+      "only_graph": 46,
+      "only_rule": 1
+    },
+    "4d_node+pdb0.35": {
+      "solves": 29,
+      "paired_gain": -0.4895833333333333,
+      "ci95": [
+        -0.5572916666666666,
+        -0.421875
+      ],
+      "only_graph": 0,
+      "only_rule": 94
+    },
+    "bonds": {
+      "solves": 123,
+      "paired_gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "only_graph": 0,
+      "only_rule": 0
+    },
+    "bonds_w16": {
+      "solves": 152,
+      "paired_gain": 0.15104166666666666,
+      "ci95": [
+        0.10416666666666667,
+        0.203125
+      ],
+      "only_graph": 29,
+      "only_rule": 0
+    },
+    "bonds_w64": {
+      "solves": 169,
+      "paired_gain": 0.23958333333333334,
+      "ci95": [
+        0.18229166666666666,
+        0.3020833333333333
+      ],
+      "only_graph": 46,
+      "only_rule": 0
+    },
+    "sum": {
+      "solves": 34,
+      "paired_gain": -0.4635416666666667,
+      "ci95": [
+        -0.53125,
+        -0.390625
+      ],
+      "only_graph": 1,
+      "only_rule": 90
+    }
+  },
+  "confirmation": {
+    "3d_graph": {
+      "solves": 137,
+      "paired_gain": 0.09375,
+      "ci95": [
+        0.03125,
+        0.15625
+      ],
+      "only_graph": 28,
+      "only_rule": 10
+    },
+    "4d_graph": {
+      "solves": 162,
+      "paired_gain": 0.22395833333333334,
+      "ci95": [
+        0.16666666666666666,
+        0.2864583333333333
+      ],
+      "only_graph": 45,
+      "only_rule": 2
+    },
+    "4d_node+pdb0.35": {
+      "solves": 34,
+      "paired_gain": -0.4427083333333333,
+      "ci95": [
+        -0.515625,
+        -0.3697916666666667
+      ],
+      "only_graph": 1,
+      "only_rule": 86
+    },
+    "bonds": {
+      "solves": 119,
+      "paired_gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "only_graph": 0,
+      "only_rule": 0
+    },
+    "bonds_w16": {
+      "solves": 146,
+      "paired_gain": 0.140625,
+      "ci95": [
+        0.09375,
+        0.19270833333333334
+      ],
+      "only_graph": 27,
+      "only_rule": 0
+    },
+    "bonds_w64": {
+      "solves": 167,
+      "paired_gain": 0.25,
+      "ci95": [
+        0.19270833333333334,
+        0.3125
+      ],
+      "only_graph": 48,
+      "only_rule": 0
+    }
+  }
+}

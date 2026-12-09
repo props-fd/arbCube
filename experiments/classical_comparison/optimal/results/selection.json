@@ -1,0 +1,83 @@
+[
+  {
+    "config": [
+      "sum",
+      0,
+      "all"
+    ],
+    "expanded": 2425,
+    "seconds": 0.16178179104463197
+  },
+  {
+    "config": [
+      "square",
+      0,
+      "all"
+    ],
+    "expanded": 1875,
+    "seconds": 0.11306108007556759
+  },
+  {
+    "config": [
+      "sum_stickers",
+      0,
+      "all"
+    ],
+    "expanded": 2491,
+    "seconds": 0.14617087406804785
+  },
+  {
+    "config": [
+      "square",
+      0.25,
+      "root"
+    ],
+    "expanded": 1840,
+    "seconds": 0.14753437202307396
+  },
+  {
+    "config": [
+      "square",
+      0.5,
+      "root"
+    ],
+    "expanded": 1816,
+    "seconds": 0.14269670491921715
+  },
+  {
+    "config": [
+      "square",
+      1.0,
+      "root"
+    ],
+    "expanded": 2199,
+    "seconds": 0.16619896198972128
+  },
+  {
+    "config": [
+      "square",
+      0.25,
+      "all"
+    ],
+    "expanded": 1755,
+    "seconds": 0.3812430419784505
+  },
+  {
+    "config": [
+      "square",
+      0.5,
+      "all"
+    ],
+    "expanded": 1546,
+    "seconds": 0.3620937899686396
+  },
+  {
+    "config": [
+      "square",
+      1.0,
+      "all"
+    ],
+    "expanded": 2043,
+    "seconds": 0.45721875404706225
+  }
+]

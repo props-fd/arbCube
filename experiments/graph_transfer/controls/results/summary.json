@@ -1,0 +1,204 @@
+{
+  "source_validation_cross_entropy": {
+    "grid": [
+      2.020254135131836,
+      2.0083744525909424,
+      1.9890658855438232
+    ],
+    "self": [
+      2.0275473594665527,
+      2.0129661560058594,
+      2.0146090984344482
+    ],
+    "rewired": [
+      2.0079126358032227,
+      2.0114612579345703,
+      2.0026917457580566
+    ]
+  },
+  "dimensions": {
+    "3": {
+      "endpoints": 128,
+      "counts_by_seed": {
+        "grid": [
+          71,
+          73,
+          78
+        ],
+        "rewired": [
+          74,
+          73,
+          75
+        ],
+        "self": [
+          64,
+          74,
+          75
+        ]
+      },
+      "mean_solve_rates": {
+        "grid": 0.578125,
+        "rewired": 0.578125,
+        "self": 0.5546875
+      },
+      "contrasts": {
+        "grid_minus_rewired": {
+          "mean": 0.0,
+          "paired_endpoint_ci95": [
+            -0.028645833333333332,
+            0.028645833333333332
+          ],
+          "grid_only_by_seed": [
+            3,
+            4,
+            5
+          ],
+          "control_only_by_seed": [
+            6,
+            4,
+            2
+          ]
+        },
+        "grid_minus_self": {
+          "mean": 0.0234375,
+          "paired_endpoint_ci95": [
+            -8.673617379884035e-19,
+            0.049479166666666664
+          ],
+          "grid_only_by_seed": [
+            7,
+            4,
+            5
+          ],
+          "control_only_by_seed": [
+            0,
+            5,
+            2
+          ]
+        }
+      }
+    },
+    "4": {
+      "endpoints": 128,
+      "counts_by_seed": {
+        "grid": [
+          58,
+          67,
+          71
+        ],
+        "rewired": [
+          58,
+          69,
+          67
+        ],
+        "self": [
+          53,
+          69,
+          55
+        ]
+      },
+      "mean_solve_rates": {
+        "grid": 0.5104166666666666,
+        "rewired": 0.5052083333333334,
+        "self": 0.4609375
+      },
+      "contrasts": {
+        "grid_minus_rewired": {
+          "mean": 0.005208333333333333,
+          "paired_endpoint_ci95": [
+            -0.04166666666666666,
+            0.049479166666666664
+          ],
+          "grid_only_by_seed": [
+            8,
+            11,
+            14
+          ],
+          "control_only_by_seed": [
+            8,
+            13,
+            10
+          ]
+        },
+        "grid_minus_self": {
+          "mean": 0.049479166666666664,
+          "paired_endpoint_ci95": [
+            0.0,
+            0.09895833333333334
+          ],
+          "grid_only_by_seed": [
+            14,
+            7,
+            27
+          ],
+          "control_only_by_seed": [
+            9,
+            9,
+            11
+          ]
+        }
+      }
+    },
+    "5": {
+      "endpoints": 128,
+      "counts_by_seed": {
+        "grid": [
+          62,
+          60,
+          52
+        ],
+        "rewired": [
+          54,
+          57,
+          56
+        ],
+        "self": [
+          52,
+          57,
+          52
+        ]
+      },
+      "mean_solve_rates": {
+        "grid": 0.453125,
+        "rewired": 0.4348958333333333,
+        "self": 0.4192708333333333
+      },
+      "contrasts": {
+        "grid_minus_rewired": {
+          "mean": 0.018229166666666668,
+          "paired_endpoint_ci95": [
+            -0.026041666666666664,
+            0.05989583333333333
+          ],
+          "grid_only_by_seed": [
+            12,
+            18,
+            10
+          ],
+          "control_only_by_seed": [
+            4,
+            15,
+            14
+          ]
+        },
+        "grid_minus_self": {
+          "mean": 0.033854166666666664,
+          "paired_endpoint_ci95": [
+            -0.013020833333333334,
+            0.08333333333333331
+          ],
+          "grid_only_by_seed": [
+            12,
+            16,
+            16
+          ],
+          "control_only_by_seed": [
+            2,
+            13,
+            16
+          ]
+        }
+      }
+    }
+  }
+}

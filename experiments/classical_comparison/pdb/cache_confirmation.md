@@ -1,0 +1,7 @@
+# Prospective confirmation of cached graph weights
+
+After seeing the first 192 4D evaluation cases, fix width 32 and the training algorithm. Test 384 fresh cases, 128 per generating length of 6, 8 and 10, disjoint from earlier studies and training. Keep the fitted target graph and node-only checkpoints. For a separate zero-shot test, train the same pair of models on 4,096 3D walks and 512 3D validation examples without 4D updates.
+
+Strengthen the classical baseline. In a separate 72-case 4D validation suite, allow inverse, uniform, or proportional weighting by the piece's initial pattern distance plus one, optionally equalizing the contribution of piece types, with exponents one/two on successor distance. Choose classical hyperparameters by full solves, deterministic tie breaks on expanded count and class order. All use identical exact oriented-cubie tables and an all-child three-turn perimeter. Compare this validated baseline and the usual unweighted-sum PDB at width 32. Give the validated rule widths 16/24/32/40/48/64 to select a classical setting matching the measured CPU cost of the fixed target GNN on validation. Retain all moves, node counts and time.
+
+Treat target-GNN minus best classical and target-GNN minus node-only as co-primary comparisons, pairing starts and resampling within walk length, report individual 97.5% intervals for the two comparisons. Keep target-trained versus 3D-only models labeled. Repeated paths across methods are separate test trials.

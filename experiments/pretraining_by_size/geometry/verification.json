@@ -1,0 +1,67 @@
+{
+  "geometry": [
+    {
+      "n": 2,
+      "d": 3,
+      "stickers": 24,
+      "moves": 12,
+      "undirected_edges": 24
+    },
+    {
+      "n": 3,
+      "d": 3,
+      "stickers": 54,
+      "moves": 18,
+      "undirected_edges": 72
+    },
+    {
+      "n": 4,
+      "d": 3,
+      "stickers": 96,
+      "moves": 24,
+      "undirected_edges": 144
+    },
+    {
+      "n": 5,
+      "d": 3,
+      "stickers": 150,
+      "moves": 30,
+      "undirected_edges": 240
+    },
+    {
+      "n": 2,
+      "d": 4,
+      "stickers": 64,
+      "moves": 48,
+      "undirected_edges": 96
+    },
+    {
+      "n": 3,
+      "d": 4,
+      "stickers": 216,
+      "moves": 72,
+      "undirected_edges": 432
+    },
+    {
+      "n": 4,
+      "d": 4,
+      "stickers": 512,
+      "moves": 96,
+      "undirected_edges": 1152
+    },
+    {
+      "n": 5,
+      "d": 4,
+      "stickers": 1000,
+      "moves": 120,
+      "undirected_edges": 2400
+    }
+  ],
+  "matched_archive_moves": 300,
+  "independently_replayed_cfop": {
+    "0": 76,
+    "1": 100,
+    "2": 100,
+    "99": 100
+  }
+}

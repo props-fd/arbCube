@@ -1,0 +1,58 @@
+{
+  "torch": "2.12.0",
+  "torch_geometric": "2.7.0",
+  "weights_sha256": "35f08562127cc6b5447f4473a8801acb41c50049bdbb6963f6217f4ed7d5c21c",
+  "dimensions": {
+    "3": {
+      "stickers": 54,
+      "actions": 12,
+      "exact_actions": 12,
+      "candidate_edges": 3096,
+      "active_edges": 2700,
+      "best_sender_correct": 648,
+      "active_senders_correct": 252,
+      "soft_color_argmax_checks": 648,
+      "max_probability_error": 1.1920928955078125e-07,
+      "max_color_distribution_error": 1.7881393432617188e-07,
+      "distinct_canonical_blocks": 2,
+      "canonical_block_sizes": [
+        9,
+        12
+      ]
+    },
+    "4": {
+      "stickers": 216,
+      "actions": 48,
+      "exact_actions": 48,
+      "candidate_edges": 46656,
+      "active_edges": 40176,
+      "best_sender_correct": 10368,
+      "active_senders_correct": 3888,
+      "soft_color_argmax_checks": 10368,
+      "max_probability_error": 1.1920928955078125e-07,
+      "max_color_distribution_error": 1.7881393432617188e-07,
+      "distinct_canonical_blocks": 2,
+      "canonical_block_sizes": [
+        9,
+        12
+      ]
+    },
+    "5": {
+      "stickers": 810,
+      "actions": 120,
+      "exact_actions": 120,
+      "candidate_edges": 421200,
+      "active_edges": 359640,
+      "best_sender_correct": 97200,
+      "active_senders_correct": 35640,
+      "soft_color_argmax_checks": 97200,
+      "max_probability_error": 1.1920928955078125e-07,
+      "max_color_distribution_error": 1.7881393432617188e-07,
+      "distinct_canonical_blocks": 2,
+      "canonical_block_sizes": [
+        9,
+        12
+      ]
+    }
+  }
+}

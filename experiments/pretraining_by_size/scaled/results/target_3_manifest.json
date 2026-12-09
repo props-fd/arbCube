@@ -1,0 +1,15 @@
+{
+  "size": 3,
+  "dimension": 4,
+  "training_examples": 32768,
+  "generator_seed": 197631,
+  "reserved_count": 1928,
+  "reserved_sha256": "f54b85cf68f4633c9f88c7cc5f685858454dbdcde3f1f5cd64849af6720c5fb7",
+  "target_sha256": "68ddb64b4e31696b7099ced04c1fdedb5c077ab56e91bcb515105be723efc1af",
+  "mean_eligible_moves": 1.33831787109375,
+  "batch": 64,
+  "updates": [
+    512,
+    2048
+  ]
+}

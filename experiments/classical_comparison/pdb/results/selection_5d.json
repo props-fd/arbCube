@@ -1,0 +1,9 @@
+{
+  "dimension": 5,
+  "classical": "square",
+  "weight": 0.5,
+  "table_seconds": 0.30067570801475085,
+  "perimeter_seconds": 0.026492583012441173,
+  "perimeter_size": 12381,
+  "reachable_pattern_entries": 256650
+}

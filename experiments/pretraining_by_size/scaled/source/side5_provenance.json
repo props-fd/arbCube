@@ -1,0 +1,9 @@
+{
+  "side": 5,
+  "demonstration_examples": 100000,
+  "unique_demonstration_positions": 77766,
+  "practice_examples": 16384,
+  "native_archived_starts_verified": 0,
+  "independent_sampled_suffix_replays": 128,
+  "practice_hash": "66ef7813443bebfa9fdb12dfc146add942df93df57d211ddb6de3015323fb436"
+}

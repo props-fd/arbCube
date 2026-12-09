@@ -1,0 +1,367 @@
+{
+  "selected": {
+    "classical": {
+      "model": "classical",
+      "config": [
+        "pair_both",
+        0,
+        "all"
+      ],
+      "nodes": 3198,
+      "seconds": 0.25066213015816174
+    },
+    "4d_graph": {
+      "model": "4d_graph",
+      "config": [
+        "pair_both",
+        1.0,
+        "all"
+      ],
+      "nodes": 849,
+      "seconds": 0.17287962406408042
+    },
+    "3d_graph": {
+      "model": "3d_graph",
+      "config": [
+        "pair_both",
+        1.0,
+        "all"
+      ],
+      "nodes": 1584,
+      "seconds": 0.23251812387024984
+    },
+    "4d_node": {
+      "model": "4d_node",
+      "config": [
+        "pair_both",
+        0.25,
+        "all"
+      ],
+      "nodes": 3578,
+      "seconds": 0.43657303490908816
+    },
+    "bonds": {
+      "model": "bonds",
+      "config": [
+        "pair_both",
+        1.0,
+        "all"
+      ],
+      "nodes": 1645,
+      "seconds": 0.2521137138537597
+    },
+    "frame": {
+      "model": "frame",
+      "config": [
+        "pair_both",
+        0.25,
+        "all"
+      ],
+      "nodes": 3504,
+      "seconds": 0.42728400000487454
+    }
+  },
+  "strongest_classical": "bonds",
+  "comparisons": {
+    "classical_vs_4d_node": {
+      "expanded": {
+        "classical_mean": 47.26953125,
+        "graph_mean": 44.42578125,
+        "reduction_percent": 6.016031732914639,
+        "ci95": [
+          1.829419543813729,
+          9.84850632556474
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.006112051946161046,
+        "graph_mean": 0.0035979103047338867,
+        "reduction_percent": 41.13416678348555,
+        "ci95": [
+          38.89411897268811,
+          43.85617917820416
+        ]
+      }
+    },
+    "classical_vs_bonds": {
+      "expanded": {
+        "classical_mean": 12.4609375,
+        "graph_mean": 44.42578125,
+        "reduction_percent": -256.52037617554856,
+        "ci95": [
+          -395.5973130234204,
+          -170.14683099468746
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.002555624390424782,
+        "graph_mean": 0.0035979103047338867,
+        "reduction_percent": -40.78400246195262,
+        "ci95": [
+          -71.79929973669236,
+          -15.40776219119823
+        ]
+      }
+    },
+    "4d_graph_vs_classical": {
+      "expanded": {
+        "classical_mean": 44.42578125,
+        "graph_mean": 7.87890625,
+        "reduction_percent": 82.26501362876989,
+        "ci95": [
+          75.83616363330398,
+          87.26610748421062
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0035979103047338867,
+        "graph_mean": 0.002107925097675434,
+        "reduction_percent": 41.41251673500675,
+        "ci95": [
+          26.264307812725892,
+          52.942657408249495
+        ]
+      }
+    },
+    "4d_graph_vs_4d_node": {
+      "expanded": {
+        "classical_mean": 47.26953125,
+        "graph_mean": 7.87890625,
+        "reduction_percent": 83.33195603669118,
+        "ci95": [
+          77.08841665353378,
+          88.16308174560551
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.006112051946161046,
+        "graph_mean": 0.002107925097675434,
+        "reduction_percent": 65.51198981547574,
+        "ci95": [
+          57.66856102257886,
+          71.87908368969052
+        ]
+      }
+    },
+    "4d_graph_vs_bonds": {
+      "expanded": {
+        "classical_mean": 12.4609375,
+        "graph_mean": 7.87890625,
+        "reduction_percent": 36.77115987460815,
+        "ci95": [
+          19.799114136963713,
+          49.52641540170144
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.002555624390424782,
+        "graph_mean": 0.002107925097675434,
+        "reduction_percent": 17.51819611781582,
+        "ci95": [
+          8.149994697178165,
+          26.297694585820985
+        ]
+      }
+    },
+    "3d_graph_vs_classical": {
+      "expanded": {
+        "classical_mean": 44.42578125,
+        "graph_mean": 11.2421875,
+        "reduction_percent": 74.69445177174008,
+        "ci95": [
+          64.91553186170937,
+          82.65243355927718
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0035979103047338867,
+        "graph_mean": 0.0024717354879157938,
+        "reduction_percent": 31.300803006021262,
+        "ci95": [
+          12.850976808107877,
+          45.38465072539146
+        ]
+      }
+    },
+    "3d_graph_vs_4d_node": {
+      "expanded": {
+        "classical_mean": 47.26953125,
+        "graph_mean": 11.2421875,
+        "reduction_percent": 76.21684158334023,
+        "ci95": [
+          66.5998490896767,
+          83.8519237778465
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.006112051946161046,
+        "graph_mean": 0.0024717354879157938,
+        "reduction_percent": 59.55964527643977,
+        "ci95": [
+          49.956083023016646,
+          67.47872418699585
+        ]
+      }
+    },
+    "3d_graph_vs_bonds": {
+      "expanded": {
+        "classical_mean": 12.4609375,
+        "graph_mean": 11.2421875,
+        "reduction_percent": 9.780564263322889,
+        "ci95": [
+          -8.881364415800215,
+          24.464210944322136
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.002555624390424782,
+        "graph_mean": 0.0024717354879157938,
+        "reduction_percent": 3.2825208126552874,
+        "ci95": [
+          -5.961454160237175,
+          11.440053734254485
+        ]
+      }
+    },
+    "4d_node_vs_classical": {
+      "expanded": {
+        "classical_mean": 44.42578125,
+        "graph_mean": 47.26953125,
+        "reduction_percent": -6.401125472610558,
+        "ci95": [
+          -10.924396219772095,
+          -1.8635109789011912
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0035979103047338867,
+        "graph_mean": 0.006112051946161046,
+        "reduction_percent": -69.87782986471957,
+        "ci95": [
+          -78.11399106356461,
+          -63.65036935793252
+        ]
+      }
+    },
+    "4d_node_vs_bonds": {
+      "expanded": {
+        "classical_mean": 12.4609375,
+        "graph_mean": 47.26953125,
+        "reduction_percent": -279.34169278996865,
+        "ci95": [
+          -431.9710411723508,
+          -182.42019785965388
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.002555624390424782,
+        "graph_mean": 0.006112051946161046,
+        "reduction_percent": -139.16080817905848,
+        "ci95": [
+          -189.8769005937257,
+          -99.18712803116318
+        ]
+      }
+    },
+    "bonds_vs_classical": {
+      "expanded": {
+        "classical_mean": 44.42578125,
+        "graph_mean": 12.4609375,
+        "reduction_percent": 71.95111228347841,
+        "ci95": [
+          62.983093406249516,
+          79.82232805265846
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0035979103047338867,
+        "graph_mean": 0.002555624390424782,
+        "reduction_percent": 28.96920228772061,
+        "ci95": [
+          13.350715668328208,
+          41.792544999394515
+        ]
+      }
+    },
+    "bonds_vs_4d_node": {
+      "expanded": {
+        "classical_mean": 47.26953125,
+        "graph_mean": 12.4609375,
+        "reduction_percent": 73.63854226923394,
+        "ci95": [
+          64.59176757628242,
+          81.2019842664306
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.006112051946161046,
+        "graph_mean": 0.002555624390424782,
+        "reduction_percent": 58.18712908632985,
+        "ci95": [
+          49.795952680852864,
+          65.5025978426648
+        ]
+      }
+    },
+    "frame_vs_classical": {
+      "expanded": {
+        "classical_mean": 44.42578125,
+        "graph_mean": 47.4296875,
+        "reduction_percent": -6.7616284181834185,
+        "ci95": [
+          -10.949945289931339,
+          -3.1398401333290447
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0035979103047338867,
+        "graph_mean": 0.005925184246166282,
+        "reduction_percent": -64.6840455797446,
+        "ci95": [
+          -72.68813840657864,
+          -58.61781682462642
+        ]
+      }
+    },
+    "frame_vs_4d_node": {
+      "expanded": {
+        "classical_mean": 47.26953125,
+        "graph_mean": 47.4296875,
+        "reduction_percent": -0.33881497396910376,
+        "ci95": [
+          -3.0436417086272747,
+          2.5471114587637205
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.006112051946161046,
+        "graph_mean": 0.005925184246166282,
+        "reduction_percent": 3.0573643948189066,
+        "ci95": [
+          0.7255979453630077,
+          5.294586103336156
+        ]
+      }
+    },
+    "frame_vs_bonds": {
+      "expanded": {
+        "classical_mean": 12.4609375,
+        "graph_mean": 47.4296875,
+        "reduction_percent": -280.6269592476489,
+        "ci95": [
+          -427.47178792006974,
+          -186.24885060175012
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.002555624390424782,
+        "graph_mean": 0.005925184246166282,
+        "reduction_percent": -131.8487907834308,
+        "ci95": [
+          -177.9308489004373,
+          -94.35498909027056
+        ]
+      }
+    }
+  }
+}

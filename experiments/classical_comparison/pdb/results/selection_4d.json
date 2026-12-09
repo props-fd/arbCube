@@ -1,0 +1,9 @@
+{
+  "dimension": 4,
+  "classical": "stickers",
+  "weight": 0.75,
+  "table_seconds": 0.008148332999553531,
+  "perimeter_seconds": 0.0020053750195074826,
+  "perimeter_size": 1913,
+  "reachable_pattern_entries": 10376
+}

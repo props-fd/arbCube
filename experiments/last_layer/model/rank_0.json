@@ -1,0 +1,11 @@
+{
+  "model": "rank_0",
+  "seed": 0,
+  "graph_sha256": "47aafcfe87418b52c1feace1656c5349a51f34f6a876aee0a389c83fb217df31",
+  "calibration": [
+    0.21355450160594155,
+    5.1385097815893666
+  ],
+  "ordered_action_sha256": "be8c36e1cd8aa83a380e4feaa785811133db4b789c0d05ee8e2be0dacf690ff1",
+  "checkpoint_sha256": "113954b362c42440235e68095a430d85d5bdbcc701c62a213cac05cdcb9c2136"
+}

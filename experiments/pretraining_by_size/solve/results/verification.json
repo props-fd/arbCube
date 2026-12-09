@@ -1,0 +1,58 @@
+{
+  "2": {
+    "pilot": {
+      "cases": 72,
+      "verified_solutions": 37,
+      "cases_using_inner_turn": 0,
+      "all_four_axes_displaced": 72
+    },
+    "test": {
+      "cases": 192,
+      "verified_solutions": 1861,
+      "cases_using_inner_turn": 0,
+      "all_four_axes_displaced": 192
+    }
+  },
+  "3": {
+    "pilot": {
+      "cases": 72,
+      "verified_solutions": 55,
+      "cases_using_inner_turn": 67,
+      "all_four_axes_displaced": 72
+    },
+    "test": {
+      "cases": 192,
+      "verified_solutions": 2082,
+      "cases_using_inner_turn": 180,
+      "all_four_axes_displaced": 192
+    }
+  },
+  "4": {
+    "pilot": {
+      "cases": 72,
+      "verified_solutions": 54,
+      "cases_using_inner_turn": 71,
+      "all_four_axes_displaced": 72
+    },
+    "test": {
+      "cases": 192,
+      "verified_solutions": 2090,
+      "cases_using_inner_turn": 186,
+      "all_four_axes_displaced": 192
+    }
+  },
+  "5": {
+    "pilot": {
+      "cases": 72,
+      "verified_solutions": 60,
+      "cases_using_inner_turn": 72,
+      "all_four_axes_displaced": 72
+    },
+    "test": {
+      "cases": 192,
+      "verified_solutions": 2297,
+      "cases_using_inner_turn": 191,
+      "all_four_axes_displaced": 192
+    }
+  }
+}

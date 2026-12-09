@@ -1,0 +1,32 @@
+{
+  "3": {
+    "legal_actions": 12,
+    "stickers": 54,
+    "slots": 26,
+    "table_size": 127,
+    "weights": "e49a07be1c12b4504e92b0cae70b993dc53e0abbafff926eb7c92c547a828139",
+    "torch": "2.12.0",
+    "numpy": "2.2.6",
+    "max_logit_error": 9.5367431640625e-07
+  },
+  "4": {
+    "legal_actions": 48,
+    "stickers": 216,
+    "slots": 80,
+    "table_size": 1913,
+    "weights": "e49a07be1c12b4504e92b0cae70b993dc53e0abbafff926eb7c92c547a828139",
+    "torch": "2.12.0",
+    "numpy": "2.2.6",
+    "max_logit_error": 1.430511474609375e-06
+  },
+  "5": {
+    "legal_actions": 120,
+    "stickers": 810,
+    "slots": 242,
+    "table_size": 12381,
+    "weights": "e49a07be1c12b4504e92b0cae70b993dc53e0abbafff926eb7c92c547a828139",
+    "torch": "2.12.0",
+    "numpy": "2.2.6",
+    "max_logit_error": 1.9073486328125e-06
+  }
+}

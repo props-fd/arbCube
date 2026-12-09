@@ -1,0 +1,292 @@
+{
+  "4": {
+    "counts": {
+      "source": [
+        68,
+        69
+      ],
+      "source_rewired": [
+        57,
+        51
+      ],
+      "random": [
+        59,
+        64
+      ],
+      "random_rewired": [
+        56,
+        54
+      ],
+      "raw": [
+        54,
+        52
+      ],
+      "geometry": [
+        47,
+        44
+      ],
+      "source_cycled": [
+        60,
+        65
+      ],
+      "random_cycled": [
+        61,
+        58
+      ]
+    },
+    "paired": {
+      "source_minus_random": {
+        "estimate": 0.0546875,
+        "low": 0.01171875,
+        "high": 0.1015625,
+        "per_seed": [
+          0.0703125,
+          0.0390625
+        ]
+      },
+      "source_minus_source_rewired": {
+        "estimate": 0.11328125,
+        "low": 0.0546875,
+        "high": 0.17578125,
+        "per_seed": [
+          0.0859375,
+          0.140625
+        ]
+      },
+      "random_minus_random_rewired": {
+        "estimate": 0.05078125,
+        "low": 0.0078125,
+        "high": 0.09765625,
+        "per_seed": [
+          0.0234375,
+          0.078125
+        ]
+      },
+      "source_minus_raw": {
+        "estimate": 0.12109375,
+        "low": 0.05859375,
+        "high": 0.1875,
+        "per_seed": [
+          0.109375,
+          0.1328125
+        ]
+      },
+      "source_minus_geometry": {
+        "estimate": 0.1796875,
+        "low": 0.11328125,
+        "high": 0.25,
+        "per_seed": [
+          0.1640625,
+          0.1953125
+        ]
+      },
+      "source_rewired_minus_random_rewired": {
+        "estimate": -0.0078125,
+        "low": -0.046875,
+        "high": 0.03125,
+        "per_seed": [
+          0.0078125,
+          -0.0234375
+        ]
+      },
+      "raw_minus_geometry": {
+        "estimate": 0.05859375,
+        "low": 0.0078125,
+        "high": 0.109375,
+        "per_seed": [
+          0.0546875,
+          0.0625
+        ]
+      },
+      "pretraining_by_graph_interaction": {
+        "estimate": 0.0625,
+        "low": 0.00390625,
+        "high": 0.12109375,
+        "per_seed": [
+          0.0625,
+          0.0625
+        ]
+      },
+      "source_minus_source_cycled": {
+        "estimate": 0.046875,
+        "low": 0.00390625,
+        "high": 0.09375,
+        "per_seed": [
+          0.0625,
+          0.03125
+        ]
+      },
+      "random_minus_random_cycled": {
+        "estimate": 0.015625,
+        "low": -0.015625,
+        "high": 0.046875,
+        "per_seed": [
+          -0.015625,
+          0.046875
+        ]
+      },
+      "pretraining_by_operator_cycle_interaction": {
+        "estimate": 0.03125,
+        "low": -0.01953125,
+        "high": 0.0859375,
+        "per_seed": [
+          0.078125,
+          -0.015625
+        ]
+      }
+    },
+    "example": {
+      "seed": 281,
+      "case": 61,
+      "scramble": "dBc aBC ABC DAb cBd DAc",
+      "solution": "DAC cBD DAB aBc dBC ABc"
+    },
+    "trials": 2048,
+    "complete_solutions": 919
+  },
+  "5": {
+    "counts": {
+      "source": [
+        71,
+        73
+      ],
+      "source_rewired": [
+        43,
+        44
+      ],
+      "random": [
+        52,
+        53
+      ],
+      "random_rewired": [
+        34,
+        43
+      ],
+      "raw": [
+        43,
+        45
+      ],
+      "geometry": [
+        31,
+        32
+      ],
+      "source_cycled": [
+        57,
+        61
+      ],
+      "random_cycled": [
+        48,
+        54
+      ]
+    },
+    "paired": {
+      "source_minus_random": {
+        "estimate": 0.15234375,
+        "low": 0.09375,
+        "high": 0.21484375,
+        "per_seed": [
+          0.1484375,
+          0.15625
+        ]
+      },
+      "source_minus_source_rewired": {
+        "estimate": 0.22265625,
+        "low": 0.15234375,
+        "high": 0.29296875,
+        "per_seed": [
+          0.21875,
+          0.2265625
+        ]
+      },
+      "random_minus_random_rewired": {
+        "estimate": 0.109375,
+        "low": 0.0546875,
+        "high": 0.16796875,
+        "per_seed": [
+          0.140625,
+          0.078125
+        ]
+      },
+      "source_minus_raw": {
+        "estimate": 0.21875,
+        "low": 0.14453125,
+        "high": 0.29296875,
+        "per_seed": [
+          0.21875,
+          0.21875
+        ]
+      },
+      "source_minus_geometry": {
+        "estimate": 0.31640625,
+        "low": 0.23046875,
+        "high": 0.40234375,
+        "per_seed": [
+          0.3125,
+          0.3203125
+        ]
+      },
+      "source_rewired_minus_random_rewired": {
+        "estimate": 0.0390625,
+        "low": -0.00390625,
+        "high": 0.0859375,
+        "per_seed": [
+          0.0703125,
+          0.0078125
+        ]
+      },
+      "raw_minus_geometry": {
+        "estimate": 0.09765625,
+        "low": 0.0390625,
+        "high": 0.15625,
+        "per_seed": [
+          0.09375,
+          0.1015625
+        ]
+      },
+      "pretraining_by_graph_interaction": {
+        "estimate": 0.11328125,
+        "low": 0.03515625,
+        "high": 0.19140625,
+        "per_seed": [
+          0.078125,
+          0.1484375
+        ]
+      },
+      "source_minus_source_cycled": {
+        "estimate": 0.1015625,
+        "low": 0.046875,
+        "high": 0.15625,
+        "per_seed": [
+          0.109375,
+          0.09375
+        ]
+      },
+      "random_minus_random_cycled": {
+        "estimate": 0.01171875,
+        "low": -0.01953125,
+        "high": 0.04296875,
+        "per_seed": [
+          0.03125,
+          -0.0078125
+        ]
+      },
+      "pretraining_by_operator_cycle_interaction": {
+        "estimate": 0.08984375,
+        "low": 0.03515625,
+        "high": 0.1484375,
+        "per_seed": [
+          0.078125,
+          0.1015625
+        ]
+      }
+    },
+    "example": {
+      "seed": 281,
+      "case": 3,
+      "scramble": "eCd eAC CBd bDe aDe bDe",
+      "solution": "aDE bDe bDe CBD eAc eCD"
+    },
+    "trials": 2048,
+    "complete_solutions": 784
+  }
+}

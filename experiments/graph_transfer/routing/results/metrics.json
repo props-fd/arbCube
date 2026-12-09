@@ -1,0 +1,259 @@
+{
+  "source_transitions": [
+    768,
+    256
+  ],
+  "training": {
+    "seed_0": {
+      "initial_test_nll": 1.5373133420944214,
+      "final_test_nll": 0.00017471045430283993
+    },
+    "seed_1": {
+      "initial_test_nll": 1.5357396602630615,
+      "final_test_nll": 0.004181971307843924
+    },
+    "seed_2": {
+      "initial_test_nll": 1.5405151844024658,
+      "final_test_nll": 0.011573784984648228
+    },
+    "opposite": {
+      "initial_test_nll": 1.5532257556915283,
+      "final_test_nll": 0.00014405444380827248
+    }
+  },
+  "edges": {
+    "3": {
+      "untrained_0": {
+        "active_correct": 36,
+        "active_total": 252,
+        "exact_actions": 0,
+        "actions": 12,
+        "bijective_actions": 0
+      },
+      "trained_0": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "untrained_1": {
+        "active_correct": 24,
+        "active_total": 252,
+        "exact_actions": 0,
+        "actions": 12,
+        "bijective_actions": 0
+      },
+      "trained_1": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "untrained_2": {
+        "active_correct": 24,
+        "active_total": 252,
+        "exact_actions": 0,
+        "actions": 12,
+        "bijective_actions": 0
+      },
+      "trained_2": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "opposite": {
+        "active_correct": 12,
+        "active_total": 252,
+        "exact_actions": 0,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "self": {
+        "active_correct": 12,
+        "active_total": 252,
+        "exact_actions": 0,
+        "actions": 12,
+        "bijective_actions": 12
+      },
+      "analytic": {
+        "active_correct": 252,
+        "active_total": 252,
+        "exact_actions": 12,
+        "actions": 12,
+        "bijective_actions": 12
+      }
+    },
+    "4": {
+      "untrained_0": {
+        "active_correct": 624,
+        "active_total": 3888,
+        "exact_actions": 0,
+        "actions": 48,
+        "bijective_actions": 0
+      },
+      "trained_0": {
+        "active_correct": 3888,
+        "active_total": 3888,
+        "exact_actions": 48,
+        "actions": 48,
+        "bijective_actions": 48
+      },
+      "untrained_1": {
+        "active_correct": 384,
+        "active_total": 3888,
+        "exact_actions": 0,
+        "actions": 48,
+        "bijective_actions": 0
+      },
+      "trained_1": {
+        "active_correct": 3888,
+        "active_total": 3888,
+        "exact_actions": 48,
+        "actions": 48,
+        "bijective_actions": 48
+      },
+      "untrained_2": {
+        "active_correct": 384,
+        "active_total": 3888,
+        "exact_actions": 0,
+        "actions": 48,
+        "bijective_actions": 0
+      },
+      "trained_2": {
+        "active_correct": 3888,
+        "active_total": 3888,
+        "exact_actions": 48,
+        "actions": 48,
+        "bijective_actions": 48
+      },
+      "opposite": {
+        "active_correct": 240,
+        "active_total": 3888,
+        "exact_actions": 0,
+        "actions": 48,
+        "bijective_actions": 48
+      },
+      "self": {
+        "active_correct": 240,
+        "active_total": 3888,
+        "exact_actions": 0,
+        "actions": 48,
+        "bijective_actions": 48
+      },
+      "analytic": {
+        "active_correct": 3888,
+        "active_total": 3888,
+        "exact_actions": 48,
+        "actions": 48,
+        "bijective_actions": 48
+      }
+    },
+    "5": {
+      "untrained_0": {
+        "active_correct": 6120,
+        "active_total": 35640,
+        "exact_actions": 0,
+        "actions": 120,
+        "bijective_actions": 0
+      },
+      "trained_0": {
+        "active_correct": 35640,
+        "active_total": 35640,
+        "exact_actions": 120,
+        "actions": 120,
+        "bijective_actions": 120
+      },
+      "untrained_1": {
+        "active_correct": 3600,
+        "active_total": 35640,
+        "exact_actions": 0,
+        "actions": 120,
+        "bijective_actions": 0
+      },
+      "trained_1": {
+        "active_correct": 35640,
+        "active_total": 35640,
+        "exact_actions": 120,
+        "actions": 120,
+        "bijective_actions": 120
+      },
+      "untrained_2": {
+        "active_correct": 3600,
+        "active_total": 35640,
+        "exact_actions": 0,
+        "actions": 120,
+        "bijective_actions": 0
+      },
+      "trained_2": {
+        "active_correct": 35640,
+        "active_total": 35640,
+        "exact_actions": 120,
+        "actions": 120,
+        "bijective_actions": 120
+      },
+      "opposite": {
+        "active_correct": 2520,
+        "active_total": 35640,
+        "exact_actions": 0,
+        "actions": 120,
+        "bijective_actions": 120
+      },
+      "self": {
+        "active_correct": 2520,
+        "active_total": 35640,
+        "exact_actions": 0,
+        "actions": 120,
+        "bijective_actions": 120
+      },
+      "analytic": {
+        "active_correct": 35640,
+        "active_total": 35640,
+        "exact_actions": 120,
+        "actions": 120,
+        "bijective_actions": 120
+      }
+    }
+  },
+  "solves": {
+    "4": {
+      "trained_0": [
+        91,
+        91
+      ],
+      "analytic": [
+        91,
+        91
+      ],
+      "self": [
+        0,
+        0
+      ],
+      "opposite": [
+        91,
+        0
+      ]
+    },
+    "5": {
+      "trained_0": [
+        103,
+        103
+      ],
+      "analytic": [
+        103,
+        103
+      ],
+      "self": [
+        0,
+        0
+      ],
+      "opposite": [
+        103,
+        0
+      ]
+    }
+  }
+}

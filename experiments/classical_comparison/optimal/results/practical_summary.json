@@ -1,0 +1,592 @@
+{
+  "means": {
+    "symbolic_pair": {
+      "seconds": 0.0023113727301051767,
+      "expanded": 24.0390625
+    },
+    "pdb_pair": {
+      "seconds": 0.0028985013202600385,
+      "expanded": 36.1328125
+    },
+    "graph_distill_pair": {
+      "seconds": 0.0030461214681736237,
+      "expanded": 36.3671875
+    },
+    "node_distill_pair": {
+      "seconds": 0.0030934982032704283,
+      "expanded": 37.4140625
+    },
+    "graph_direct_pair": {
+      "seconds": 0.0028407767031239928,
+      "expanded": 33.76171875
+    },
+    "node_direct_pair": {
+      "seconds": 0.0030636035270390494,
+      "expanded": 36.46875
+    },
+    "symbolic_single": {
+      "seconds": 0.004900614719076657,
+      "expanded": 79.98046875
+    },
+    "pdb_single": {
+      "seconds": 0.0049105372685289694,
+      "expanded": 79.98046875
+    },
+    "graph_distill_single": {
+      "seconds": 0.003245234204314329,
+      "expanded": 49.91015625
+    },
+    "node_distill_single": {
+      "seconds": 0.003426800483907755,
+      "expanded": 53.11328125
+    },
+    "graph_direct_single": {
+      "seconds": 0.0024063416283297556,
+      "expanded": 35.80078125
+    },
+    "node_direct_single": {
+      "seconds": 0.003325715780874816,
+      "expanded": 51.1484375
+    },
+    "4d_graph": {
+      "seconds": 0.0021109630697537796,
+      "expanded": 14.9921875
+    },
+    "3d_graph": {
+      "seconds": 0.002241523926500122,
+      "expanded": 17.515625
+    },
+    "4d_node": {
+      "seconds": 0.006842936183261372,
+      "expanded": 75.5234375
+    }
+  },
+  "contrasts": {
+    "symbolic_pair_vs_pdb_pair": {
+      "expanded": {
+        "classical_mean": 36.1328125,
+        "graph_mean": 24.0390625,
+        "reduction_percent": 33.47027027027028,
+        "ci95": [
+          -30.31169226449542,
+          60.52831371753247
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0028985013202600385,
+        "graph_mean": 0.0023113727301051767,
+        "reduction_percent": 20.256281618743156,
+        "ci95": [
+          -34.05626545605949,
+          42.681330835415906
+        ]
+      }
+    },
+    "pdb_pair_vs_symbolic_pair": {
+      "expanded": {
+        "classical_mean": 24.0390625,
+        "graph_mean": 36.1328125,
+        "reduction_percent": -50.30874228144295,
+        "ci95": [
+          -153.34615625075205,
+          23.260915123447493
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0023113727301051767,
+        "graph_mean": 0.0028985013202600385,
+        "reduction_percent": -25.40172696976246,
+        "ci95": [
+          -74.46322718044424,
+          25.404454151607748
+        ]
+      }
+    },
+    "graph_distill_pair_vs_symbolic_pair": {
+      "expanded": {
+        "classical_mean": 24.0390625,
+        "graph_mean": 36.3671875,
+        "reduction_percent": -51.28371790705233,
+        "ci95": [
+          -155.93734320869666,
+          22.49893468186732
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0023113727301051767,
+        "graph_mean": 0.0030461214681736237,
+        "reduction_percent": -31.788414239663233,
+        "ci95": [
+          -83.03931075008511,
+          21.747976391608784
+        ]
+      }
+    },
+    "graph_distill_pair_vs_pdb_pair": {
+      "expanded": {
+        "classical_mean": 36.1328125,
+        "graph_mean": 36.3671875,
+        "reduction_percent": -0.648648648648642,
+        "ci95": [
+          -3.634003052822012,
+          1.652303186480293
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0028985013202600385,
+        "graph_mean": 0.0030461214681736237,
+        "reduction_percent": -5.092981910401262,
+        "ci95": [
+          -7.43116074384575,
+          -3.023554341182771
+        ]
+      }
+    },
+    "node_distill_pair_vs_symbolic_pair": {
+      "expanded": {
+        "classical_mean": 24.0390625,
+        "graph_mean": 37.4140625,
+        "reduction_percent": -55.638609034774134,
+        "ci95": [
+          -161.73018114003236,
+          20.645063793987568
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0023113727301051767,
+        "graph_mean": 0.0030934982032704283,
+        "reduction_percent": -33.838137093953755,
+        "ci95": [
+          -85.86724962704965,
+          20.902521300515502
+        ]
+      }
+    },
+    "node_distill_pair_vs_pdb_pair": {
+      "expanded": {
+        "classical_mean": 36.1328125,
+        "graph_mean": 37.4140625,
+        "reduction_percent": -3.5459459459459497,
+        "ci95": [
+          -7.284256157231394,
+          -0.0668810499328471
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0028985013202600385,
+        "graph_mean": 0.0030934982032704283,
+        "reduction_percent": -6.727507130922938,
+        "ci95": [
+          -9.793314406671353,
+          -3.8416233669474127
+        ]
+      }
+    },
+    "graph_direct_pair_vs_symbolic_pair": {
+      "expanded": {
+        "classical_mean": 24.0390625,
+        "graph_mean": 33.76171875,
+        "reduction_percent": -40.445238869028266,
+        "ci95": [
+          -131.7175308775087,
+          28.946136165583944
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0023113727301051767,
+        "graph_mean": 0.0028407767031239928,
+        "reduction_percent": -22.904309898764197,
+        "ci95": [
+          -69.44771487522227,
+          26.87787063976028
+        ]
+      }
+    },
+    "graph_direct_pair_vs_pdb_pair": {
+      "expanded": {
+        "classical_mean": 36.1328125,
+        "graph_mean": 33.76171875,
+        "reduction_percent": 6.562162162162166,
+        "ci95": [
+          -2.2179139746858767,
+          15.811553977435864
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0028985013202600385,
+        "graph_mean": 0.0028407767031239928,
+        "reduction_percent": 1.9915332359022986,
+        "ci95": [
+          -5.835875750035483,
+          8.942415050910645
+        ]
+      }
+    },
+    "node_direct_pair_vs_symbolic_pair": {
+      "expanded": {
+        "classical_mean": 24.0390625,
+        "graph_mean": 36.46875,
+        "reduction_percent": -51.70620734481639,
+        "ci95": [
+          -153.39725720683583,
+          23.047269501049417
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0023113727301051767,
+        "graph_mean": 0.0030636035270390494,
+        "reduction_percent": -32.54476385985756,
+        "ci95": [
+          -84.13301974433392,
+          22.068306569130435
+        ]
+      }
+    },
+    "node_direct_pair_vs_pdb_pair": {
+      "expanded": {
+        "classical_mean": 36.1328125,
+        "graph_mean": 36.46875,
+        "reduction_percent": -0.9297297297297336,
+        "ci95": [
+          -3.4710728182557014,
+          3.268491356796312
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0028985013202600385,
+        "graph_mean": 0.0030636035270390494,
+        "reduction_percent": -5.6961232215067215,
+        "ci95": [
+          -7.923479635519068,
+          -1.8947392511489831
+        ]
+      }
+    },
+    "symbolic_single_vs_pdb_single": {
+      "expanded": {
+        "classical_mean": 79.98046875,
+        "graph_mean": 79.98046875,
+        "reduction_percent": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0049105372685289694,
+        "graph_mean": 0.004900614719076657,
+        "reduction_percent": 0.2020664727646948,
+        "ci95": [
+          -0.22494693530083762,
+          0.525617973577413
+        ]
+      }
+    },
+    "pdb_single_vs_symbolic_single": {
+      "expanded": {
+        "classical_mean": 79.98046875,
+        "graph_mean": 79.98046875,
+        "reduction_percent": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.004900614719076657,
+        "graph_mean": 0.0049105372685289694,
+        "reduction_percent": -0.20247560808417386,
+        "ci95": [
+          -0.5283953143229714,
+          0.22444205961946295
+        ]
+      }
+    },
+    "graph_distill_single_vs_pdb_single": {
+      "expanded": {
+        "classical_mean": 79.98046875,
+        "graph_mean": 49.91015625,
+        "reduction_percent": 37.5970695970696,
+        "ci95": [
+          16.423554201397664,
+          52.24202235153521
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0049105372685289694,
+        "graph_mean": 0.003245234204314329,
+        "reduction_percent": 33.912848495975446,
+        "ci95": [
+          13.693585730717095,
+          48.92120900857751
+        ]
+      }
+    },
+    "graph_distill_single_vs_symbolic_single": {
+      "expanded": {
+        "classical_mean": 79.98046875,
+        "graph_mean": 49.91015625,
+        "reduction_percent": 37.5970695970696,
+        "ci95": [
+          16.423554201397664,
+          52.24202235153521
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.004900614719076657,
+        "graph_mean": 0.003245234204314329,
+        "reduction_percent": 33.779038134102166,
+        "ci95": [
+          13.448293667618882,
+          48.83238951028003
+        ]
+      }
+    },
+    "node_distill_single_vs_pdb_single": {
+      "expanded": {
+        "classical_mean": 79.98046875,
+        "graph_mean": 53.11328125,
+        "reduction_percent": 33.5921855921856,
+        "ci95": [
+          9.429535074985433,
+          50.737584252046275
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0049105372685289694,
+        "graph_mean": 0.003426800483907755,
+        "reduction_percent": 30.215365518765157,
+        "ci95": [
+          6.704584236126854,
+          47.653367631617314
+        ]
+      }
+    },
+    "node_distill_single_vs_symbolic_single": {
+      "expanded": {
+        "classical_mean": 79.98046875,
+        "graph_mean": 53.11328125,
+        "reduction_percent": 33.5921855921856,
+        "ci95": [
+          9.429535074985433,
+          50.737584252046275
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.004900614719076657,
+        "graph_mean": 0.003426800483907755,
+        "reduction_percent": 30.074068655749965,
+        "ci95": [
+          6.31060584934407,
+          47.61082271679222
+        ]
+      }
+    },
+    "graph_direct_single_vs_pdb_single": {
+      "expanded": {
+        "classical_mean": 79.98046875,
+        "graph_mean": 35.80078125,
+        "reduction_percent": 55.23809523809524,
+        "ci95": [
+          23.158414025947945,
+          78.56131649999057
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0049105372685289694,
+        "graph_mean": 0.0024063416283297556,
+        "reduction_percent": 50.99636767341724,
+        "ci95": [
+          19.520779490040393,
+          74.93975289594279
+        ]
+      }
+    },
+    "graph_direct_single_vs_symbolic_single": {
+      "expanded": {
+        "classical_mean": 79.98046875,
+        "graph_mean": 35.80078125,
+        "reduction_percent": 55.23809523809524,
+        "ci95": [
+          23.158414025947945,
+          78.56131649999057
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.004900614719076657,
+        "graph_mean": 0.0024063416283297556,
+        "reduction_percent": 50.89714727088067,
+        "ci95": [
+          19.276603663832056,
+          74.89474570462947
+        ]
+      }
+    },
+    "node_direct_single_vs_pdb_single": {
+      "expanded": {
+        "classical_mean": 79.98046875,
+        "graph_mean": 51.1484375,
+        "reduction_percent": 36.04884004884005,
+        "ci95": [
+          10.444318402753677,
+          53.667520711657296
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0049105372685289694,
+        "graph_mean": 0.003325715780874816,
+        "reduction_percent": 32.273891857232805,
+        "ci95": [
+          7.349765584791646,
+          50.24031175487078
+        ]
+      }
+    },
+    "node_direct_single_vs_symbolic_single": {
+      "expanded": {
+        "classical_mean": 79.98046875,
+        "graph_mean": 51.1484375,
+        "reduction_percent": 36.04884004884005,
+        "ci95": [
+          10.444318402753677,
+          53.667520711657296
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.004900614719076657,
+        "graph_mean": 0.003325715780874816,
+        "reduction_percent": 32.136763007938995,
+        "ci95": [
+          7.106918130165258,
+          50.168736415088
+        ]
+      }
+    },
+    "4d_graph_vs_symbolic_pair": {
+      "expanded": {
+        "classical_mean": 24.0390625,
+        "graph_mean": 14.9921875,
+        "reduction_percent": 37.63405914852128,
+        "ci95": [
+          1.5055778709752314,
+          69.7056875457169
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0023113727301051767,
+        "graph_mean": 0.0021109630697537796,
+        "reduction_percent": 8.670590326739635,
+        "ci95": [
+          -23.702649299940127,
+          43.93272444263356
+        ]
+      }
+    },
+    "4d_graph_vs_pdb_pair": {
+      "expanded": {
+        "classical_mean": 36.1328125,
+        "graph_mean": 14.9921875,
+        "reduction_percent": 58.50810810810812,
+        "ci95": [
+          49.411706808707734,
+          69.73203382747727
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0028985013202600385,
+        "graph_mean": 0.0021109630697537796,
+        "reduction_percent": 27.170532750890896,
+        "ci95": [
+          12.409381942311517,
+          36.14591548645596
+        ]
+      }
+    },
+    "3d_graph_vs_symbolic_pair": {
+      "expanded": {
+        "classical_mean": 24.0390625,
+        "graph_mean": 17.515625,
+        "reduction_percent": 27.136821579460513,
+        "ci95": [
+          -9.688382895941205,
+          55.17903226621009
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0023113727301051767,
+        "graph_mean": 0.002241523926500122,
+        "reduction_percent": 3.0219619144626897,
+        "ci95": [
+          -26.584507654334335,
+          32.7637545866287
+        ]
+      }
+    },
+    "3d_graph_vs_pdb_pair": {
+      "expanded": {
+        "classical_mean": 36.1328125,
+        "graph_mean": 17.515625,
+        "reduction_percent": 51.524324324324326,
+        "ci95": [
+          37.30583201734382,
+          62.101647462067035
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0028985013202600385,
+        "graph_mean": 0.002241523926500122,
+        "reduction_percent": 22.66610641740111,
+        "ci95": [
+          3.4870975183331985,
+          32.85037532571884
+        ]
+      }
+    },
+    "4d_node_vs_symbolic_pair": {
+      "expanded": {
+        "classical_mean": 24.0390625,
+        "graph_mean": 75.5234375,
+        "reduction_percent": -214.16964575885603,
+        "ci95": [
+          -358.5461964763737,
+          -159.51196271383236
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0023113727301051767,
+        "graph_mean": 0.006842936183261372,
+        "reduction_percent": -196.05507126278118,
+        "ci95": [
+          -260.0947156019863,
+          -152.56004190977765
+        ]
+      }
+    },
+    "4d_node_vs_pdb_pair": {
+      "expanded": {
+        "classical_mean": 36.1328125,
+        "graph_mean": 75.5234375,
+        "reduction_percent": -109.01621621621622,
+        "ci95": [
+          -309.48118283850323,
+          -30.78122572760255
+        ]
+      },
+      "seconds": {
+        "classical_mean": 0.0028985013202600385,
+        "graph_mean": 0.006842936183261372,
+        "reduction_percent": -136.0853222812215,
+        "ci95": [
+          -318.82402873340334,
+          -60.26644278331016
+        ]
+      }
+    }
+  },
+  "distances": {
+    "6": 120,
+    "4": 8,
+    "7": 123,
+    "5": 5
+  }
+}
