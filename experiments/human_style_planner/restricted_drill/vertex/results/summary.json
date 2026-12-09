@@ -1,0 +1,83 @@
+{
+  "seed": 4529,
+  "epochs": 11,
+  "training_decisions": 77544,
+  "validation_decisions": 9692,
+  "hardware": {
+    "device": "cuda:0",
+    "accelerator": "Tesla T4",
+    "cuda": "12.4",
+    "torch": "2.4.0+cu124",
+    "memory_bytes": 15636037632
+  },
+  "models": {
+    "graph": {
+      "checkpoint": "graph_48_2_4529.pt",
+      "optimizer_steps": 1672,
+      "gradient_device": "cuda:0",
+      "adam_moment_device": "cuda:0",
+      "first_gradient_norm": 0.001097062136977911,
+      "seconds": 38.227184738999995,
+      "peak_cuda_allocated_bytes": 60304896,
+      "test_correct": 7568,
+      "test": {
+        "ce": 1.0915123224258423,
+        "accuracy": 0.6006349325180054
+      },
+      "checkpoint_sha256": "08ff27d9db474aed31a8d6065c2941ba1de4431fe854cbfcea42497a8ebf2f27"
+    },
+    "shared": {
+      "checkpoint": "shared_80_2_4529.pt",
+      "optimizer_steps": 1672,
+      "gradient_device": "cuda:0",
+      "adam_moment_device": "cuda:0",
+      "first_gradient_norm": 0.0661001205444336,
+      "seconds": 9.425968711999985,
+      "peak_cuda_allocated_bytes": 40989184,
+      "test_correct": 7463,
+      "test": {
+        "ce": 1.1244721412658691,
+        "accuracy": 0.592301607131958
+      },
+      "checkpoint_sha256": "a692600d491d6b5931af0ead91a09aa513d5b4a03d774b87cd9a532f78c163ac"
+    },
+    "rewired": {
+      "checkpoint": "rewired_48_2_4529.pt",
+      "optimizer_steps": 1672,
+      "gradient_device": "cuda:0",
+      "adam_moment_device": "cuda:0",
+      "first_gradient_norm": 0.0004790236125700176,
+      "seconds": 21.61805769099999,
+      "peak_cuda_allocated_bytes": 60267520,
+      "test_correct": 7143,
+      "test": {
+        "ce": 1.2008494138717651,
+        "accuracy": 0.5669047832489014
+      },
+      "checkpoint_sha256": "60986d38eaec264cd75438cb250c0fe0b2fc30569ed940328f06332f9f519f0a"
+    }
+  },
+  "test_boards": 3150,
+  "test_decisions": 12600,
+  "graph_minus": {
+    "shared": {
+      "difference_pp": 0.8333333333333334,
+      "ci95_pp": [
+        0.1984126984126984,
+        1.4605158730158703
+      ]
+    },
+    "rewired": {
+      "difference_pp": 3.373015873015873,
+      "ci95_pp": [
+        2.507936507936508,
+        4.253968253968254
+      ]
+    }
+  },
+  "dataset_sha256": {
+    "test.npz": "f903068a74f9f81278ed689690d62c69a6a43e8dc66dcc8e97b920f3ed8ab71d",
+    "train.npz": "16aa4cf72ee5d7c7be405b9ff6229a82cf268d1252f8a12cbeb201efbb0dfa5c",
+    "validation.npz": "2a6f0960a348809cd1355f78763f848fd59d3c3083f610b45897ecb257006102"
+  }
+}

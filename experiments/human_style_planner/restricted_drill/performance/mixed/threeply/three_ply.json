@@ -1,0 +1,29 @@
+{
+  "setup_seconds": 1.98064325,
+  "weights": [
+    0.1,
+    0.0,
+    0.1
+  ],
+  "judged": "weighted validation accuracy near:far 1:2",
+  "panels": {
+    "near_test": {
+      "accuracy": 1.0,
+      "correct": 12600,
+      "decisions": 12600,
+      "feature_seconds": 3.262161583000001
+    },
+    "far_test": {
+      "accuracy": 0.9504166666666667,
+      "correct": 4562,
+      "decisions": 4800,
+      "feature_seconds": 1.1848012910000012
+    },
+    "confirmation": {
+      "accuracy": 0.9462820512820512,
+      "correct": 7381,
+      "decisions": 7800,
+      "feature_seconds": 2.0468740830000005
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "physical": {
+    "accuracy": 0.9752002464571781,
+    "physical_minus": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "without_return": {
+    "accuracy": 0.9316081330868762,
+    "physical_minus": {
+      "delta": 0.04359211337030191,
+      "ci": [
+        0.03739015234521421,
+        0.049883837750338396
+      ]
+    }
+  },
+  "rewire_7": {
+    "accuracy": 0.9530191004313001,
+    "physical_minus": {
+      "delta": 0.022181146025878003,
+      "ci": [
+        0.016956930991066495,
+        0.027217128969902575
+      ]
+    }
+  },
+  "rewire_17": {
+    "accuracy": 0.9539433148490449,
+    "physical_minus": {
+      "delta": 0.021256931608133085,
+      "ci": [
+        0.016400735177674236,
+        0.026417598488260533
+      ]
+    }
+  },
+  "rewire_27": {
+    "accuracy": 0.9487060998151571,
+    "physical_minus": {
+      "delta": 0.02649414664202095,
+      "ci": [
+        0.021089658095372003,
+        0.032103756284430414
+      ]
+    }
+  },
+  "rewire_37": {
+    "accuracy": 0.9530191004313001,
+    "physical_minus": {
+      "delta": 0.022181146025878003,
+      "ci": [
+        0.016771705338494626,
+        0.02755732353069951
+      ]
+    }
+  },
+  "rewire_47": {
+    "accuracy": 0.9508626001232285,
+    "physical_minus": {
+      "delta": 0.024337646333949477,
+      "ci": [
+        0.019172160722747605,
+        0.029871323529411766
+      ]
+    }
+  },
+  "note": "Weights frozen to the physical model in every intervention. This measures functional sensitivity under interventions, not the achievable performance after refitting."
+}

@@ -1,0 +1,99 @@
+{
+  "human": {
+    "source_records": {
+      "cuberoot": 336,
+      "reconz": 9753
+    },
+    "solves": 10089,
+    "transitions": 632620,
+    "distinct_starts": 9848,
+    "split_unique_starts": {
+      "train": 4436,
+      "validation": 1445,
+      "test": 1678,
+      "judge": 2289
+    },
+    "stages_actions": {
+      "0": 102808,
+      "1": 42480,
+      "2": 73490,
+      "3": 81552,
+      "4": 88638,
+      "5": 118851,
+      "6": 124801
+    },
+    "action_origins": {
+      "1": 39950,
+      "0": 539805,
+      "2": 28028,
+      "3": 24837
+    },
+    "explicit_rotation_records_total": 39950,
+    "skill_solves": {
+      "train": {
+        "1": 3676,
+        "-1": 181,
+        "0": 648
+      },
+      "validation": {
+        "1": 1281,
+        "0": 83,
+        "-1": 89
+      },
+      "test": {
+        "1": 1588,
+        "-1": 48,
+        "0": 128
+      },
+      "judge": {
+        "-1": 1275,
+        "1": 990,
+        "0": 102
+      }
+    }
+  },
+  "synthetic": {
+    "source_records": {
+      "wca": 6500
+    },
+    "solves": 6500,
+    "transitions": 435001,
+    "distinct_starts": 6500,
+    "split_unique_starts": {
+      "train": 6500
+    },
+    "stages_actions": {
+      "0": 73495,
+      "1": 54163,
+      "2": 52762,
+      "3": 50797,
+      "4": 48502,
+      "5": 64825,
+      "6": 90457
+    },
+    "action_origins": {
+      "0": 423202,
+      "2": 6302,
+      "3": 5497
+    },
+    "explicit_rotation_records_total": 0,
+    "skill_solves": {
+      "train": {
+        "-1": 6500
+      }
+    }
+  },
+  "wca_benchmark": {
+    "starts": 240,
+    "competitions": 240,
+    "synthetic_training_competitions": 4760,
+    "intersection_with_training_or_judge_under_proper_rotations": 0
+  },
+  "graph": {
+    "nodes": 54,
+    "edges": 216,
+    "face_edges": 144,
+    "cubie_edges": 72,
+    "features": 60
+  }
+}

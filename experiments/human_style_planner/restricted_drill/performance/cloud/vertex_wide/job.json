@@ -1,0 +1,19 @@
+{
+  "name": "projects/880844786042/locations/us-central1/customJobs/1530947011124133888",
+  "displayName": "arbcube-six-piece-293544",
+  "createTime": "2026-12-09T07:48:30.526664Z",
+  "startTime": "2026-12-09T07:50:47Z",
+  "endTime": "2026-12-09T07:53:49Z",
+  "state": "JOB_STATE_SUCCEEDED",
+  "machineSpec": {
+    "acceleratorCount": 1,
+    "acceleratorType": "NVIDIA_TESLA_T4",
+    "machineType": "n1-standard-4"
+  },
+  "scheduling": {
+    "disableRetries": true,
+    "strategy": "SPOT",
+    "timeout": "2700s"
+  },
+  "replicaCount": "1"
+}

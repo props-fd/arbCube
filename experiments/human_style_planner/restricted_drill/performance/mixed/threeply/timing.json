@@ -1,0 +1,35 @@
+{
+  "cpu": "Apple M1 Pro CPU, two PyTorch threads, concurrent experiment load",
+  "boards": 240,
+  "decisions": 960,
+  "batch": 64,
+  "warm_latency_ms_per_decision_medians": {
+    "hand_two": 0.05530763854166657,
+    "graph_two": 0.1381842010416671,
+    "hand_three": 0.2475962239583333
+  },
+  "samples": {
+    "hand_two": [
+      0.05115941875000011,
+      0.05530763854166657,
+      0.05806753437499942,
+      0.046476041666666336,
+      0.09307191770833352
+    ],
+    "graph_two": [
+      0.1155866760416661,
+      0.11787664999999929,
+      0.21218185729166655,
+      0.1381842010416671,
+      0.17482682291666735
+    ],
+    "hand_three": [
+      0.22842721354166634,
+      0.28115056458333326,
+      0.327920572916666,
+      0.24655572916666701,
+      0.2475962239583333
+    ]
+  },
+  "excludes": "initialization and computing shared root corner/edge observations"
+}

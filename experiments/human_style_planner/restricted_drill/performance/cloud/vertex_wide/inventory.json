@@ -1,0 +1,72 @@
+{
+  "input/inputs.tar": {
+    "generation": "1796802501127760",
+    "md5Hash": "l0heiWga2dYGKRaeWyPHyg==",
+    "name": "input/inputs.tar"
+  },
+  "result/wide_large/graph.json": {
+    "generation": "1796802816479651",
+    "md5Hash": "qjDjx7n+ukz7kjYg1EYVlw==",
+    "name": "result/wide_large/graph.json"
+  },
+  "result/wide_large/graph.pt": {
+    "generation": "1796802816577875",
+    "md5Hash": "HMsKk1YEmrCBg3pmTTDwrg==",
+    "name": "result/wide_large/graph.pt"
+  },
+  "result/wide_large/graph_far.npy": {
+    "generation": "1796802816646750",
+    "md5Hash": "YtIqBEJPSVRrvTFVmOonvQ==",
+    "name": "result/wide_large/graph_far.npy"
+  },
+  "result/wide_large/graph_near.npy": {
+    "generation": "1796802816841599",
+    "md5Hash": "g5gtebB6daxkS69vxkEpGg==",
+    "name": "result/wide_large/graph_near.npy"
+  },
+  "result/wide_large/rewired.json": {
+    "generation": "1796802816909161",
+    "md5Hash": "2vzFd/tDMt+aSSvZrm9beQ==",
+    "name": "result/wide_large/rewired.json"
+  },
+  "result/wide_large/rewired.pt": {
+    "generation": "1796802816990627",
+    "md5Hash": "kvGCIsgbUVAsRpyRFayHFQ==",
+    "name": "result/wide_large/rewired.pt"
+  },
+  "result/wide_large/rewired_far.npy": {
+    "generation": "1796802817098685",
+    "md5Hash": "gryNBx/PtI6qNgthlXY/zw==",
+    "name": "result/wide_large/rewired_far.npy"
+  },
+  "result/wide_large/rewired_near.npy": {
+    "generation": "1796802817178620",
+    "md5Hash": "kQxewr7CfwHas/ygkZ/Iog==",
+    "name": "result/wide_large/rewired_near.npy"
+  },
+  "result/wide_large/shared.json": {
+    "generation": "1796802817237643",
+    "md5Hash": "r5NO5bY7nFgbnglEM5bJ+w==",
+    "name": "result/wide_large/shared.json"
+  },
+  "result/wide_large/shared.pt": {
+    "generation": "1796802817305555",
+    "md5Hash": "LeM+civu0k1QKIa/efo+eA==",
+    "name": "result/wide_large/shared.pt"
+  },
+  "result/wide_large/shared_far.npy": {
+    "generation": "1796802817384763",
+    "md5Hash": "M0dak1pAOqqE4oeTpkBCEw==",
+    "name": "result/wide_large/shared_far.npy"
+  },
+  "result/wide_large/shared_near.npy": {
+    "generation": "1796802817462742",
+    "md5Hash": "rvqRzVFpVjC2B1zWLeWqjg==",
+    "name": "result/wide_large/shared_near.npy"
+  },
+  "result/wide_large/worker.log": {
+    "generation": "1796802817530741",
+    "md5Hash": "1CGmUmH2YgErCEi0ysL08g==",
+    "name": "result/wide_large/worker.log"
+  }
+}

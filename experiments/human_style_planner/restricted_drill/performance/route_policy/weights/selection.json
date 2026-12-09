@@ -1,0 +1,35 @@
+{
+  "selected": {
+    "leaves": 95,
+    "kind": "optimal",
+    "temperature": 1,
+    "validation": 1.2241245807489218
+  },
+  "history": [
+    {
+      "leaves": 31,
+      "kind": "cost",
+      "temperature": 1,
+      "validation": 1.3389985176368704
+    },
+    {
+      "leaves": 31,
+      "kind": "optimal",
+      "temperature": 1,
+      "validation": 1.2323433968170983
+    },
+    {
+      "leaves": 95,
+      "kind": "cost",
+      "temperature": 1,
+      "validation": 1.3461287824880408
+    },
+    {
+      "leaves": 95,
+      "kind": "optimal",
+      "temperature": 1,
+      "validation": 1.2241245807489218
+    }
+  ],
+  "legal_training_rows": 499281
+}

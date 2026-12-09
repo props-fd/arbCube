@@ -1,0 +1,34 @@
+{
+  "v_factor": {
+    "parameters": 32359,
+    "trainable_bytes": 129436,
+    "tensor_buffer_bytes": 9668,
+    "distance_bytes": 285264,
+    "combined_raw_bytes": 424368,
+    "serialized_checkpoint_bytes": 150427
+  },
+  "v_graph": {
+    "parameters": 32359,
+    "trainable_bytes": 129436,
+    "tensor_buffer_bytes": 9668,
+    "distance_bytes": 285264,
+    "combined_raw_bytes": 424368,
+    "serialized_checkpoint_bytes": 150381
+  },
+  "v_mlp": {
+    "parameters": 30343,
+    "trainable_bytes": 121372,
+    "tensor_buffer_bytes": 9668,
+    "distance_bytes": 285264,
+    "combined_raw_bytes": 416304,
+    "serialized_checkpoint_bytes": 136745
+  },
+  "v_rewired": {
+    "parameters": 32359,
+    "trainable_bytes": 129436,
+    "tensor_buffer_bytes": 9668,
+    "distance_bytes": 285264,
+    "combined_raw_bytes": 424368,
+    "serialized_checkpoint_bytes": 150537
+  }
+}

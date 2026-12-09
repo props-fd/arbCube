@@ -1,0 +1,26 @@
+{
+  "weight": 1.0,
+  "beta": 0.1,
+  "scores": {
+    "validation": {
+      "n": 4000,
+      "correct": 3010,
+      "accuracy": 0.7525
+    },
+    "extra": {
+      "n": 6492,
+      "correct": 4149,
+      "accuracy": 0.63909426987061
+    },
+    "fresh": {
+      "n": 12000,
+      "correct": 7626,
+      "accuracy": 0.6355
+    },
+    "official": {
+      "n": 240,
+      "correct": 150,
+      "accuracy": 0.625
+    }
+  }
+}

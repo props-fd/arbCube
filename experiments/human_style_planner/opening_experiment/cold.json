@@ -1,0 +1,114 @@
+{
+  "method": "physical_graph",
+  "benchmark_size": 240,
+  "n": 12,
+  "protocol": "Sequential fresh Python and Node processes, including imports, model load, cross-table construction, solution search, internal verification, JSON serialization and process exit. Independent output checks run after timing. Operating system file caches are not flushed.",
+  "system": "Darwin",
+  "system_release": "25.2.0",
+  "machine": "arm64",
+  "python": "3.10.20",
+  "median": 2.3132711875077803,
+  "p95": 2.417769781575771,
+  "maximum": 2.4511335840215907,
+  "under2": 0,
+  "under15": 12,
+  "max_instructions": 8,
+  "runs": [
+    {
+      "index": 0,
+      "id": "wca-4311029",
+      "wall_seconds": 2.3182509999605827,
+      "turns": 51,
+      "instructions": 8,
+      "verified": true
+    },
+    {
+      "index": 21,
+      "id": "wca-4531648",
+      "wall_seconds": 2.4511335840215907,
+      "turns": 52,
+      "instructions": 8,
+      "verified": true
+    },
+    {
+      "index": 43,
+      "id": "wca-482699",
+      "wall_seconds": 2.3076482089818455,
+      "turns": 50,
+      "instructions": 8,
+      "verified": true
+    },
+    {
+      "index": 65,
+      "id": "wca-2432122",
+      "wall_seconds": 2.364918374980334,
+      "turns": 49,
+      "instructions": 8,
+      "verified": true
+    },
+    {
+      "index": 86,
+      "id": "wca-4747794",
+      "wall_seconds": 2.308291375054978,
+      "turns": 57,
+      "instructions": 8,
+      "verified": true
+    },
+    {
+      "index": 108,
+      "id": "wca-1353189",
+      "wall_seconds": 2.2126910000224598,
+      "turns": 47,
+      "instructions": 8,
+      "verified": true
+    },
+    {
+      "index": 130,
+      "id": "wca-5268615",
+      "wall_seconds": 2.3524763329769485,
+      "turns": 51,
+      "instructions": 8,
+      "verified": true
+    },
+    {
+      "index": 152,
+      "id": "wca-3655791",
+      "wall_seconds": 2.286041000043042,
+      "turns": 53,
+      "instructions": 7,
+      "verified": true
+    },
+    {
+      "index": 173,
+      "id": "wca-305564",
+      "wall_seconds": 2.2958780000335537,
+      "turns": 60,
+      "instructions": 8,
+      "verified": true
+    },
+    {
+      "index": 195,
+      "id": "wca-3220848",
+      "wall_seconds": 2.2951085420208983,
+      "turns": 68,
+      "instructions": 7,
+      "verified": true
+    },
+    {
+      "index": 217,
+      "id": "wca-920156",
+      "wall_seconds": 2.338382249989081,
+      "turns": 54,
+      "instructions": 8,
+      "verified": true
+    },
+    {
+      "index": 239,
+      "id": "wca-5932643",
+      "wall_seconds": 2.3904721250291914,
+      "turns": 52,
+      "instructions": 8,
+      "verified": true
+    }
+  ]
+}

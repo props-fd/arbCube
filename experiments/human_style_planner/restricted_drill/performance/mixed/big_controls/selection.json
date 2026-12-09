@@ -1,0 +1,218 @@
+{
+  "hand_grid": {
+    "w_beta_gamma": [
+      0.3,
+      0.15,
+      1.5
+    ],
+    "temperature": 3.0
+  },
+  "boost_grid": [
+    {
+      "leaves": 31,
+      "weight_h": 0,
+      "temperature": 0.5,
+      "selection": 0.4798055349643147,
+      "near": 1.0,
+      "far": 0.82875
+    },
+    {
+      "leaves": 31,
+      "weight_h": 0,
+      "temperature": 1.0,
+      "selection": 0.4839777963761663,
+      "near": 1.0,
+      "far": 0.82875
+    },
+    {
+      "leaves": 31,
+      "weight_h": 0,
+      "temperature": 2.0,
+      "selection": 0.6063799459701574,
+      "near": 1.0,
+      "far": 0.82875
+    },
+    {
+      "leaves": 31,
+      "weight_h": 0.5,
+      "temperature": 0.5,
+      "selection": 0.4840457568613982,
+      "near": 1.0,
+      "far": 0.8259375
+    },
+    {
+      "leaves": 31,
+      "weight_h": 0.5,
+      "temperature": 1.0,
+      "selection": 0.5254082038068718,
+      "near": 1.0,
+      "far": 0.82734375
+    },
+    {
+      "leaves": 31,
+      "weight_h": 0.5,
+      "temperature": 2.0,
+      "selection": 0.6676264638635541,
+      "near": 1.0,
+      "far": 0.8278125
+    },
+    {
+      "leaves": 31,
+      "weight_h": 1.0,
+      "temperature": 0.5,
+      "selection": 0.5311671168918412,
+      "near": 1.0,
+      "far": 0.82484375
+    },
+    {
+      "leaves": 31,
+      "weight_h": 1.0,
+      "temperature": 1.0,
+      "selection": 0.5846435627360839,
+      "near": 1.0,
+      "far": 0.8259375
+    },
+    {
+      "leaves": 31,
+      "weight_h": 1.0,
+      "temperature": 2.0,
+      "selection": 0.7357851639118729,
+      "near": 1.0,
+      "far": 0.82734375
+    },
+    {
+      "leaves": 31,
+      "weight_h": 2.0,
+      "temperature": 0.5,
+      "selection": 0.6574450049009145,
+      "near": 1.0,
+      "far": 0.82140625
+    },
+    {
+      "leaves": 31,
+      "weight_h": 2.0,
+      "temperature": 1.0,
+      "selection": 0.720798883192625,
+      "near": 1.0,
+      "far": 0.82484375
+    },
+    {
+      "leaves": 31,
+      "weight_h": 2.0,
+      "temperature": 2.0,
+      "selection": 0.8815815557564503,
+      "near": 1.0,
+      "far": 0.8259375
+    },
+    {
+      "leaves": 95,
+      "weight_h": 0,
+      "temperature": 0.5,
+      "selection": 0.4764086953383539,
+      "near": 1.0,
+      "far": 0.83046875
+    },
+    {
+      "leaves": 95,
+      "weight_h": 0,
+      "temperature": 1.0,
+      "selection": 0.482008775642256,
+      "near": 1.0,
+      "far": 0.83046875
+    },
+    {
+      "leaves": 95,
+      "weight_h": 0,
+      "temperature": 2.0,
+      "selection": 0.6056519353045781,
+      "near": 1.0,
+      "far": 0.83046875
+    },
+    {
+      "leaves": 95,
+      "weight_h": 0.5,
+      "temperature": 0.5,
+      "selection": 0.4813817263626224,
+      "near": 1.0,
+      "far": 0.826875
+    },
+    {
+      "leaves": 95,
+      "weight_h": 0.5,
+      "temperature": 1.0,
+      "selection": 0.5224475847628606,
+      "near": 1.0,
+      "far": 0.82921875
+    },
+    {
+      "leaves": 95,
+      "weight_h": 0.5,
+      "temperature": 2.0,
+      "selection": 0.6648181808339942,
+      "near": 1.0,
+      "far": 0.8309375
+    },
+    {
+      "leaves": 95,
+      "weight_h": 1.0,
+      "temperature": 0.5,
+      "selection": 0.5284352732688665,
+      "near": 1.0,
+      "far": 0.82796875
+    },
+    {
+      "leaves": 95,
+      "weight_h": 1.0,
+      "temperature": 1.0,
+      "selection": 0.5810393269467415,
+      "near": 1.0,
+      "far": 0.826875
+    },
+    {
+      "leaves": 95,
+      "weight_h": 1.0,
+      "temperature": 2.0,
+      "selection": 0.7314162362163145,
+      "near": 1.0,
+      "far": 0.82921875
+    },
+    {
+      "leaves": 95,
+      "weight_h": 2.0,
+      "temperature": 0.5,
+      "selection": 0.6544718181827257,
+      "near": 1.0,
+      "far": 0.82390625
+    },
+    {
+      "leaves": 95,
+      "weight_h": 2.0,
+      "temperature": 1.0,
+      "selection": 0.7162380299567075,
+      "near": 1.0,
+      "far": 0.82796875
+    },
+    {
+      "leaves": 95,
+      "weight_h": 2.0,
+      "temperature": 2.0,
+      "selection": 0.8746562573275365,
+      "near": 1.0,
+      "far": 0.826875
+    }
+  ],
+  "selected": {
+    "leaves": 95,
+    "weight_h": 0,
+    "temperature": 0.5,
+    "selection": 0.4764086953383539,
+    "near": 1.0,
+    "far": 0.83046875
+  },
+  "hand_near": 1.0,
+  "boost_near": 1.0,
+  "hand_far": 0.90125,
+  "boost_far": 0.9147916666666667,
+  "logit_clip": 15,
+  "regularized": true
+}

@@ -1,0 +1,13 @@
+{
+  "seed": "cs224w-human-plans-confirmatory-v2",
+  "n": 480,
+  "eligible_competitions": 8843,
+  "previous_start_orbits": 17750,
+  "sha256": "735aa868d60a5f112f5bd6a9b8e82fb8a018637effe339ca6d5110426d436611",
+  "wca_sha256": "091bcf517bfba552197de43ac30fdf633f88817fc077f6f6b49e885930a25c5f",
+  "countries": 73,
+  "years": [
+    2014,
+    2026
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "1": {
+    "distinct_tables": 1,
+    "omitted_piece_ids": [
+      5
+    ],
+    "raw_table_memory_bytes": 7962624,
+    "distance_lookups_per_root": 288,
+    "parameter_count": {
+      "move_mlp": 4933,
+      "graph": 3373
+    },
+    "accuracy": {
+      "classic": 0.45286506469500926,
+      "linear_classic": 0.5286506469500925,
+      "move_mlp": 0.5292667898952557,
+      "graph": 0.5309611829944547
+    },
+    "graph_minus": {
+      "classic": {
+        "delta": 0.07809611829944547,
+        "ci": [
+          0.06639197033854816,
+          0.08981598822324628
+        ]
+      },
+      "linear_classic": {
+        "delta": 0.0023105360443622922,
+        "ci": [
+          -0.002483913492162512,
+          0.0070159972859994415
+        ]
+      },
+      "move_mlp": {
+        "delta": 0.0016943930991990142,
+        "ci": [
+          -0.004456756022068221,
+          0.007604297744897189
+        ]
+      }
+    }
+  },
+  "3": {
+    "distinct_tables": 3,
+    "omitted_piece_ids": [
+      0,
+      2,
+      5
+    ],
+    "raw_table_memory_bytes": 23887872,
+    "distance_lookups_per_root": 864,
+    "parameter_count": {
+      "move_mlp": 4933,
+      "graph": 3373
+    },
+    "accuracy": {
+      "classic": 0.8300985828712262,
+      "linear_classic": 0.8398028342575478,
+      "move_mlp": 0.833641404805915,
+      "graph": 0.8590573012939002
+    },
+    "graph_minus": {
+      "classic": {
+        "delta": 0.02895871842267406,
+        "ci": [
+          0.021322373538999,
+          0.03702139238097287
+        ]
+      },
+      "linear_classic": {
+        "delta": 0.019254467036352432,
+        "ci": [
+          0.011645736860872455,
+          0.02701509811454825
+        ]
+      },
+      "move_mlp": {
+        "delta": 0.02541589648798521,
+        "ci": [
+          0.01785439373843545,
+          0.032852624317287776
+        ]
+      }
+    }
+  },
+  "6": {
+    "distinct_tables": 6,
+    "omitted_piece_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "raw_table_memory_bytes": 47775744,
+    "distance_lookups_per_root": 1728,
+    "parameter_count": {
+      "graph": 3373,
+      "move_mlp": 4933
+    },
+    "accuracy": {
+      "classic": 0.9567159581022797,
+      "linear_classic": 0.9638016019716574,
+      "graph": 0.9696549599507086,
+      "move_mlp": 0.9576401725200246
+    },
+    "graph_minus": {
+      "classic": {
+        "delta": 0.012939001848428836,
+        "ci": [
+          0.008178949255488132,
+          0.017975154684335727
+        ]
+      },
+      "linear_classic": {
+        "delta": 0.00585335797905114,
+        "ci": [
+          0.001680588978500824,
+          0.010304747853334543
+        ]
+      },
+      "move_mlp": {
+        "delta": 0.012014787430683918,
+        "ci": [
+          0.0070371397887787355,
+          0.017150435649682674
+        ]
+      }
+    }
+  }
+}

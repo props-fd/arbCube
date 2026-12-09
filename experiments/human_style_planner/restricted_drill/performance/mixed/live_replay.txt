@@ -1,0 +1,17 @@
+compact hand 1.0
+compact boost 1.0
+reallocated hand 1.0
+large symmetry hand 1.0
+symmetry graph 1.0
+big_results graph 1.0
+big_results shared 1.0
+big_results rewired 1.0
+budget_curriculum graph 1.0
+budget_curriculum shared 1.0
+budget_curriculum rewired 1.0
+big_controls hand 1.0
+big_controls boost 1.0
+depth_controls hand 1.0
+depth_controls boost 1.0
+big_controls_reg hand 1.0
+big_controls_reg boost 1.0

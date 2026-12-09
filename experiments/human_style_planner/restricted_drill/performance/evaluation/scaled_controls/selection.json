@@ -1,0 +1,165 @@
+{
+  "trained_on": 1467720,
+  "training_decisions": 293544,
+  "logit_clip": 15,
+  "hand_grid": {
+    "w_beta_gamma": [
+      0.3,
+      0.15,
+      1.5
+    ],
+    "temperature": 3.0
+  },
+  "selected": {
+    "leaves": 95,
+    "temperature": 0.5,
+    "weight_h": 0,
+    "selection": 0.47615052121957735
+  },
+  "boost_grid": [
+    {
+      "leaves": 31,
+      "temperature": 0.5,
+      "weight_h": 0,
+      "selection": 0.47830741615842154
+    },
+    {
+      "leaves": 31,
+      "temperature": 0.5,
+      "weight_h": 0.5,
+      "selection": 0.4825553054903351
+    },
+    {
+      "leaves": 31,
+      "temperature": 0.5,
+      "weight_h": 1.0,
+      "selection": 0.5295429034096325
+    },
+    {
+      "leaves": 31,
+      "temperature": 0.5,
+      "weight_h": 2.0,
+      "selection": 0.6556791646790698
+    },
+    {
+      "leaves": 31,
+      "temperature": 1,
+      "weight_h": 0,
+      "selection": 0.48378595540774566
+    },
+    {
+      "leaves": 31,
+      "temperature": 1,
+      "weight_h": 0.5,
+      "selection": 0.5242097139887244
+    },
+    {
+      "leaves": 31,
+      "temperature": 1,
+      "weight_h": 1.0,
+      "selection": 0.5830009356494874
+    },
+    {
+      "leaves": 31,
+      "temperature": 1,
+      "weight_h": 2.0,
+      "selection": 0.7187210676255639
+    },
+    {
+      "leaves": 31,
+      "temperature": 2,
+      "weight_h": 0,
+      "selection": 0.6093878849222376
+    },
+    {
+      "leaves": 31,
+      "temperature": 2,
+      "weight_h": 0.5,
+      "selection": 0.6693127286989795
+    },
+    {
+      "leaves": 31,
+      "temperature": 2,
+      "weight_h": 1.0,
+      "selection": 0.7366559397294962
+    },
+    {
+      "leaves": 31,
+      "temperature": 2,
+      "weight_h": 2.0,
+      "selection": 0.881434188455307
+    },
+    {
+      "leaves": 95,
+      "temperature": 0.5,
+      "weight_h": 0,
+      "selection": 0.47615052121957735
+    },
+    {
+      "leaves": 95,
+      "temperature": 0.5,
+      "weight_h": 0.5,
+      "selection": 0.4805544653728444
+    },
+    {
+      "leaves": 95,
+      "temperature": 0.5,
+      "weight_h": 1.0,
+      "selection": 0.527339031746216
+    },
+    {
+      "leaves": 95,
+      "temperature": 0.5,
+      "weight_h": 2.0,
+      "selection": 0.6531900098317213
+    },
+    {
+      "leaves": 95,
+      "temperature": 1,
+      "weight_h": 0,
+      "selection": 0.48245538287036194
+    },
+    {
+      "leaves": 95,
+      "temperature": 1,
+      "weight_h": 0.5,
+      "selection": 0.5219876287236701
+    },
+    {
+      "leaves": 95,
+      "temperature": 1,
+      "weight_h": 1.0,
+      "selection": 0.5801694348951372
+    },
+    {
+      "leaves": 95,
+      "temperature": 1,
+      "weight_h": 2.0,
+      "selection": 0.7150550975292379
+    },
+    {
+      "leaves": 95,
+      "temperature": 2,
+      "weight_h": 0,
+      "selection": 0.6091829858633812
+    },
+    {
+      "leaves": 95,
+      "temperature": 2,
+      "weight_h": 0.5,
+      "selection": 0.6675547338140512
+    },
+    {
+      "leaves": 95,
+      "temperature": 2,
+      "weight_h": 1.0,
+      "selection": 0.7336600847568291
+    },
+    {
+      "leaves": 95,
+      "temperature": 2,
+      "weight_h": 2.0,
+      "selection": 0.8764950088486537
+    }
+  ]
+}

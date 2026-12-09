@@ -1,0 +1,14 @@
+{
+  "first_test_case": "056d3e784624e49d9f0b",
+  "scramble": "B2 D2 U' R2 U F2 R2 L B' U' R' D2 R2 F U' R D2 U2",
+  "replay_verified": true,
+  "exact_plan_and_instruction_match": {
+    "exact_distance": 57,
+    "physical_graph": 57,
+    "rewired_graph": 57,
+    "edge_case_": 0,
+    "edge_case_R R'": 0,
+    "edge_case_R": 1,
+    "edge_case_F2 D2": 2
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "metrics": {
+    "mean_cubie": {
+      "n": 240,
+      "turns": 65.15833333333333,
+      "adjacent_saved": 0.5958333333333333,
+      "merged_turns": 64.5625,
+      "loop_saved": 0.0,
+      "contains_loop": 0.0
+    },
+    "mean_rewired": {
+      "n": 240,
+      "turns": 64.52083333333333,
+      "adjacent_saved": 0.4708333333333333,
+      "merged_turns": 64.05,
+      "loop_saved": 0.0,
+      "contains_loop": 0.0
+    },
+    "mean_tree": {
+      "n": 240,
+      "turns": 66.57083333333334,
+      "adjacent_saved": 0.4041666666666667,
+      "merged_turns": 66.16666666666667,
+      "loop_saved": 0.0,
+      "contains_loop": 0.0
+    },
+    "dual_cubie": {
+      "n": 240,
+      "turns": 66.475,
+      "adjacent_saved": 0.06666666666666667,
+      "merged_turns": 66.40833333333333,
+      "loop_saved": 0.0,
+      "contains_loop": 0.0
+    },
+    "dual_tree": {
+      "n": 240,
+      "turns": 68.45,
+      "adjacent_saved": 0.08333333333333333,
+      "merged_turns": 68.36666666666666,
+      "loop_saved": 0.0,
+      "contains_loop": 0.0
+    },
+    "dual_rewired": {
+      "n": 240,
+      "turns": 66.5625,
+      "adjacent_saved": 0.10833333333333334,
+      "merged_turns": 66.45416666666667,
+      "loop_saved": 0.0,
+      "contains_loop": 0.0
+    },
+    "lookahead_cubie": {
+      "n": 240,
+      "turns": 64.8625,
+      "adjacent_saved": 0.6541666666666667,
+      "merged_turns": 64.20833333333333,
+      "loop_saved": 0.0,
+      "contains_loop": 0.0
+    },
+    "lookahead_tree": {
+      "n": 240,
+      "turns": 66.425,
+      "adjacent_saved": 0.375,
+      "merged_turns": 66.05,
+      "loop_saved": 0.0,
+      "contains_loop": 0.0
+    },
+    "fixed_prior": {
+      "n": 240,
+      "turns": 69.80833333333334,
+      "adjacent_saved": 0.0,
+      "merged_turns": 69.80833333333334,
+      "loop_saved": 0.0,
+      "contains_loop": 0.0
+    },
+    "recorded_human_40": {
+      "n": 40,
+      "turns": 54.4,
+      "adjacent_saved": 0.0,
+      "merged_turns": 54.4,
+      "loop_saved": 0.0,
+      "contains_loop": 0.0
+    }
+  },
+  "paired_mean_and_95_interval": {}
+}

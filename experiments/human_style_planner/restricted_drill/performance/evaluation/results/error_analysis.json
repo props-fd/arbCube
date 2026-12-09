@@ -1,0 +1,1303 @@
+{
+  "test": {
+    "typed_typed vs typed_boost": {
+      "by_rule": {
+        "0": {
+          "n": 3150,
+          "model": 2476,
+          "comparison": 2400,
+          "only_graph": 321,
+          "only_comparison": 245
+        },
+        "1": {
+          "n": 3150,
+          "model": 2496,
+          "comparison": 2339,
+          "only_graph": 348,
+          "only_comparison": 191
+        },
+        "2": {
+          "n": 3150,
+          "model": 2509,
+          "comparison": 2335,
+          "only_graph": 344,
+          "only_comparison": 170
+        },
+        "3": {
+          "n": 3150,
+          "model": 2411,
+          "comparison": 2270,
+          "only_graph": 321,
+          "only_comparison": 180
+        }
+      },
+      "by_unrestricted_depth": {
+        "7": {
+          "n": 2200,
+          "model": 2186,
+          "comparison": 2182,
+          "only_graph": 15,
+          "only_comparison": 11
+        },
+        "8": {
+          "n": 2600,
+          "model": 2476,
+          "comparison": 2367,
+          "only_graph": 151,
+          "only_comparison": 42
+        },
+        "9": {
+          "n": 2600,
+          "model": 2217,
+          "comparison": 2044,
+          "only_graph": 316,
+          "only_comparison": 143
+        },
+        "10": {
+          "n": 2600,
+          "model": 1688,
+          "comparison": 1455,
+          "only_graph": 470,
+          "only_comparison": 237
+        },
+        "11": {
+          "n": 2600,
+          "model": 1325,
+          "comparison": 1296,
+          "only_graph": 382,
+          "only_comparison": 353
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 10869,
+          "model": 8424,
+          "comparison": 7861,
+          "only_graph": 1222,
+          "only_comparison": 659
+        },
+        "multiple_optimal": {
+          "n": 1731,
+          "model": 1468,
+          "comparison": 1483,
+          "only_graph": 112,
+          "only_comparison": 127
+        }
+      },
+      "illustrative_win": {
+        "board": 2,
+        "grammar": 3,
+        "scramble": "U R' U2 R2 U2 R' U2 R U'",
+        "reference_solution": "U R' U2 R U2 R2 U2 R U'",
+        "graph_first": "U",
+        "comparison_first": "R'",
+        "all_optimal_first": [
+          "U"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    },
+    "wide_graph vs wide_rule": {
+      "by_rule": {
+        "0": {
+          "n": 3150,
+          "model": 3150,
+          "comparison": 3150,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "1": {
+          "n": 3150,
+          "model": 3150,
+          "comparison": 3150,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "2": {
+          "n": 3150,
+          "model": 3150,
+          "comparison": 3150,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "3": {
+          "n": 3150,
+          "model": 3150,
+          "comparison": 3150,
+          "only_graph": 0,
+          "only_comparison": 0
+        }
+      },
+      "by_unrestricted_depth": {
+        "7": {
+          "n": 2200,
+          "model": 2200,
+          "comparison": 2200,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "8": {
+          "n": 2600,
+          "model": 2600,
+          "comparison": 2600,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "9": {
+          "n": 2600,
+          "model": 2600,
+          "comparison": 2600,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "10": {
+          "n": 2600,
+          "model": 2600,
+          "comparison": 2600,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "11": {
+          "n": 2600,
+          "model": 2600,
+          "comparison": 2600,
+          "only_graph": 0,
+          "only_comparison": 0
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 10869,
+          "model": 10869,
+          "comparison": 10869,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "multiple_optimal": {
+          "n": 1731,
+          "model": 1731,
+          "comparison": 1731,
+          "only_graph": 0,
+          "only_comparison": 0
+        }
+      }
+    },
+    "wide_graph vs wide_shared": {
+      "by_rule": {
+        "0": {
+          "n": 3150,
+          "model": 3150,
+          "comparison": 3150,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "1": {
+          "n": 3150,
+          "model": 3150,
+          "comparison": 3150,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "2": {
+          "n": 3150,
+          "model": 3150,
+          "comparison": 3150,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "3": {
+          "n": 3150,
+          "model": 3150,
+          "comparison": 3150,
+          "only_graph": 0,
+          "only_comparison": 0
+        }
+      },
+      "by_unrestricted_depth": {
+        "7": {
+          "n": 2200,
+          "model": 2200,
+          "comparison": 2200,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "8": {
+          "n": 2600,
+          "model": 2600,
+          "comparison": 2600,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "9": {
+          "n": 2600,
+          "model": 2600,
+          "comparison": 2600,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "10": {
+          "n": 2600,
+          "model": 2600,
+          "comparison": 2600,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "11": {
+          "n": 2600,
+          "model": 2600,
+          "comparison": 2600,
+          "only_graph": 0,
+          "only_comparison": 0
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 10869,
+          "model": 10869,
+          "comparison": 10869,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "multiple_optimal": {
+          "n": 1731,
+          "model": 1731,
+          "comparison": 1731,
+          "only_graph": 0,
+          "only_comparison": 0
+        }
+      }
+    },
+    "depth_graph vs depth_shared": {
+      "by_rule": {
+        "0": {
+          "n": 3150,
+          "model": 3121,
+          "comparison": 3111,
+          "only_graph": 24,
+          "only_comparison": 14
+        },
+        "1": {
+          "n": 3150,
+          "model": 3061,
+          "comparison": 3057,
+          "only_graph": 35,
+          "only_comparison": 31
+        },
+        "2": {
+          "n": 3150,
+          "model": 3063,
+          "comparison": 3061,
+          "only_graph": 33,
+          "only_comparison": 31
+        },
+        "3": {
+          "n": 3150,
+          "model": 3061,
+          "comparison": 3059,
+          "only_graph": 36,
+          "only_comparison": 34
+        }
+      },
+      "by_unrestricted_depth": {
+        "7": {
+          "n": 2200,
+          "model": 2200,
+          "comparison": 2200,
+          "only_graph": 0,
+          "only_comparison": 0
+        },
+        "8": {
+          "n": 2600,
+          "model": 2600,
+          "comparison": 2595,
+          "only_graph": 5,
+          "only_comparison": 0
+        },
+        "9": {
+          "n": 2600,
+          "model": 2591,
+          "comparison": 2592,
+          "only_graph": 6,
+          "only_comparison": 7
+        },
+        "10": {
+          "n": 2600,
+          "model": 2547,
+          "comparison": 2551,
+          "only_graph": 22,
+          "only_comparison": 26
+        },
+        "11": {
+          "n": 2600,
+          "model": 2368,
+          "comparison": 2350,
+          "only_graph": 95,
+          "only_comparison": 77
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 10869,
+          "model": 10603,
+          "comparison": 10585,
+          "only_graph": 113,
+          "only_comparison": 95
+        },
+        "multiple_optimal": {
+          "n": 1731,
+          "model": 1703,
+          "comparison": 1703,
+          "only_graph": 15,
+          "only_comparison": 15
+        }
+      },
+      "illustrative_win": {
+        "board": 10,
+        "grammar": 3,
+        "scramble": "U' R U R' U2 R U' R U' R' U'",
+        "reference_solution": "U R U R' U R' U2 R U' R' U",
+        "graph_first": "U",
+        "comparison_first": "R2",
+        "all_optimal_first": [
+          "U"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    },
+    "mixed_graph vs mixed_boost": {
+      "by_rule": {
+        "0": {
+          "n": 3150,
+          "model": 2964,
+          "comparison": 2910,
+          "only_graph": 107,
+          "only_comparison": 53
+        },
+        "1": {
+          "n": 3150,
+          "model": 2910,
+          "comparison": 2892,
+          "only_graph": 82,
+          "only_comparison": 64
+        },
+        "2": {
+          "n": 3150,
+          "model": 2915,
+          "comparison": 2896,
+          "only_graph": 82,
+          "only_comparison": 63
+        },
+        "3": {
+          "n": 3150,
+          "model": 2884,
+          "comparison": 2883,
+          "only_graph": 75,
+          "only_comparison": 74
+        }
+      },
+      "by_unrestricted_depth": {
+        "7": {
+          "n": 2200,
+          "model": 2199,
+          "comparison": 2189,
+          "only_graph": 10,
+          "only_comparison": 0
+        },
+        "8": {
+          "n": 2600,
+          "model": 2577,
+          "comparison": 2555,
+          "only_graph": 25,
+          "only_comparison": 3
+        },
+        "9": {
+          "n": 2600,
+          "model": 2548,
+          "comparison": 2517,
+          "only_graph": 50,
+          "only_comparison": 19
+        },
+        "10": {
+          "n": 2600,
+          "model": 2377,
+          "comparison": 2348,
+          "only_graph": 103,
+          "only_comparison": 74
+        },
+        "11": {
+          "n": 2600,
+          "model": 1972,
+          "comparison": 1972,
+          "only_graph": 158,
+          "only_comparison": 158
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 10869,
+          "model": 10030,
+          "comparison": 9943,
+          "only_graph": 310,
+          "only_comparison": 223
+        },
+        "multiple_optimal": {
+          "n": 1731,
+          "model": 1643,
+          "comparison": 1638,
+          "only_graph": 36,
+          "only_comparison": 31
+        }
+      },
+      "illustrative_win": {
+        "board": 10,
+        "grammar": 3,
+        "scramble": "U' R U R' U2 R U' R U' R' U'",
+        "reference_solution": "U R U R' U R' U2 R U' R' U",
+        "graph_first": "U",
+        "comparison_first": "R2",
+        "all_optimal_first": [
+          "U"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    }
+  },
+  "hard_panel": {
+    "typed_typed vs typed_boost": {
+      "by_rule": {
+        "0": {
+          "n": 1200,
+          "model": 608,
+          "comparison": 633,
+          "only_graph": 117,
+          "only_comparison": 142
+        },
+        "1": {
+          "n": 1200,
+          "model": 458,
+          "comparison": 492,
+          "only_graph": 110,
+          "only_comparison": 144
+        },
+        "2": {
+          "n": 1200,
+          "model": 475,
+          "comparison": 485,
+          "only_graph": 124,
+          "only_comparison": 134
+        },
+        "3": {
+          "n": 1200,
+          "model": 351,
+          "comparison": 338,
+          "only_graph": 119,
+          "only_comparison": 106
+        }
+      },
+      "by_unrestricted_depth": {
+        "12": {
+          "n": 1600,
+          "model": 636,
+          "comparison": 631,
+          "only_graph": 179,
+          "only_comparison": 174
+        },
+        "13": {
+          "n": 1600,
+          "model": 631,
+          "comparison": 655,
+          "only_graph": 136,
+          "only_comparison": 160
+        },
+        "14": {
+          "n": 1600,
+          "model": 625,
+          "comparison": 662,
+          "only_graph": 155,
+          "only_comparison": 192
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 3588,
+          "model": 1115,
+          "comparison": 1132,
+          "only_graph": 356,
+          "only_comparison": 373
+        },
+        "multiple_optimal": {
+          "n": 1212,
+          "model": 777,
+          "comparison": 816,
+          "only_graph": 114,
+          "only_comparison": 153
+        }
+      },
+      "illustrative_win": {
+        "board": 1,
+        "grammar": 1,
+        "scramble": "U R' U' R2 U' R U R2 U' R U' R'",
+        "reference_solution": "R U R' U R R U' R' U R R U R U'",
+        "graph_first": "R",
+        "comparison_first": "U'",
+        "all_optimal_first": [
+          "R"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    },
+    "wide_graph vs wide_rule": {
+      "by_rule": {
+        "0": {
+          "n": 1200,
+          "model": 1043,
+          "comparison": 1015,
+          "only_graph": 65,
+          "only_comparison": 37
+        },
+        "1": {
+          "n": 1200,
+          "model": 1088,
+          "comparison": 1057,
+          "only_graph": 55,
+          "only_comparison": 24
+        },
+        "2": {
+          "n": 1200,
+          "model": 1089,
+          "comparison": 1065,
+          "only_graph": 46,
+          "only_comparison": 22
+        },
+        "3": {
+          "n": 1200,
+          "model": 1192,
+          "comparison": 1188,
+          "only_graph": 8,
+          "only_comparison": 4
+        }
+      },
+      "by_unrestricted_depth": {
+        "12": {
+          "n": 1600,
+          "model": 1570,
+          "comparison": 1563,
+          "only_graph": 12,
+          "only_comparison": 5
+        },
+        "13": {
+          "n": 1600,
+          "model": 1494,
+          "comparison": 1473,
+          "only_graph": 44,
+          "only_comparison": 23
+        },
+        "14": {
+          "n": 1600,
+          "model": 1348,
+          "comparison": 1289,
+          "only_graph": 118,
+          "only_comparison": 59
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 3588,
+          "model": 3337,
+          "comparison": 3280,
+          "only_graph": 109,
+          "only_comparison": 52
+        },
+        "multiple_optimal": {
+          "n": 1212,
+          "model": 1075,
+          "comparison": 1045,
+          "only_graph": 65,
+          "only_comparison": 35
+        }
+      },
+      "illustrative_win": {
+        "board": 27,
+        "grammar": 0,
+        "scramble": "R U R2 U2 R2 U R2 U2 R U2 R' U'",
+        "reference_solution": "U R U U R' U U R R U' R R U U R R U' R'",
+        "graph_first": "U",
+        "comparison_first": "R'",
+        "all_optimal_first": [
+          "U"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    },
+    "wide_graph vs wide_shared": {
+      "by_rule": {
+        "0": {
+          "n": 1200,
+          "model": 1043,
+          "comparison": 1037,
+          "only_graph": 37,
+          "only_comparison": 31
+        },
+        "1": {
+          "n": 1200,
+          "model": 1088,
+          "comparison": 1073,
+          "only_graph": 38,
+          "only_comparison": 23
+        },
+        "2": {
+          "n": 1200,
+          "model": 1089,
+          "comparison": 1083,
+          "only_graph": 27,
+          "only_comparison": 21
+        },
+        "3": {
+          "n": 1200,
+          "model": 1192,
+          "comparison": 1191,
+          "only_graph": 6,
+          "only_comparison": 5
+        }
+      },
+      "by_unrestricted_depth": {
+        "12": {
+          "n": 1600,
+          "model": 1570,
+          "comparison": 1575,
+          "only_graph": 6,
+          "only_comparison": 11
+        },
+        "13": {
+          "n": 1600,
+          "model": 1494,
+          "comparison": 1483,
+          "only_graph": 32,
+          "only_comparison": 21
+        },
+        "14": {
+          "n": 1600,
+          "model": 1348,
+          "comparison": 1326,
+          "only_graph": 70,
+          "only_comparison": 48
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 3588,
+          "model": 3337,
+          "comparison": 3321,
+          "only_graph": 68,
+          "only_comparison": 52
+        },
+        "multiple_optimal": {
+          "n": 1212,
+          "model": 1075,
+          "comparison": 1063,
+          "only_graph": 40,
+          "only_comparison": 28
+        }
+      },
+      "illustrative_win": {
+        "board": 80,
+        "grammar": 0,
+        "scramble": "R U R' U' R2 U2 R U' R U2 R2 U2",
+        "reference_solution": "U U R R U U R' U R' U U R R U R U' R'",
+        "graph_first": "U",
+        "comparison_first": "R'",
+        "all_optimal_first": [
+          "U",
+          "U'"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    },
+    "depth_graph vs depth_shared": {
+      "by_rule": {
+        "0": {
+          "n": 1200,
+          "model": 736,
+          "comparison": 720,
+          "only_graph": 109,
+          "only_comparison": 93
+        },
+        "1": {
+          "n": 1200,
+          "model": 617,
+          "comparison": 598,
+          "only_graph": 110,
+          "only_comparison": 91
+        },
+        "2": {
+          "n": 1200,
+          "model": 649,
+          "comparison": 616,
+          "only_graph": 123,
+          "only_comparison": 90
+        },
+        "3": {
+          "n": 1200,
+          "model": 573,
+          "comparison": 535,
+          "only_graph": 119,
+          "only_comparison": 81
+        }
+      },
+      "by_unrestricted_depth": {
+        "12": {
+          "n": 1600,
+          "model": 961,
+          "comparison": 913,
+          "only_graph": 155,
+          "only_comparison": 107
+        },
+        "13": {
+          "n": 1600,
+          "model": 837,
+          "comparison": 795,
+          "only_graph": 169,
+          "only_comparison": 127
+        },
+        "14": {
+          "n": 1600,
+          "model": 777,
+          "comparison": 761,
+          "only_graph": 137,
+          "only_comparison": 121
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 3588,
+          "model": 1713,
+          "comparison": 1601,
+          "only_graph": 377,
+          "only_comparison": 265
+        },
+        "multiple_optimal": {
+          "n": 1212,
+          "model": 862,
+          "comparison": 868,
+          "only_graph": 84,
+          "only_comparison": 90
+        }
+      },
+      "illustrative_win": {
+        "board": 0,
+        "grammar": 3,
+        "scramble": "R U' R U R' U2 R' U R' U2 R U",
+        "reference_solution": "U' R' U2 R U' R U2 R U' R' U R'",
+        "graph_first": "U'",
+        "comparison_first": "U",
+        "all_optimal_first": [
+          "U'"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    },
+    "mixed_graph vs mixed_boost": {
+      "by_rule": {
+        "0": {
+          "n": 1200,
+          "model": 669,
+          "comparison": 664,
+          "only_graph": 90,
+          "only_comparison": 85
+        },
+        "1": {
+          "n": 1200,
+          "model": 515,
+          "comparison": 503,
+          "only_graph": 107,
+          "only_comparison": 95
+        },
+        "2": {
+          "n": 1200,
+          "model": 535,
+          "comparison": 528,
+          "only_graph": 93,
+          "only_comparison": 86
+        },
+        "3": {
+          "n": 1200,
+          "model": 458,
+          "comparison": 457,
+          "only_graph": 96,
+          "only_comparison": 95
+        }
+      },
+      "by_unrestricted_depth": {
+        "12": {
+          "n": 1600,
+          "model": 795,
+          "comparison": 794,
+          "only_graph": 128,
+          "only_comparison": 127
+        },
+        "13": {
+          "n": 1600,
+          "model": 703,
+          "comparison": 671,
+          "only_graph": 133,
+          "only_comparison": 101
+        },
+        "14": {
+          "n": 1600,
+          "model": 679,
+          "comparison": 687,
+          "only_graph": 125,
+          "only_comparison": 133
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 3588,
+          "model": 1386,
+          "comparison": 1356,
+          "only_graph": 292,
+          "only_comparison": 262
+        },
+        "multiple_optimal": {
+          "n": 1212,
+          "model": 791,
+          "comparison": 796,
+          "only_graph": 94,
+          "only_comparison": 99
+        }
+      },
+      "illustrative_win": {
+        "board": 5,
+        "grammar": 2,
+        "scramble": "R' U' R U R2 U' R2 U2 R U2 R2 U",
+        "reference_solution": "U' R2 U U R' U U R2 U R2 U' R' U R",
+        "graph_first": "U'",
+        "comparison_first": "U",
+        "all_optimal_first": [
+          "U'"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    }
+  },
+  "confirmation": {
+    "typed_typed vs typed_boost": {
+      "by_rule": {
+        "0": {
+          "n": 1950,
+          "model": 1022,
+          "comparison": 1049,
+          "only_graph": 195,
+          "only_comparison": 222
+        },
+        "1": {
+          "n": 1950,
+          "model": 705,
+          "comparison": 778,
+          "only_graph": 181,
+          "only_comparison": 254
+        },
+        "2": {
+          "n": 1950,
+          "model": 747,
+          "comparison": 823,
+          "only_graph": 156,
+          "only_comparison": 232
+        },
+        "3": {
+          "n": 1950,
+          "model": 531,
+          "comparison": 593,
+          "only_graph": 161,
+          "only_comparison": 223
+        }
+      },
+      "by_unrestricted_depth": {
+        "12": {
+          "n": 2600,
+          "model": 1029,
+          "comparison": 1089,
+          "only_graph": 244,
+          "only_comparison": 304
+        },
+        "13": {
+          "n": 2600,
+          "model": 944,
+          "comparison": 1051,
+          "only_graph": 231,
+          "only_comparison": 338
+        },
+        "14": {
+          "n": 2600,
+          "model": 1032,
+          "comparison": 1103,
+          "only_graph": 218,
+          "only_comparison": 289
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 5835,
+          "model": 1746,
+          "comparison": 1890,
+          "only_graph": 524,
+          "only_comparison": 668
+        },
+        "multiple_optimal": {
+          "n": 1965,
+          "model": 1259,
+          "comparison": 1353,
+          "only_graph": 169,
+          "only_comparison": 263
+        }
+      },
+      "illustrative_win": {
+        "board": 2,
+        "grammar": 3,
+        "scramble": "R' U2 R2 U R' U2 R2 U2 R' U2 R U' R2",
+        "reference_solution": "R2 U R' U2 R U2 R2 U2 R U' R2 U2 R",
+        "graph_first": "R2",
+        "comparison_first": "U2",
+        "all_optimal_first": [
+          "R2"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    },
+    "wide_graph vs wide_rule": {
+      "by_rule": {
+        "0": {
+          "n": 1950,
+          "model": 1691,
+          "comparison": 1626,
+          "only_graph": 125,
+          "only_comparison": 60
+        },
+        "1": {
+          "n": 1950,
+          "model": 1738,
+          "comparison": 1698,
+          "only_graph": 79,
+          "only_comparison": 39
+        },
+        "2": {
+          "n": 1950,
+          "model": 1739,
+          "comparison": 1712,
+          "only_graph": 81,
+          "only_comparison": 54
+        },
+        "3": {
+          "n": 1950,
+          "model": 1940,
+          "comparison": 1924,
+          "only_graph": 20,
+          "only_comparison": 4
+        }
+      },
+      "by_unrestricted_depth": {
+        "12": {
+          "n": 2600,
+          "model": 2542,
+          "comparison": 2527,
+          "only_graph": 29,
+          "only_comparison": 14
+        },
+        "13": {
+          "n": 2600,
+          "model": 2391,
+          "comparison": 2358,
+          "only_graph": 91,
+          "only_comparison": 58
+        },
+        "14": {
+          "n": 2600,
+          "model": 2175,
+          "comparison": 2075,
+          "only_graph": 185,
+          "only_comparison": 85
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 5835,
+          "model": 5385,
+          "comparison": 5303,
+          "only_graph": 179,
+          "only_comparison": 97
+        },
+        "multiple_optimal": {
+          "n": 1965,
+          "model": 1723,
+          "comparison": 1657,
+          "only_graph": 126,
+          "only_comparison": 60
+        }
+      },
+      "illustrative_win": {
+        "board": 6,
+        "grammar": 3,
+        "scramble": "R2 U2 R U2 R2 U' R2 U' R U' R2 U R U",
+        "reference_solution": "U' R' U' R2 U R' U R2 U R2 U2 R' U2 R2",
+        "graph_first": "U'",
+        "comparison_first": "R",
+        "all_optimal_first": [
+          "U'"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    },
+    "wide_graph vs wide_shared": {
+      "by_rule": {
+        "0": {
+          "n": 1950,
+          "model": 1691,
+          "comparison": 1661,
+          "only_graph": 74,
+          "only_comparison": 44
+        },
+        "1": {
+          "n": 1950,
+          "model": 1738,
+          "comparison": 1746,
+          "only_graph": 42,
+          "only_comparison": 50
+        },
+        "2": {
+          "n": 1950,
+          "model": 1739,
+          "comparison": 1723,
+          "only_graph": 60,
+          "only_comparison": 44
+        },
+        "3": {
+          "n": 1950,
+          "model": 1940,
+          "comparison": 1937,
+          "only_graph": 7,
+          "only_comparison": 4
+        }
+      },
+      "by_unrestricted_depth": {
+        "12": {
+          "n": 2600,
+          "model": 2542,
+          "comparison": 2541,
+          "only_graph": 17,
+          "only_comparison": 16
+        },
+        "13": {
+          "n": 2600,
+          "model": 2391,
+          "comparison": 2384,
+          "only_graph": 44,
+          "only_comparison": 37
+        },
+        "14": {
+          "n": 2600,
+          "model": 2175,
+          "comparison": 2142,
+          "only_graph": 122,
+          "only_comparison": 89
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 5835,
+          "model": 5385,
+          "comparison": 5346,
+          "only_graph": 117,
+          "only_comparison": 78
+        },
+        "multiple_optimal": {
+          "n": 1965,
+          "model": 1723,
+          "comparison": 1721,
+          "only_graph": 66,
+          "only_comparison": 64
+        }
+      },
+      "illustrative_win": {
+        "board": 6,
+        "grammar": 2,
+        "scramble": "R2 U2 R U2 R2 U' R2 U' R U' R2 U R U",
+        "reference_solution": "U' R' U' R2 U R' U R2 U R2 U U R' U U R2",
+        "graph_first": "R'",
+        "comparison_first": "R2",
+        "all_optimal_first": [
+          "U'",
+          "R'"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    },
+    "depth_graph vs depth_shared": {
+      "by_rule": {
+        "0": {
+          "n": 1950,
+          "model": 1269,
+          "comparison": 1215,
+          "only_graph": 194,
+          "only_comparison": 140
+        },
+        "1": {
+          "n": 1950,
+          "model": 990,
+          "comparison": 987,
+          "only_graph": 203,
+          "only_comparison": 200
+        },
+        "2": {
+          "n": 1950,
+          "model": 1068,
+          "comparison": 1034,
+          "only_graph": 195,
+          "only_comparison": 161
+        },
+        "3": {
+          "n": 1950,
+          "model": 936,
+          "comparison": 869,
+          "only_graph": 215,
+          "only_comparison": 148
+        }
+      },
+      "by_unrestricted_depth": {
+        "12": {
+          "n": 2600,
+          "model": 1535,
+          "comparison": 1481,
+          "only_graph": 266,
+          "only_comparison": 212
+        },
+        "13": {
+          "n": 2600,
+          "model": 1361,
+          "comparison": 1292,
+          "only_graph": 281,
+          "only_comparison": 212
+        },
+        "14": {
+          "n": 2600,
+          "model": 1367,
+          "comparison": 1332,
+          "only_graph": 260,
+          "only_comparison": 225
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 5835,
+          "model": 2869,
+          "comparison": 2669,
+          "only_graph": 661,
+          "only_comparison": 461
+        },
+        "multiple_optimal": {
+          "n": 1965,
+          "model": 1394,
+          "comparison": 1436,
+          "only_graph": 146,
+          "only_comparison": 188
+        }
+      },
+      "illustrative_win": {
+        "board": 2,
+        "grammar": 2,
+        "scramble": "R' U2 R2 U R' U2 R2 U2 R' U2 R U' R2",
+        "reference_solution": "U R' U R2 U U R2 U R2 U' R U U R U U R",
+        "graph_first": "R2",
+        "comparison_first": "R'",
+        "all_optimal_first": [
+          "U",
+          "U'",
+          "R2"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    },
+    "mixed_graph vs mixed_boost": {
+      "by_rule": {
+        "0": {
+          "n": 1950,
+          "model": 1099,
+          "comparison": 1084,
+          "only_graph": 162,
+          "only_comparison": 147
+        },
+        "1": {
+          "n": 1950,
+          "model": 803,
+          "comparison": 817,
+          "only_graph": 155,
+          "only_comparison": 169
+        },
+        "2": {
+          "n": 1950,
+          "model": 883,
+          "comparison": 905,
+          "only_graph": 144,
+          "only_comparison": 166
+        },
+        "3": {
+          "n": 1950,
+          "model": 736,
+          "comparison": 709,
+          "only_graph": 172,
+          "only_comparison": 145
+        }
+      },
+      "by_unrestricted_depth": {
+        "12": {
+          "n": 2600,
+          "model": 1241,
+          "comparison": 1232,
+          "only_graph": 226,
+          "only_comparison": 217
+        },
+        "13": {
+          "n": 2600,
+          "model": 1133,
+          "comparison": 1123,
+          "only_graph": 214,
+          "only_comparison": 204
+        },
+        "14": {
+          "n": 2600,
+          "model": 1147,
+          "comparison": 1160,
+          "only_graph": 193,
+          "only_comparison": 206
+        }
+      },
+      "by_tie": {
+        "unique_shortest_first": {
+          "n": 5835,
+          "model": 2283,
+          "comparison": 2240,
+          "only_graph": 503,
+          "only_comparison": 460
+        },
+        "multiple_optimal": {
+          "n": 1965,
+          "model": 1238,
+          "comparison": 1275,
+          "only_graph": 130,
+          "only_comparison": 167
+        }
+      },
+      "illustrative_win": {
+        "board": 6,
+        "grammar": 0,
+        "scramble": "R2 U2 R U2 R2 U' R2 U' R U' R2 U R U",
+        "reference_solution": "R' U' R R U R U R U R R U' R U' R U R' U",
+        "graph_first": "R'",
+        "comparison_first": "U",
+        "all_optimal_first": [
+          "R'"
+        ],
+        "sample": "First matching row in fixed panel order"
+      }
+    }
+  }
+}

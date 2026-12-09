@@ -1,0 +1,8 @@
+{
+  "source": "original human action logs",
+  "independent": "54 symbolic facelets, face adjacency cycles, and original grip rotations. Uses project slot-name convention only.",
+  "natural_held_out_stages": 1208,
+  "candidate_pairs_at_risk": 3502,
+  "goal_conditioned_first_turns_replayed": 4832,
+  "verified": true
+}

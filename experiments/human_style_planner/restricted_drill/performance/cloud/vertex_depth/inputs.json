@@ -1,0 +1,10 @@
+{
+  "depth/curriculum/far_test.npz": "0d3f599f995e2f71c4489724909becd57965370beebbb8e7eec932215677a6e7",
+  "depth/curriculum/far_train.npz": "1bdc1d8a3e81cfaf9bfe3a63615930a77b60586b35830a439fa8a8613634cb14",
+  "depth/curriculum/far_validation.npz": "372e6422cc1c86dcd63d58e70e4943e103192ff9046e45b1ac055fdd617d31bb",
+  "depth/curriculum/near_test.npz": "25d482708f55d19a50c59e5f1ddfaa8ac543838139de1aa094185705bad58981",
+  "depth/curriculum/near_train.npz": "cee9ac3450828b8bf0f8aaf41e85a37d69d20b1396dade8b6f255cd8aede085a",
+  "depth/curriculum/near_validation.npz": "2b0deea4b8b68892e320d739eb0b5f131618dcffa902f8319827d53307e88104",
+  "depth/depth_model.py": "45fe13a05a4fb7d322a75b47eef17f94d70c4be8f9fb664ae4053203cdfcd73a",
+  "depth/depth_run.py": "51ed8f8037d6e25363a86269de7b6a6dbfad36eca16e3622f580cc89dc6eae6d"
+}

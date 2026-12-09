@@ -1,0 +1,53 @@
+{
+  "board_automorphisms": "Four word mappings: keep or swap U/R, with or without reversing both quarter-turn senses. Grammar bits are permuted when swapping faces.",
+  "n": 3150,
+  "shared_train_validation_symmetry_boards": 1499,
+  "retained_no_shared_symmetry_boards": 1651,
+  "distinct_test_symmetry_classes": 2968,
+  "accuracy_on_retained": {
+    "classical": 0.44245911568746216,
+    "linear": 0.4747122955784373,
+    "boost": 0.47986069049061175,
+    "flat": 0.49197456087219865,
+    "shared": 0.48849182313749245,
+    "rewired": 0.46804966686856453,
+    "graph": 0.49924288310115084
+  },
+  "paired_graph_minus": {
+    "classical": [
+      0.05678376741368867,
+      0.04080588460320811,
+      0.07266445318959204
+    ],
+    "linear": [
+      0.024530587522713507,
+      0.013325055766334292,
+      0.03631718671847947
+    ],
+    "boost": [
+      0.019382192610539067,
+      0.007703811189193923,
+      0.03106109754759422
+    ],
+    "flat": [
+      0.0072683222289521504,
+      -0.005606145597883014,
+      0.02022525895402489
+    ],
+    "shared": [
+      0.01075105996365839,
+      0.0009001606548668661,
+      0.020504312278037777
+    ],
+    "rewired": [
+      0.03119321623258631,
+      0.01798590544989148,
+      0.044615849969751965
+    ],
+    "graph": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

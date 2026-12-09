@@ -1,0 +1,32 @@
+{
+  "seen_full_two_ply_observation_by_grammar": [
+    128,
+    26,
+    26,
+    21
+  ],
+  "no_seen_observation_on_board": 3008,
+  "total_boards": 3150,
+  "restricted_solution_longer_than_open_fraction": [
+    0.9561904761904761,
+    0.7666666666666667,
+    0.76,
+    0.0
+  ],
+  "no_common_optimal_first_command_across_four_grammars": 839,
+  "common_optimum_vs_open_missing_by_grammar": [
+    830,
+    424,
+    415,
+    0
+  ],
+  "clean_board_metrics": {
+    "classical": 6323,
+    "linear": 6796,
+    "boost": 7008,
+    "flat": 7006,
+    "shared": 7034,
+    "rewired": 6777,
+    "graph": 7197
+  }
+}

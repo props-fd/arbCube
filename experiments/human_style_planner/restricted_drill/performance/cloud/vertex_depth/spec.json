@@ -1,0 +1,30 @@
+{
+  "scheduling": {
+    "strategy": "SPOT",
+    "disableRetries": true,
+    "timeout": "2700s"
+  },
+  "workerPoolSpecs": [
+    {
+      "replicaCount": 1,
+      "machineSpec": {
+        "machineType": "n1-standard-4",
+        "acceleratorType": "NVIDIA_TESLA_T4",
+        "acceleratorCount": 1
+      },
+      "diskSpec": {
+        "bootDiskType": "pd-standard",
+        "bootDiskSizeGb": 100
+      },
+      "containerSpec": {
+        "imageUri": "us-docker.pkg.dev/vertex-ai/training/pytorch-gpu.2-4.py310@sha256:db53e742b58d126fae7ca6fdb62997d71acdb1e0d13df5e267fa633f9c2fc40f",
+        "command": [
+          "python",
+          "-u",
+          "-c",
+          "def entry(bucket_name,digest,names):\n    import hashlib\n    from pathlib import Path\n    import shutil\n    import subprocess\n    import sys\n    import tarfile\n    import tempfile\n    from google.cloud import storage\n    import torch\n\n    print('TRAINING_DEVICE',torch.cuda.get_device_name(0),torch.version.cuda,flush=True)\n    bucket=storage.Client().bucket(bucket_name)\n    root=Path(tempfile.mkdtemp())\n    arc=root/'inputs.tar'\n    bucket.blob('input/inputs.tar').download_to_filename(str(arc))\n    if hashlib.sha256(arc.read_bytes()).hexdigest()!=digest:\n        raise RuntimeError('Input digest mismatch')\n    with tarfile.open(arc,'r') as archive:\n        files=archive.getmembers()\n        if [r.name for r in files]!=names or not all(r.isfile() and r.size<=32*1024**2 for r in files):\n            raise ValueError('Unexpected archive')\n        for r in files:\n            dest=root/r.name\n            dest.parent.mkdir(exist_ok=True,parents=True)\n            with dest.open('xb') as out,archive.extractfile(r) as src:shutil.copyfileobj(src,out)\n    commands=[('depth', 'depth', 'depth_run.py', ['--data', 'curriculum', '--models', 'graph', 'shared', 'rewired', '--epochs', '18', '--batch', '768', '--seed', '8141']), ('depth_second', 'depth', 'depth_run.py', ['--data', 'curriculum', '--models', 'graph', 'shared', '--epochs', '18', '--batch', '768', '--seed', '9781'])]\n    failed=[]\n    for label, folder, script, flags in commands:\n        print('START_ARM',label,flush=True);result=root/'outputs'/label;result.mkdir(parents=True)\n        with (result/'worker.log').open('w') as log:\n            p=subprocess.Popen([sys.executable,'-u',script,'--device','cuda','--out',str(result),*flags],\n                     cwd=root/folder,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)\n            for line in p.stdout:\n                print(label,line,end='',flush=True);log.write(line)\n            rc=p.wait()\n        for f in sorted(result.iterdir()):\n            bucket.blob('result/'+label+'/'+f.name).upload_from_filename(str(f))\n        if rc:failed.append(label)\n        print('END_ARM',label,rc,flush=True)\n    if failed:raise RuntimeError(str(failed))\n\nentry('arbcube-gnn-depth-880844786042-1hjhlwoj','2de3303aa5dbadc848b06445bf93e91237415a8917157d580077ca223ac77fd2',['depth/curriculum/far_test.npz', 'depth/curriculum/far_train.npz', 'depth/curriculum/far_validation.npz', 'depth/curriculum/near_test.npz', 'depth/curriculum/near_train.npz', 'depth/curriculum/near_validation.npz', 'depth/depth_model.py', 'depth/depth_run.py'])\n"
+        ]
+      }
+    }
+  ]
+}

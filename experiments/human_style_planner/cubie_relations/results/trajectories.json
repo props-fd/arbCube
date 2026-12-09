@@ -1,0 +1,307 @@
+{
+  "seed": 928145,
+  "max_turns": 16,
+  "panels": {
+    "validation": {
+      "n": 1600,
+      "metrics": {
+        "v_graph": {
+          "shortest": 665,
+          "solved16": 1530,
+          "shortest_rate": 0.415625,
+          "solved16_rate": 0.95625,
+          "mean_completed_turns": 8.603267973856209
+        },
+        "v_mlp": {
+          "shortest": 612,
+          "solved16": 1547,
+          "shortest_rate": 0.3825,
+          "solved16_rate": 0.966875,
+          "mean_completed_turns": 8.797672915319975
+        },
+        "trees": {
+          "shortest": 633,
+          "solved16": 1551,
+          "shortest_rate": 0.395625,
+          "solved16_rate": 0.969375,
+          "mean_completed_turns": 8.714377820760799
+        },
+        "small_rule": {
+          "shortest": 438,
+          "solved16": 1290,
+          "shortest_rate": 0.27375,
+          "solved16_rate": 0.80625,
+          "mean_completed_turns": 9.331782945736434
+        },
+        "two_ply_rule": {
+          "shortest": 732,
+          "solved16": 1550,
+          "shortest_rate": 0.4575,
+          "solved16_rate": 0.96875,
+          "mean_completed_turns": 8.316129032258065
+        }
+      },
+      "paired_shortest": {
+        "v_mlp": {
+          "delta": 0.033125,
+          "ci": [
+            0.011875,
+            0.054375
+          ]
+        },
+        "trees": {
+          "delta": 0.02,
+          "ci": [
+            0.0,
+            0.04064062499999977
+          ]
+        },
+        "small_rule": {
+          "delta": 0.141875,
+          "ci": [
+            0.11875,
+            0.16439062499999976
+          ]
+        },
+        "two_ply_rule": {
+          "delta": -0.041875,
+          "ci": [
+            -0.06625,
+            -0.0175
+          ]
+        }
+      },
+      "paired_solved16": {
+        "v_mlp": {
+          "delta": -0.010625,
+          "ci": [
+            -0.02375,
+            0.003125
+          ]
+        },
+        "trees": {
+          "delta": -0.013125,
+          "ci": [
+            -0.02625,
+            0.0
+          ]
+        },
+        "small_rule": {
+          "delta": 0.15,
+          "ci": [
+            0.12875,
+            0.171875
+          ]
+        },
+        "two_ply_rule": {
+          "delta": -0.0125,
+          "ci": [
+            -0.025625,
+            0.000625
+          ]
+        }
+      }
+    },
+    "extra": {
+      "n": 1600,
+      "metrics": {
+        "v_graph": {
+          "shortest": 392,
+          "solved16": 1498,
+          "shortest_rate": 0.245,
+          "solved16_rate": 0.93625,
+          "mean_completed_turns": 10.016688918558078
+        },
+        "v_mlp": {
+          "shortest": 312,
+          "solved16": 1519,
+          "shortest_rate": 0.195,
+          "solved16_rate": 0.949375,
+          "mean_completed_turns": 10.421329822251481
+        },
+        "trees": {
+          "shortest": 353,
+          "solved16": 1514,
+          "shortest_rate": 0.220625,
+          "solved16_rate": 0.94625,
+          "mean_completed_turns": 10.20343461030383
+        },
+        "small_rule": {
+          "shortest": 160,
+          "solved16": 1190,
+          "shortest_rate": 0.1,
+          "solved16_rate": 0.74375,
+          "mean_completed_turns": 11.21344537815126
+        },
+        "two_ply_rule": {
+          "shortest": 422,
+          "solved16": 1525,
+          "shortest_rate": 0.26375,
+          "solved16_rate": 0.953125,
+          "mean_completed_turns": 9.789508196721311
+        }
+      },
+      "paired_shortest": {
+        "v_mlp": {
+          "delta": 0.05,
+          "ci": [
+            0.028713659547524424,
+            0.07183122852904432
+          ]
+        },
+        "trees": {
+          "delta": 0.024375,
+          "ci": [
+            0.0031287158261184785,
+            0.04517080383094896
+          ]
+        },
+        "small_rule": {
+          "delta": 0.145,
+          "ci": [
+            0.1241463863728507,
+            0.1676104342131845
+          ]
+        },
+        "two_ply_rule": {
+          "delta": -0.01875,
+          "ci": [
+            -0.044155603520380664,
+            0.007463502288681503
+          ]
+        }
+      },
+      "paired_solved16": {
+        "v_mlp": {
+          "delta": -0.013125,
+          "ci": [
+            -0.02945000802382604,
+            0.002486016159105034
+          ]
+        },
+        "trees": {
+          "delta": -0.01,
+          "ci": [
+            -0.025754578711165894,
+            0.005060731919451938
+          ]
+        },
+        "small_rule": {
+          "delta": 0.1925,
+          "ci": [
+            0.16800754907264864,
+            0.21681625171578744
+          ]
+        },
+        "two_ply_rule": {
+          "delta": -0.016875,
+          "ci": [
+            -0.032921146388372166,
+            -0.0012554730900008746
+          ]
+        }
+      }
+    },
+    "official": {
+      "n": 240,
+      "metrics": {
+        "v_graph": {
+          "shortest": 40,
+          "solved16": 225,
+          "shortest_rate": 0.16666666666666666,
+          "solved16_rate": 0.9375,
+          "mean_completed_turns": 10.306666666666667
+        },
+        "v_mlp": {
+          "shortest": 34,
+          "solved16": 223,
+          "shortest_rate": 0.14166666666666666,
+          "solved16_rate": 0.9291666666666667,
+          "mean_completed_turns": 10.515695067264573
+        },
+        "trees": {
+          "shortest": 45,
+          "solved16": 219,
+          "shortest_rate": 0.1875,
+          "solved16_rate": 0.9125,
+          "mean_completed_turns": 10.351598173515981
+        },
+        "small_rule": {
+          "shortest": 25,
+          "solved16": 176,
+          "shortest_rate": 0.10416666666666667,
+          "solved16_rate": 0.7333333333333333,
+          "mean_completed_turns": 11.352272727272727
+        },
+        "two_ply_rule": {
+          "shortest": 56,
+          "solved16": 228,
+          "shortest_rate": 0.23333333333333334,
+          "solved16_rate": 0.95,
+          "mean_completed_turns": 10.026315789473685
+        }
+      },
+      "paired_shortest": {
+        "v_mlp": {
+          "delta": 0.025,
+          "ci": [
+            -0.025,
+            0.075
+          ]
+        },
+        "trees": {
+          "delta": -0.020833333333333332,
+          "ci": [
+            -0.07083333333333333,
+            0.029166666666666667
+          ]
+        },
+        "small_rule": {
+          "delta": 0.0625,
+          "ci": [
+            0.0125,
+            0.1125
+          ]
+        },
+        "two_ply_rule": {
+          "delta": -0.06666666666666667,
+          "ci": [
+            -0.12083333333333333,
+            -0.0125
+          ]
+        }
+      },
+      "paired_solved16": {
+        "v_mlp": {
+          "delta": 0.008333333333333333,
+          "ci": [
+            -0.0375,
+            0.05
+          ]
+        },
+        "trees": {
+          "delta": 0.025,
+          "ci": [
+            -0.020833333333333332,
+            0.075
+          ]
+        },
+        "small_rule": {
+          "delta": 0.20416666666666666,
+          "ci": [
+            0.1375,
+            0.26666666666666666
+          ]
+        },
+        "two_ply_rule": {
+          "delta": -0.0125,
+          "ci": [
+            -0.05416666666666667,
+            0.029166666666666667
+          ]
+        }
+      }
+    }
+  },
+  "terminal_aware": true
+}

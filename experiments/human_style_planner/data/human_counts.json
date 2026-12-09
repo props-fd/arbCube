@@ -1,0 +1,38 @@
+{
+  "splits": {
+    "train": 4505,
+    "validation": 1453,
+    "test": 1764,
+    "judge": 2367
+  },
+  "people": {
+    "train": 273,
+    "validation": 32,
+    "test": 65,
+    "judge": 48
+  },
+  "actions": {
+    "train": 283146,
+    "validation": 94296,
+    "test": 108566,
+    "judge": 146612
+  },
+  "athlete_skill": {
+    "1": 7535,
+    "-1": 1593,
+    "0": 961
+  },
+  "stage_label_origin": {
+    "0": 589257,
+    "1": 13605,
+    "2": 29758
+  },
+  "rejections": {
+    "notation": 511,
+    "grouping": 73,
+    "replay": 229,
+    "missing": 10,
+    "duplicate person and start": 254,
+    "shared start across splits": 910
+  }
+}

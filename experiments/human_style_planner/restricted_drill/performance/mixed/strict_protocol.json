@@ -1,0 +1,15 @@
+{
+  "single_view_seed": 5931,
+  "source_depth_band": [7,11],
+  "deep_test_depth_band": [12,14],
+  "deeper_training_depth_band": [12,16],
+  "original_scope": "one action is correct if it lies on any shortest complete solution",
+  "weights": "all compared models have the same distance feature arrays and pattern families within each respective setting",
+  "training_selection": "best weighted validation cross entropy, original 1/3 and deeper 2/3 for depth-aware runs",
+  "shared_mixed_subsystem_tables": "16 unique 2-corner/2-edge or 3-corner/3-edge subsystems across 4 rules",
+  "ratio_by_epoch": "50% near, 50% deeper, drawing the smaller fold with replacement to match",
+  "models": ["shared legal move tree with state-conditioned continuation weighting","action-shared multilayer perceptron","leaf-parent edge rewiring"],
+  "auxiliary_loss_weight": 0.25,
+  "input_link": "only board and rule provided at inference, both independent of distance labels",
+  "hardware": "first two main compact studies ran on CUDA via Vertex AI; high-memory and reallocations trained on the Apple M1 Pro through MPS"
+}

@@ -1,0 +1,15 @@
+{
+  "data": "data_broad",
+  "out": "broad",
+  "epochs": 10,
+  "width": 24,
+  "device": "mps",
+  "models": [
+    "typed",
+    "shared",
+    "typed_rewired"
+  ],
+  "batch": 512,
+  "seed": 9831,
+  "limit": null
+}

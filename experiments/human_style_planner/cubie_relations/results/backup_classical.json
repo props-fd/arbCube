@@ -1,0 +1,9 @@
+{
+  "selected_beta": 0.35,
+  "accuracy": {
+    "validation": 0.74525,
+    "extra": 0.6444855206407887,
+    "official": 0.6125,
+    "fresh": 0.6433333333333333
+  }
+}

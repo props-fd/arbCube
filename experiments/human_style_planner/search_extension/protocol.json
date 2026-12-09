@@ -1,0 +1,16 @@
+{
+  "experiment": "Mean surprisal at stage boundaries",
+  "source_models": {"graph": "history_graph.pt", "self": "history_self.pt", "tree": "boosted_baseline_long.ubj"},
+  "width": 3,
+  "variants": 2,
+  "remaining_coefficient": 0.2,
+  "compactness_grid": [0.005, 0.025],
+  "stage_grid": [0, 2],
+  "development_manifest": "assessment/human_development.jsonl",
+  "selection": "For each of graph and tree maximize the frozen evaluator's mean complete-path log probability over all 24 development starts. Break ties using mean face-turn count, then smaller stage weight, then smaller compactness cost. The self-message model inherits the graph choice to isolate physical messages.",
+  "candidate_length": "Number of fixed-frame face turns. Mean policy loss also counts the single displayed initial hold when present.",
+  "rank": "(sum(move surprisal) + stage_weight * sum(stage surprisal)) / number_of_scored_actions + compactness * (face_turns_so_far + 0.2 * remaining_action_prediction)",
+  "freeze": "Small grid and procedure fixed before new scramble outcomes. No stage or move probabilities from the independent evaluator enter inference. Original checkpoint paths and 24-start development set are fixed.",
+  "outcomes": ["complete-plan mean log probability under independent human scorer", "half-turn count", "verified correctness and instruction count", "warm latency"],
+  "controls": "Original graph, original tuned boosted trees, self-message network and normalized trees on the identical 480 fresh scrambles. The primary comparison is normalized graph minus original graph. Other contrasts are secondary."
+}

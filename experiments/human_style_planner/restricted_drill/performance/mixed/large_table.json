@@ -1,0 +1,14 @@
+{
+  "entries": 43545600,
+  "validation": {
+    "correct": 9690,
+    "n": 9692,
+    "accuracy": 0.9997936442426744
+  },
+  "test": {
+    "correct": 12595,
+    "n": 12600,
+    "accuracy": 0.9996031746031746
+  },
+  "rule": "maximize negative max of root and minimum child distance plus one, breaking ties by minimum root bound, then action index"
+}

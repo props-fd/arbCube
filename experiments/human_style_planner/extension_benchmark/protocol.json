@@ -1,0 +1,22 @@
+{
+  "designation": "Fresh competition-disjoint confirmation of full human-style 3x3 planning",
+  "selection_seed": "cs224w-human-plans-confirmatory-v2",
+  "sample": "480 competition-weighted official two-handed non-extra 3x3 starts. One per competition. SHA-256 orders competitions and candidate rows. Exclude known competitions and all 24-rotation-equivalent archive, synthetic, prior evaluation and development starts.",
+  "primary_endpoint": "Frozen held-out human evaluator mean log probability per canonical face turn, averaged equally across scrambles",
+  "required": "Every returned path must solve independently, match printed instructions and have at most 10 instructions.",
+  "secondary": ["half-turn move count", "best fixed grip back/down count", "reorientation proxy", "instruction count", "warm wall time"],
+  "uncertainty": "Percentile bootstrap with 10000 shared draws of the 480 competitions (one scramble per competition). Report paired differences and two-sided 95% pointwise intervals; fixed model seeds. Multiple comparisons are exploratory.",
+  "hyperparameter_selection": "Architecture and training checkpoints selected on the pre-existing validation split. No selection or tuning on the 480 cases. Development-only search extensions may be added if selected before inspecting their new benchmark results.",
+  "beam_width": 3,
+  "variants": 2,
+  "cost_weight": 0.2,
+  "settings": {
+    "rule": "unchanged deterministic rule-based CFOP",
+    "markov": "released Markov, beta 8, gamma 0",
+    "graph": "released history_graph.pt, beta 8, gamma 2",
+    "graph_self": "released history_self.pt, beta 8, gamma 2",
+    "boosted": "released validation-tuned XGBoost, beta 8, gamma 0",
+    "cubie_graph": "validation-selected cubie_graph.pt, beta 8, gamma 2",
+    "cubie_rewired": "matched cubie_rewired.pt, beta 8, gamma 2"
+  }
+}

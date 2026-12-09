@@ -1,0 +1,1 @@
+Validated mixed-pattern admissibility across 320 scored validation decisions, 4 cube transforms and 3 pattern sizes.

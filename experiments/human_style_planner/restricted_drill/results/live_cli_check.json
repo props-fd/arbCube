@@ -1,0 +1,101 @@
+{
+  "examples": [
+    {
+      "scramble": "",
+      "grammar": "quarter",
+      "legal_commands": [
+        "U",
+        "U'",
+        "R",
+        "R'"
+      ],
+      "solution": "",
+      "commands": 0,
+      "method": "already_solved",
+      "shortest": true,
+      "exact_distance": 0,
+      "beam_expanded": 0,
+      "fallback_expanded": 0,
+      "verified_all_54_stickers": true
+    },
+    {
+      "scramble": "R2",
+      "grammar": "quarter",
+      "legal_commands": [
+        "U",
+        "U'",
+        "R",
+        "R'"
+      ],
+      "solution": "R' R'",
+      "commands": 2,
+      "method": "exact_endgame",
+      "shortest": true,
+      "exact_distance": 2,
+      "beam_expanded": 0,
+      "fallback_expanded": 0,
+      "verified_all_54_stickers": true
+    },
+    {
+      "scramble": "R U R' U2 R' U R U R2 U2",
+      "grammar": "u-half",
+      "legal_commands": [
+        "U",
+        "U2",
+        "U'",
+        "R",
+        "R'"
+      ],
+      "solution": "U2 R' R' U' R' U' R U2 R U' R'",
+      "commands": 11,
+      "method": "graph_assisted_beam",
+      "shortest": true,
+      "exact_distance": 11,
+      "beam_expanded": 46,
+      "fallback_expanded": 0,
+      "verified_all_54_stickers": true
+    },
+    {
+      "scramble": "U R' U R U2 R U' R U R' U",
+      "grammar": "u-half",
+      "legal_commands": [
+        "U",
+        "U2",
+        "U'",
+        "R",
+        "R'"
+      ],
+      "solution": "U' R U' R' U R' U2 R' U' R U'",
+      "commands": 11,
+      "method": "exact_fallback_table",
+      "shortest": true,
+      "exact_distance": 11,
+      "beam_expanded": 182,
+      "fallback_expanded": 0,
+      "verified_all_54_stickers": true
+    },
+    {
+      "scramble": "R U R U R U R U R U R U R U R U R U",
+      "grammar": "quarter",
+      "legal_commands": [
+        "U",
+        "U'",
+        "R",
+        "R'"
+      ],
+      "solution": "U' R' U' R' U' R' U' R' U' R' U' R' U' R' U' R' U' R'",
+      "commands": 18,
+      "method": "exact_fallback_search",
+      "shortest": true,
+      "exact_distance": 18,
+      "beam_expanded": 181,
+      "fallback_expanded": 109,
+      "verified_all_54_stickers": true
+    }
+  ],
+  "invalid_moves_rejected": [
+    "F U",
+    "R3",
+    "UR"
+  ]
+}

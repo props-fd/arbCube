@@ -1,0 +1,8 @@
+{
+  "scramble": "U' R2 U2 R U R2 U2 R",
+  "grammar": "both",
+  "policy_decisions": 4,
+  "verified_solve": true,
+  "solution": "R' U2 R2 U' R' U2 R2 U",
+  "commands": 8
+}

@@ -1,0 +1,512 @@
+{"board": "1493228181916886", "grammar": 0, "scramble": "U2 R' U' R U2 R U2", "boosted_solution": "U' U' R' U U R' U R U' U'"}
+{"board": "1493228181916886", "grammar": 1, "scramble": "U2 R' U' R U2 R U2", "boosted_solution": "U2 R' U2 R' U R U2"}
+{"board": "1493228181916886", "grammar": 2, "scramble": "U2 R' U' R U2 R U2", "boosted_solution": "U' U' R' U U R' U R U' U'"}
+{"board": "1493228181916886", "grammar": 3, "scramble": "U2 R' U' R U2 R U2", "boosted_solution": "U2 R' U2 R' U R U2"}
+{"board": "11294668412198562", "grammar": 0, "scramble": "U R' U R U2 R U' R U R' U", "boosted_solution": null}
+{"board": "11294668412198562", "grammar": 1, "scramble": "U R' U R U2 R U' R U R' U", "boosted_solution": null}
+{"board": "11294668412198562", "grammar": 2, "scramble": "U R' U R U2 R U' R U R' U", "boosted_solution": null}
+{"board": "11294668412198562", "grammar": 3, "scramble": "U R' U R U2 R U' R U R' U", "boosted_solution": null}
+{"board": "2287342918970869", "grammar": 0, "scramble": "R2 U' R2 U R U2 R' U2", "boosted_solution": "U U R U U R' U' R R U R' R'"}
+{"board": "2287342918970869", "grammar": 1, "scramble": "R2 U' R2 U R U2 R' U2", "boosted_solution": "U2 R U2 R' U' R R U R' R'"}
+{"board": "2287342918970869", "grammar": 2, "scramble": "R2 U' R2 U R U2 R' U2", "boosted_solution": "U U R U' U' R' U' R2 U R2"}
+{"board": "2287342918970869", "grammar": 3, "scramble": "R2 U' R2 U R U2 R' U2", "boosted_solution": "U2 R U2 R' U' R2 U R2"}
+{"board": "2747736815862004", "grammar": 0, "scramble": "R2 U' R U' R2 U2 R2 U2", "boosted_solution": null}
+{"board": "2747736815862004", "grammar": 1, "scramble": "R2 U' R U' R2 U2 R2 U2", "boosted_solution": null}
+{"board": "2747736815862004", "grammar": 2, "scramble": "R2 U' R U' R2 U2 R2 U2", "boosted_solution": "U' U' R2 U' U' R2 U R' U R2"}
+{"board": "2747736815862004", "grammar": 3, "scramble": "R2 U' R U' R2 U2 R2 U2", "boosted_solution": "U2 R2 U2 R2 U R' U R2"}
+{"board": "11317376738312241", "grammar": 0, "scramble": "R U R' U2 R' U R U R2 U2", "boosted_solution": "U U R' R' U' R' U' R U U R U' R'"}
+{"board": "11317376738312241", "grammar": 1, "scramble": "R U R' U2 R' U R U R2 U2", "boosted_solution": null}
+{"board": "11317376738312241", "grammar": 2, "scramble": "R U R' U2 R' U R U R2 U2", "boosted_solution": null}
+{"board": "11317376738312241", "grammar": 3, "scramble": "R U R' U2 R' U R U R2 U2", "boosted_solution": "U2 R2 U' R' U' R U2 R U' R'"}
+{"board": "494905910691172", "grammar": 0, "scramble": "R U' R U2 R2 U2 R2", "boosted_solution": "R' R' U U R' R' U U R' U R'"}
+{"board": "494905910691172", "grammar": 1, "scramble": "R U' R U2 R2 U2 R2", "boosted_solution": "R' R' U2 R R U2 R' U R'"}
+{"board": "494905910691172", "grammar": 2, "scramble": "R U' R U2 R2 U2 R2", "boosted_solution": "R2 U' U' R2 U U R' U R'"}
+{"board": "494905910691172", "grammar": 3, "scramble": "R U' R U2 R2 U2 R2", "boosted_solution": "R2 U2 R2 U2 R' U R'"}
+{"board": "1136986761993764", "grammar": 0, "scramble": "R' U R2 U' R U2 R' U R", "boosted_solution": "R' U' R U U R' U R' R' U' R"}
+{"board": "1136986761993764", "grammar": 1, "scramble": "R' U R2 U' R U2 R' U R", "boosted_solution": "R' U' R U2 R' U R' R' U' R"}
+{"board": "1136986761993764", "grammar": 2, "scramble": "R' U R2 U' R U2 R' U R", "boosted_solution": "R' U' R U U R' U R2 U' R"}
+{"board": "1136986761993764", "grammar": 3, "scramble": "R' U R2 U' R U2 R' U R", "boosted_solution": "R' U' R U2 R' U R2 U' R"}
+{"board": "3744959204874379", "grammar": 0, "scramble": "U R' U' R U' R' U R2 U", "boosted_solution": "U' R' R' U' R U R' U R U'"}
+{"board": "3744959204874379", "grammar": 1, "scramble": "U R' U' R U' R' U R2 U", "boosted_solution": "U' R' R' U' R U R' U R U'"}
+{"board": "3744959204874379", "grammar": 2, "scramble": "U R' U' R U' R' U R2 U", "boosted_solution": "U' R2 U' R U R' U R U'"}
+{"board": "3744959204874379", "grammar": 3, "scramble": "U R' U' R U' R' U R2 U", "boosted_solution": "U' R2 U' R U R' U R U'"}
+{"board": "23715381668579759", "grammar": 0, "scramble": "R' U R2 U R' U R' U' R2 U' R", "boosted_solution": null}
+{"board": "23715381668579759", "grammar": 1, "scramble": "R' U R2 U R' U R' U' R2 U' R", "boosted_solution": null}
+{"board": "23715381668579759", "grammar": 2, "scramble": "R' U R2 U R' U R' U' R2 U' R", "boosted_solution": null}
+{"board": "23715381668579759", "grammar": 3, "scramble": "R' U R2 U R' U R' U' R2 U' R", "boosted_solution": null}
+{"board": "742215939051888", "grammar": 0, "scramble": "R2 U R U2 R' U2 R' U' R", "boosted_solution": "R' U R U' U' R U U R' U' R' R'"}
+{"board": "742215939051888", "grammar": 1, "scramble": "R2 U R U2 R' U2 R' U' R", "boosted_solution": "R' U R U2 R U2 R' U' R' R'"}
+{"board": "742215939051888", "grammar": 2, "scramble": "R2 U R U2 R' U2 R' U' R", "boosted_solution": "R' U R U' U' R U U R' U' R2"}
+{"board": "742215939051888", "grammar": 3, "scramble": "R2 U R U2 R' U2 R' U' R", "boosted_solution": "R' U R U2 R U2 R' U' R2"}
+{"board": "2290649358651686", "grammar": 0, "scramble": "R' U R2 U2 R U R U2 R' U'", "boosted_solution": null}
+{"board": "2290649358651686", "grammar": 1, "scramble": "R' U R2 U2 R U R U2 R' U'", "boosted_solution": "U R U2 R' U' R' U2 R' R' U' R"}
+{"board": "2290649358651686", "grammar": 2, "scramble": "R' U R2 U2 R U R U2 R' U'", "boosted_solution": null}
+{"board": "2290649358651686", "grammar": 3, "scramble": "R' U R2 U2 R U R U2 R' U'", "boosted_solution": "U R U2 R' U' R' U2 R2 U' R"}
+{"board": "11997907511873611", "grammar": 0, "scramble": "R' U2 R U' R U' R' U R' U2", "boosted_solution": "U' U' R U' R U R' U R' U' U' R"}
+{"board": "11997907511873611", "grammar": 1, "scramble": "R' U2 R U' R U' R' U R' U2", "boosted_solution": "U2 R U' R U R' U R' U2 R"}
+{"board": "11997907511873611", "grammar": 2, "scramble": "R' U2 R U' R U' R' U R' U2", "boosted_solution": "U' U' R U' R U R' U R' U' U' R"}
+{"board": "11997907511873611", "grammar": 3, "scramble": "R' U2 R U' R U' R' U R' U2", "boosted_solution": "U2 R U' R U R' U R' U2 R"}
+{"board": "11297119153626785", "grammar": 0, "scramble": "R' U2 R U' R2 U2 R2", "boosted_solution": "R R U' U' R' R' U R' U' U' R"}
+{"board": "11297119153626785", "grammar": 1, "scramble": "R' U2 R U' R2 U2 R2", "boosted_solution": "R' R' U2 R R U R' U2 R"}
+{"board": "11297119153626785", "grammar": 2, "scramble": "R' U2 R U' R2 U2 R2", "boosted_solution": "R2 U U R2 U R' U' U' R"}
+{"board": "11297119153626785", "grammar": 3, "scramble": "R' U2 R U' R2 U2 R2", "boosted_solution": "R2 U2 R2 U R' U2 R"}
+{"board": "2373090776138921", "grammar": 0, "scramble": "R' U' R U R' U R' U R'", "boosted_solution": "R U' R U' R U' R' U R"}
+{"board": "2373090776138921", "grammar": 1, "scramble": "R' U' R U R' U R' U R'", "boosted_solution": "R U' R U' R U' R' U R"}
+{"board": "2373090776138921", "grammar": 2, "scramble": "R' U' R U R' U R' U R'", "boosted_solution": "R U' R U' R U' R' U R"}
+{"board": "2373090776138921", "grammar": 3, "scramble": "R' U' R U R' U R' U R'", "boosted_solution": "R U' R U' R U' R' U R"}
+{"board": "1196634921378086", "grammar": 0, "scramble": "R2 U R' U' R U2 R2 U R", "boosted_solution": null}
+{"board": "1196634921378086", "grammar": 1, "scramble": "R2 U R' U' R U2 R2 U R", "boosted_solution": null}
+{"board": "1196634921378086", "grammar": 2, "scramble": "R2 U R' U' R U2 R2 U R", "boosted_solution": "R' U' R2 U U R' U R U' R2"}
+{"board": "1196634921378086", "grammar": 3, "scramble": "R2 U R' U' R U2 R2 U R", "boosted_solution": "R' U' R2 U2 R' U R U' R2"}
+{"board": "11260581881516308", "grammar": 0, "scramble": "U' R U R2 U' R U' R U2 R U'", "boosted_solution": "U R' U U R' U R' U R R U' R' U"}
+{"board": "11260581881516308", "grammar": 1, "scramble": "U' R U R2 U' R U' R U2 R U'", "boosted_solution": "U R' U2 R' U R' U R R U' R' U"}
+{"board": "11260581881516308", "grammar": 2, "scramble": "U' R U R2 U' R U' R U2 R U'", "boosted_solution": "U R' U U R' U R' U R2 U' R' U"}
+{"board": "11260581881516308", "grammar": 3, "scramble": "U' R U R2 U' R U' R U2 R U'", "boosted_solution": "U R' U2 R' U R' U R2 U' R' U"}
+{"board": "2626748356894742", "grammar": 0, "scramble": "U R U R' U2 R' U' R U' R U'", "boosted_solution": "U R' U R' U R U U R U' R' U'"}
+{"board": "2626748356894742", "grammar": 1, "scramble": "U R U R' U2 R' U' R U' R U'", "boosted_solution": "U R' U R' U R U2 R U' R' U'"}
+{"board": "2626748356894742", "grammar": 2, "scramble": "U R U R' U2 R' U' R U' R U'", "boosted_solution": "U R' U R' U R U U R U' R' U'"}
+{"board": "2626748356894742", "grammar": 3, "scramble": "U R U R' U2 R' U' R U' R U'", "boosted_solution": "U R' U R' U R U2 R U' R' U'"}
+{"board": "495146420655750", "grammar": 0, "scramble": "R U R' U2 R2 U' R U R2", "boosted_solution": "R' R' U' R' U R' R' U U R U' R'"}
+{"board": "495146420655750", "grammar": 1, "scramble": "R U R' U2 R2 U' R U R2", "boosted_solution": "R' U2 R' U' R' U' R' U' R' U' R' R' U"}
+{"board": "495146420655750", "grammar": 2, "scramble": "R U R' U2 R2 U' R U R2", "boosted_solution": "R2 U' R' U R2 U U R U' R'"}
+{"board": "495146420655750", "grammar": 3, "scramble": "R U R' U2 R2 U' R U R2", "boosted_solution": "R2 U' R' U R2 U2 R U' R'"}
+{"board": "1200304109620779", "grammar": 0, "scramble": "R2 U' R U' R U2 R U2 R'", "boosted_solution": "R U' U' R' U U R' U R' U R' R'"}
+{"board": "1200304109620779", "grammar": 1, "scramble": "R2 U' R U' R U2 R U2 R'", "boosted_solution": "R U2 R' U2 R' U R' U R' R'"}
+{"board": "1200304109620779", "grammar": 2, "scramble": "R2 U' R U' R U2 R U2 R'", "boosted_solution": "R U' U' R' U' U' R' U R' U R2"}
+{"board": "1200304109620779", "grammar": 3, "scramble": "R2 U' R U' R U2 R U2 R'", "boosted_solution": "R U2 R' U2 R' U R' U R2"}
+{"board": "3436057928053986", "grammar": 0, "scramble": "U2 R' U2 R U' R2 U R' U R", "boosted_solution": "R' U' R U' R R U R' U U R U' U'"}
+{"board": "3436057928053986", "grammar": 1, "scramble": "U2 R' U2 R U' R2 U R' U R", "boosted_solution": "R' U' R U' R' R' U R' U2 R U2"}
+{"board": "3436057928053986", "grammar": 2, "scramble": "U2 R' U2 R U' R2 U R' U R", "boosted_solution": "R' U' R U' R2 U R' U U R U' U'"}
+{"board": "3436057928053986", "grammar": 3, "scramble": "U2 R' U2 R U' R2 U R' U R", "boosted_solution": "R' U' R U' R2 U R' U2 R U2"}
+{"board": "38975397051941", "grammar": 0, "scramble": "U' R U R U' R2 U' R' U R' U'", "boosted_solution": "U R U' R U R' R' U R' U' R' U"}
+{"board": "38975397051941", "grammar": 1, "scramble": "U' R U R U' R2 U' R' U R' U'", "boosted_solution": "U R U' R U R' R' U R' U' R' U"}
+{"board": "38975397051941", "grammar": 2, "scramble": "U' R U R U' R2 U' R' U R' U'", "boosted_solution": "U R U' R U R2 U R' U' R' U"}
+{"board": "38975397051941", "grammar": 3, "scramble": "U' R U R U' R2 U' R' U R' U'", "boosted_solution": "U R U' R U R2 U R' U' R' U"}
+{"board": "23655375340870694", "grammar": 0, "scramble": "R' U R' U R U' R2 U R2 U' R", "boosted_solution": "R' U R R U' R' R' U R' U' R U' R"}
+{"board": "23655375340870694", "grammar": 1, "scramble": "R' U R' U R U' R2 U R2 U' R", "boosted_solution": null}
+{"board": "23655375340870694", "grammar": 2, "scramble": "R' U R' U R U' R2 U R2 U' R", "boosted_solution": "R' U R2 U' R2 U R' U' R U' R"}
+{"board": "23655375340870694", "grammar": 3, "scramble": "R' U R' U R U' R2 U R2 U' R", "boosted_solution": "R' U R2 U' R2 U R' U' R U' R"}
+{"board": "11309667979511457", "grammar": 0, "scramble": "R U R2 U R' U R2 U R'", "boosted_solution": "R U' R R U' R U' R' R' U' R'"}
+{"board": "11309667979511457", "grammar": 1, "scramble": "R U R2 U R' U R2 U R'", "boosted_solution": "R U' R' R' U' R U' R' R' U' R'"}
+{"board": "11309667979511457", "grammar": 2, "scramble": "R U R2 U R' U R2 U R'", "boosted_solution": "R U' R2 U' R U' R2 U' R'"}
+{"board": "11309667979511457", "grammar": 3, "scramble": "R U R2 U R' U R2 U R'", "boosted_solution": "R U' R2 U' R U' R2 U' R'"}
+{"board": "12013368206919332", "grammar": 0, "scramble": "U2 R U' R2 U' R U2 R' U'", "boosted_solution": "U R U U R' U R R U R' U' U'"}
+{"board": "12013368206919332", "grammar": 1, "scramble": "U2 R U' R2 U' R U2 R' U'", "boosted_solution": "U R U2 R' U R R U R' U2"}
+{"board": "12013368206919332", "grammar": 2, "scramble": "U2 R U' R2 U' R U2 R' U'", "boosted_solution": "U R U' U' R' U R2 U R' U' U'"}
+{"board": "12013368206919332", "grammar": 3, "scramble": "U2 R U' R2 U' R U2 R' U'", "boosted_solution": "U R U2 R' U R2 U R' U2"}
+{"board": "23679162359456116", "grammar": 0, "scramble": "R U R2 U2 R2 U R U2", "boosted_solution": "U U R' U' R' R' U U R' R' U' R'"}
+{"board": "23679162359456116", "grammar": 1, "scramble": "R U R2 U2 R2 U R U2", "boosted_solution": "U2 R' U' R' R' U2 R' R' U' R'"}
+{"board": "23679162359456116", "grammar": 2, "scramble": "R U R2 U2 R2 U R U2", "boosted_solution": "U U R' U' R2 U U R2 U' R'"}
+{"board": "23679162359456116", "grammar": 3, "scramble": "R U R2 U2 R2 U R U2", "boosted_solution": "U2 R' U' R2 U2 R2 U' R'"}
+{"board": "4116651043094761", "grammar": 0, "scramble": "U R U R U R2 U' R", "boosted_solution": "R' U R' R' U' R' U' R' U'"}
+{"board": "4116651043094761", "grammar": 1, "scramble": "U R U R U R2 U' R", "boosted_solution": "R' U R R U' R' U' R' U'"}
+{"board": "4116651043094761", "grammar": 2, "scramble": "U R U R U R2 U' R", "boosted_solution": "R' U R2 U' R' U' R' U'"}
+{"board": "4116651043094761", "grammar": 3, "scramble": "U R U R U R2 U' R", "boosted_solution": "R' U R2 U' R' U' R' U'"}
+{"board": "3001701596561608", "grammar": 0, "scramble": "U2 R2 U' R U' R U2 R", "boosted_solution": "R' U' U' R' U R' U R' R' U' U'"}
+{"board": "3001701596561608", "grammar": 1, "scramble": "U2 R2 U' R U' R U2 R", "boosted_solution": "R' U2 R' U R' U R' R' U2"}
+{"board": "3001701596561608", "grammar": 2, "scramble": "U2 R2 U' R U' R U2 R", "boosted_solution": "R' U' U' R' U R' U R2 U' U'"}
+{"board": "3001701596561608", "grammar": 3, "scramble": "U2 R2 U' R U' R U2 R", "boosted_solution": "R' U2 R' U R' U R2 U2"}
+{"board": "4116651030154774", "grammar": 0, "scramble": "U' R U R2 U2 R2 U2 R2", "boosted_solution": null}
+{"board": "4116651030154774", "grammar": 1, "scramble": "U' R U R2 U2 R2 U2 R2", "boosted_solution": null}
+{"board": "4116651030154774", "grammar": 2, "scramble": "U' R U R2 U2 R2 U2 R2", "boosted_solution": null}
+{"board": "4116651030154774", "grammar": 3, "scramble": "U' R U R2 U2 R2 U2 R2", "boosted_solution": "R2 U2 R2 U2 R2 U' R' U"}
+{"board": "4128049857762564", "grammar": 0, "scramble": "R U R U2 R U2 R' U R2 U'", "boosted_solution": "U R' R' U' R U U R' U U R' U' R'"}
+{"board": "4128049857762564", "grammar": 1, "scramble": "R U R U2 R U2 R' U R2 U'", "boosted_solution": "U R R U' R U2 R' U2 R' U' R'"}
+{"board": "4128049857762564", "grammar": 2, "scramble": "R U R U2 R U2 R' U R2 U'", "boosted_solution": "U R2 U' R U U R' U U R' U' R'"}
+{"board": "4128049857762564", "grammar": 3, "scramble": "R U R U2 R U2 R' U R2 U'", "boosted_solution": "U R2 U' R U2 R' U2 R' U' R'"}
+{"board": "3412975848688822", "grammar": 0, "scramble": "U' R U' R' U2 R U2 R U2", "boosted_solution": "U U R' U' U' R' U U R U R' U"}
+{"board": "3412975848688822", "grammar": 1, "scramble": "U' R U' R' U2 R U2 R U2", "boosted_solution": "U2 R' U2 R' U2 R U R' U"}
+{"board": "3412975848688822", "grammar": 2, "scramble": "U' R U' R' U2 R U2 R U2", "boosted_solution": "R' U' R U R2 U' R2 U' R2 U' U'"}
+{"board": "3412975848688822", "grammar": 3, "scramble": "U' R U' R' U2 R U2 R U2", "boosted_solution": "U2 R' U2 R' U2 R U R' U"}
+{"board": "2380477515727077", "grammar": 0, "scramble": "U2 R' U2 R U R2 U R'", "boosted_solution": "R U' R R U' R' U U R U' U'"}
+{"board": "2380477515727077", "grammar": 1, "scramble": "U2 R' U2 R U R2 U R'", "boosted_solution": "R U' R' R' U' R' U2 R U2"}
+{"board": "2380477515727077", "grammar": 2, "scramble": "U2 R' U2 R U R2 U R'", "boosted_solution": "R U' R2 U' R' U U R U' U'"}
+{"board": "2380477515727077", "grammar": 3, "scramble": "U2 R' U2 R U R2 U R'", "boosted_solution": "R U' R2 U' R' U2 R U2"}
+{"board": "15786035315233064", "grammar": 0, "scramble": "R U R' U R U' R U R' U2 R2", "boosted_solution": null}
+{"board": "15786035315233064", "grammar": 1, "scramble": "R U R' U R U' R U R' U2 R2", "boosted_solution": null}
+{"board": "15786035315233064", "grammar": 2, "scramble": "R U R' U R U' R U R' U2 R2", "boosted_solution": null}
+{"board": "15786035315233064", "grammar": 3, "scramble": "R U R' U R U' R U R' U2 R2", "boosted_solution": null}
+{"board": "3393163398160679", "grammar": 0, "scramble": "R U' R' U' R' U R2 U' R U' R2", "boosted_solution": null}
+{"board": "3393163398160679", "grammar": 1, "scramble": "R U' R' U' R' U R2 U' R U' R2", "boosted_solution": null}
+{"board": "3393163398160679", "grammar": 2, "scramble": "R U' R' U' R' U R2 U' R U' R2", "boosted_solution": "R2 U R' U R2 U' R U R U R'"}
+{"board": "3393163398160679", "grammar": 3, "scramble": "R U' R' U' R' U R2 U' R U' R2", "boosted_solution": "R2 U R' U R2 U' R U R U R'"}
+{"board": "4119262386068000", "grammar": 0, "scramble": "R' U R' U R U' R U R U R'", "boosted_solution": "R U' R' U' R' U R' U' R U' R"}
+{"board": "4119262386068000", "grammar": 1, "scramble": "R' U R' U R U' R U R U R'", "boosted_solution": null}
+{"board": "4119262386068000", "grammar": 2, "scramble": "R' U R' U R U' R U R U R'", "boosted_solution": null}
+{"board": "4119262386068000", "grammar": 3, "scramble": "R' U R' U R U' R U R U R'", "boosted_solution": null}
+{"board": "120983498536048", "grammar": 0, "scramble": "R' U' R' U R U R2 U'", "boosted_solution": "U R' R' U' R' U' R U R"}
+{"board": "120983498536048", "grammar": 1, "scramble": "R' U' R' U R U R2 U'", "boosted_solution": "U R' R' U' R' U' R U R"}
+{"board": "120983498536048", "grammar": 2, "scramble": "R' U' R' U R U R2 U'", "boosted_solution": "U R2 U' R' U' R U R"}
+{"board": "120983498536048", "grammar": 3, "scramble": "R' U' R' U R U R2 U'", "boosted_solution": "U R2 U' R' U' R U R"}
+{"board": "3448427807610342", "grammar": 0, "scramble": "R2 U R' U' R2 U' R' U' R'", "boosted_solution": "R U R U R' R' U R U' R' R'"}
+{"board": "3448427807610342", "grammar": 1, "scramble": "R2 U R' U' R2 U' R' U' R'", "boosted_solution": null}
+{"board": "3448427807610342", "grammar": 2, "scramble": "R2 U R' U' R2 U' R' U' R'", "boosted_solution": "R U R U R2 U R U' R2"}
+{"board": "3448427807610342", "grammar": 3, "scramble": "R2 U R' U' R2 U' R' U' R'", "boosted_solution": "R U R U R2 U R U' R2"}
+{"board": "1231956955398806", "grammar": 0, "scramble": "R U R U2 R' U' R2", "boosted_solution": "R R U R U U R' U' R'"}
+{"board": "1231956955398806", "grammar": 1, "scramble": "R U R U2 R' U' R2", "boosted_solution": "R R U R U2 R' U' R'"}
+{"board": "1231956955398806", "grammar": 2, "scramble": "R U R U2 R' U' R2", "boosted_solution": "R2 U R U U R' U' R'"}
+{"board": "1231956955398806", "grammar": 3, "scramble": "R U R U2 R' U' R2", "boosted_solution": "R2 U R U2 R' U' R'"}
+{"board": "23749809863664911", "grammar": 0, "scramble": "R U R' U R' U' R2 U2 R U R", "boosted_solution": "R' U' R' U U R R U R U' R U' R'"}
+{"board": "23749809863664911", "grammar": 1, "scramble": "R U R' U R' U' R2 U2 R U R", "boosted_solution": "R' U' R' U2 R' R' U R U' R U' R'"}
+{"board": "23749809863664911", "grammar": 2, "scramble": "R U R' U R' U' R2 U2 R U R", "boosted_solution": "R' U' R' U U R2 U R U' R U' R'"}
+{"board": "23749809863664911", "grammar": 3, "scramble": "R U R' U R' U' R2 U2 R U R", "boosted_solution": "R' U' R' U2 R2 U R U' R U' R'"}
+{"board": "2744507000590887", "grammar": 0, "scramble": "R2 U' R' U R U2 R U R' U R", "boosted_solution": "R' U' R U' R' U U R' U' R U R' R'"}
+{"board": "2744507000590887", "grammar": 1, "scramble": "R2 U' R' U R U2 R U R' U R", "boosted_solution": "R' U' R U' R' U2 R' U' R U R' R'"}
+{"board": "2744507000590887", "grammar": 2, "scramble": "R2 U' R' U R U2 R U R' U R", "boosted_solution": null}
+{"board": "2744507000590887", "grammar": 3, "scramble": "R2 U' R' U R U2 R U R' U R", "boosted_solution": "R U' R' U' R2 U R U2 U' R U R' U R2 U' R' U' R"}
+{"board": "121670324204656", "grammar": 0, "scramble": "R' U' R2 U2 R U R", "boosted_solution": "R' U' R' U U R' R' U R"}
+{"board": "121670324204656", "grammar": 1, "scramble": "R' U' R2 U2 R U R", "boosted_solution": "R' U' R' U2 R' R' U R"}
+{"board": "121670324204656", "grammar": 2, "scramble": "R' U' R2 U2 R U R", "boosted_solution": "R' U' R' U U R2 U R"}
+{"board": "121670324204656", "grammar": 3, "scramble": "R' U' R2 U2 R U R", "boosted_solution": "R' U' R' U2 R2 U R"}
+{"board": "2275374174212181", "grammar": 0, "scramble": "R U' R' U' R' U R2 U2 R U'", "boosted_solution": null}
+{"board": "2275374174212181", "grammar": 1, "scramble": "R U' R' U' R' U R2 U2 R U'", "boosted_solution": null}
+{"board": "2275374174212181", "grammar": 2, "scramble": "R U' R' U' R' U R2 U2 R U'", "boosted_solution": null}
+{"board": "2275374174212181", "grammar": 3, "scramble": "R U' R' U' R' U R2 U2 R U'", "boosted_solution": "R' U' R2 U R2 R' U2 R U2 R2 U R2 R' U R2 U' R' U' R U2 R2 U2 R U'"}
+{"board": "1876251111694471", "grammar": 0, "scramble": "U2 R U' R' U' R U R' U' R'", "boosted_solution": "R U R U' R' U R U R' U' U'"}
+{"board": "1876251111694471", "grammar": 1, "scramble": "U2 R U' R' U' R U R' U' R'", "boosted_solution": "R U R U' R' U R U R' U2"}
+{"board": "1876251111694471", "grammar": 2, "scramble": "U2 R U' R' U' R U R' U' R'", "boosted_solution": null}
+{"board": "1876251111694471", "grammar": 3, "scramble": "U2 R U' R' U' R U R' U' R'", "boosted_solution": null}
+{"board": "374970075231472", "grammar": 0, "scramble": "R' U R2 U2 R U R' U' R' U", "boosted_solution": "U' R U R U' R' U U R' R' U' R"}
+{"board": "374970075231472", "grammar": 1, "scramble": "R' U R2 U2 R U R' U' R' U", "boosted_solution": "U' R U R U' R' U2 R' R' U' R"}
+{"board": "374970075231472", "grammar": 2, "scramble": "R' U R2 U2 R U R' U' R' U", "boosted_solution": "U' R U R U' R' U U R2 U' R"}
+{"board": "374970075231472", "grammar": 3, "scramble": "R' U R2 U2 R U R' U' R' U", "boosted_solution": null}
+{"board": "1478480289277608", "grammar": 0, "scramble": "R' U' R2 U2 R' U R U'", "boosted_solution": "U R' U' R U U R' R' U R"}
+{"board": "1478480289277608", "grammar": 1, "scramble": "R' U' R2 U2 R' U R U'", "boosted_solution": "U R' U' R U2 R' R' U R"}
+{"board": "1478480289277608", "grammar": 2, "scramble": "R' U' R2 U2 R' U R U'", "boosted_solution": "U R' U' R U U R2 U R"}
+{"board": "1478480289277608", "grammar": 3, "scramble": "R' U' R2 U2 R' U R U'", "boosted_solution": "U R' U' R U2 R2 U R"}
+{"board": "23694547854925169", "grammar": 0, "scramble": "R U R' U R2 U2 R2 U R' U'", "boosted_solution": null}
+{"board": "23694547854925169", "grammar": 1, "scramble": "R U R' U R2 U2 R2 U R' U'", "boosted_solution": null}
+{"board": "23694547854925169", "grammar": 2, "scramble": "R U R' U R2 U2 R2 U R' U'", "boosted_solution": null}
+{"board": "23694547854925169", "grammar": 3, "scramble": "R U R' U R2 U2 R2 U R' U'", "boosted_solution": null}
+{"board": "1493242022826208", "grammar": 0, "scramble": "R U R2 U R' U' R U2 R U' R'", "boosted_solution": "R U R' U' U' R' U R U' R' R' U' R'"}
+{"board": "1493242022826208", "grammar": 1, "scramble": "R U R2 U R' U' R U2 R U' R'", "boosted_solution": "R U R' U2 R' U R U' R' R' U' R'"}
+{"board": "1493242022826208", "grammar": 2, "scramble": "R U R2 U R' U' R U2 R U' R'", "boosted_solution": null}
+{"board": "1493242022826208", "grammar": 3, "scramble": "R U R2 U R' U' R U2 R U' R'", "boosted_solution": "R U R' U2 R' U R U' R2 U' R'"}
+{"board": "11262347070975477", "grammar": 0, "scramble": "R U R U2 R' U R'", "boosted_solution": "R U' R U U R' U' R'"}
+{"board": "11262347070975477", "grammar": 1, "scramble": "R U R U2 R' U R'", "boosted_solution": "R U' R U2 R' U' R'"}
+{"board": "11262347070975477", "grammar": 2, "scramble": "R U R U2 R' U R'", "boosted_solution": "R U' R U U R' U' R'"}
+{"board": "11262347070975477", "grammar": 3, "scramble": "R U R U2 R' U R'", "boosted_solution": "R U' R U2 R' U' R'"}
+{"board": "3871459911927905", "grammar": 0, "scramble": "U R' U' R' U' R U R U R U", "boosted_solution": null}
+{"board": "3871459911927905", "grammar": 1, "scramble": "U R' U' R' U' R U R U R U", "boosted_solution": null}
+{"board": "3871459911927905", "grammar": 2, "scramble": "U R' U' R' U' R U R U R U", "boosted_solution": null}
+{"board": "3871459911927905", "grammar": 3, "scramble": "U R' U' R' U' R U R U R U", "boosted_solution": null}
+{"board": "1254611828064617", "grammar": 0, "scramble": "R U R U2 R U' R2 U R U' R", "boosted_solution": "R' U R' U' R' R' U R' U U R' U' R'"}
+{"board": "1254611828064617", "grammar": 1, "scramble": "R U R U2 R U' R2 U R U' R", "boosted_solution": "R' U R' U' R' R' U R' U2 R' U' R'"}
+{"board": "1254611828064617", "grammar": 2, "scramble": "R U R U2 R U' R2 U R U' R", "boosted_solution": "R' U R' U' R2 U R' U U R' U' R'"}
+{"board": "1254611828064617", "grammar": 3, "scramble": "R U R U2 R U' R2 U R U' R", "boosted_solution": "R' U R' U' R2 U R' U2 R' U' R'"}
+{"board": "1141639540482057", "grammar": 0, "scramble": "R' U' R U' R2 U R' U2 R2", "boosted_solution": "R R U U R U' R R U R' U R"}
+{"board": "1141639540482057", "grammar": 1, "scramble": "R' U' R U' R2 U R' U2 R2", "boosted_solution": "R' R' U2 R U' R R U R' U R"}
+{"board": "1141639540482057", "grammar": 2, "scramble": "R' U' R U' R2 U R' U2 R2", "boosted_solution": "R2 U U R U' R2 U R' U R"}
+{"board": "1141639540482057", "grammar": 3, "scramble": "R' U' R U' R2 U R' U2 R2", "boosted_solution": "R2 U2 R U' R2 U R' U R"}
+{"board": "12000071094142087", "grammar": 0, "scramble": "R' U' R2 U R' U' R' U2", "boosted_solution": "U' U' R U R U' R' R' U R"}
+{"board": "12000071094142087", "grammar": 1, "scramble": "R' U' R2 U R' U' R' U2", "boosted_solution": "U2 R U R U' R' R' U R"}
+{"board": "12000071094142087", "grammar": 2, "scramble": "R' U' R2 U R' U' R' U2", "boosted_solution": "U' U' R U R U' R2 U R"}
+{"board": "12000071094142087", "grammar": 3, "scramble": "R' U' R2 U R' U' R' U2", "boosted_solution": "U2 R U R U' R2 U R"}
+{"board": "106737100131373", "grammar": 0, "scramble": "U2 R U' R' U2 R U R U", "boosted_solution": "U' R' U' R' U U R U R' U' U'"}
+{"board": "106737100131373", "grammar": 1, "scramble": "U2 R U' R' U2 R U R U", "boosted_solution": "U' R' U' R' U2 R U R' U2"}
+{"board": "106737100131373", "grammar": 2, "scramble": "U2 R U' R' U2 R U R U", "boosted_solution": null}
+{"board": "106737100131373", "grammar": 3, "scramble": "U2 R U' R' U2 R U R U", "boosted_solution": "U' R' U' R' U2 R U R' U2"}
+{"board": "23751699587138036", "grammar": 0, "scramble": "U' R' U' R' U' R U2 R'", "boosted_solution": "R U' U' R' U R U R U"}
+{"board": "23751699587138036", "grammar": 1, "scramble": "U' R' U' R' U' R U2 R'", "boosted_solution": "R U2 R' U R U R U"}
+{"board": "23751699587138036", "grammar": 2, "scramble": "U' R' U' R' U' R U2 R'", "boosted_solution": "R U' U' R' U R U R U"}
+{"board": "23751699587138036", "grammar": 3, "scramble": "U' R' U' R' U' R U2 R'", "boosted_solution": "R U2 R' U R U R U"}
+{"board": "12000550989300992", "grammar": 0, "scramble": "U R U R' U' R' U", "boosted_solution": "U' R U R U' R' U'"}
+{"board": "12000550989300992", "grammar": 1, "scramble": "U R U R' U' R' U", "boosted_solution": "U' R U R U' R' U'"}
+{"board": "12000550989300992", "grammar": 2, "scramble": "U R U R' U' R' U", "boosted_solution": "U' R U R U' R' U'"}
+{"board": "12000550989300992", "grammar": 3, "scramble": "U R U R' U' R' U", "boosted_solution": "U' R U R U' R' U'"}
+{"board": "1618595649166852", "grammar": 0, "scramble": "U R U' R2 U' R' U R2 U' R2", "boosted_solution": null}
+{"board": "1618595649166852", "grammar": 1, "scramble": "U R U' R2 U' R' U R2 U' R2", "boosted_solution": null}
+{"board": "1618595649166852", "grammar": 2, "scramble": "U R U' R2 U' R' U R2 U' R2", "boosted_solution": "R2 U R2 U' R U R2 U R' U'"}
+{"board": "1618595649166852", "grammar": 3, "scramble": "U R U' R2 U' R' U R2 U' R2", "boosted_solution": null}
+{"board": "503646829008423", "grammar": 0, "scramble": "U' R U2 R2 U' R U2", "boosted_solution": "U U R' U R R U' U' R' U"}
+{"board": "503646829008423", "grammar": 1, "scramble": "U' R U2 R2 U' R U2", "boosted_solution": "U2 R' U R R U2 R' U"}
+{"board": "503646829008423", "grammar": 2, "scramble": "U' R U2 R2 U' R U2", "boosted_solution": "U' U' R' U R2 U' U' R' U"}
+{"board": "503646829008423", "grammar": 3, "scramble": "U' R U2 R2 U' R U2", "boosted_solution": "U2 R' U R2 U2 R' U"}
+{"board": "1254611959339309", "grammar": 0, "scramble": "U' R2 U R U R U R U2 R'", "boosted_solution": "R U' U' R' U' R' U' R' U' R' R' U"}
+{"board": "1254611959339309", "grammar": 1, "scramble": "U' R2 U R U R U R U2 R'", "boosted_solution": "R U2 R' U' R' U' R' U' R' R' U"}
+{"board": "1254611959339309", "grammar": 2, "scramble": "U' R2 U R U R U R U2 R'", "boosted_solution": "R U U R' U' R' U' R' U' R2 U"}
+{"board": "1254611959339309", "grammar": 3, "scramble": "U' R2 U R U R U R U2 R'", "boosted_solution": "R U2 R' U' R' U' R' U' R2 U"}
+{"board": "1137618832066661", "grammar": 0, "scramble": "R' U R2 U' R U' R' U' R' U R2", "boosted_solution": null}
+{"board": "1137618832066661", "grammar": 1, "scramble": "R' U R2 U' R U' R' U' R' U R2", "boosted_solution": null}
+{"board": "1137618832066661", "grammar": 2, "scramble": "R' U R2 U' R U' R' U' R' U R2", "boosted_solution": null}
+{"board": "1137618832066661", "grammar": 3, "scramble": "R' U R2 U' R U' R' U' R' U R2", "boosted_solution": null}
+{"board": "1128835624115296", "grammar": 0, "scramble": "R2 U2 R U' R U' R U' R' U' R'", "boosted_solution": "R U R U R' U R' U R' U' U' R' R'"}
+{"board": "1128835624115296", "grammar": 1, "scramble": "R2 U2 R U' R U' R U' R' U' R'", "boosted_solution": "R U R U R' U R' U R' U2 R' R'"}
+{"board": "1128835624115296", "grammar": 2, "scramble": "R2 U2 R U' R U' R U' R' U' R'", "boosted_solution": null}
+{"board": "1128835624115296", "grammar": 3, "scramble": "R2 U2 R U' R U' R U' R' U' R'", "boosted_solution": null}
+{"board": "2298461055139497", "grammar": 0, "scramble": "R' U2 R U2 R2 U R2 U R", "boosted_solution": "R' U' R R U' R' R' U U R' U' U' R"}
+{"board": "2298461055139497", "grammar": 1, "scramble": "R' U2 R U2 R2 U R2 U R", "boosted_solution": "R' U' R' R' U' R R U2 R' U2 R"}
+{"board": "2298461055139497", "grammar": 2, "scramble": "R' U2 R U2 R2 U R2 U R", "boosted_solution": "R' U' R2 U' R2 U U R' U' U' R"}
+{"board": "2298461055139497", "grammar": 3, "scramble": "R' U2 R U2 R2 U R2 U R", "boosted_solution": "R' U' R2 U' R2 U2 R' U2 R"}
+{"board": "741555442452163", "grammar": 0, "scramble": "R U R U2 R' U' R U' R U2", "boosted_solution": "U U R' U R' U R U U R' U' R'"}
+{"board": "741555442452163", "grammar": 1, "scramble": "R U R U2 R' U' R U' R U2", "boosted_solution": "U2 R' U R' U R U2 R' U' R'"}
+{"board": "741555442452163", "grammar": 2, "scramble": "R U R U2 R' U' R U' R U2", "boosted_solution": "U U R' U R' U R U U R' U' R'"}
+{"board": "741555442452163", "grammar": 3, "scramble": "R U R U2 R' U' R U' R U2", "boosted_solution": "U2 R' U R' U R U2 R' U' R'"}
+{"board": "11294667334761731", "grammar": 0, "scramble": "R U' R2 U' R' U2 R'", "boosted_solution": "R U U R U R' R' U R'"}
+{"board": "11294667334761731", "grammar": 1, "scramble": "R U' R2 U' R' U2 R'", "boosted_solution": "R U2 R U R' R' U R'"}
+{"board": "11294667334761731", "grammar": 2, "scramble": "R U' R2 U' R' U2 R'", "boosted_solution": "R U' U' R U R2 U R'"}
+{"board": "11294667334761731", "grammar": 3, "scramble": "R U' R2 U' R' U2 R'", "boosted_solution": "R U2 R U R2 U R'"}
+{"board": "2253632096050532", "grammar": 0, "scramble": "U R2 U' R' U' R2 U' R U2", "boosted_solution": "U U R' U R' R' U R U R' R' U'"}
+{"board": "2253632096050532", "grammar": 1, "scramble": "U R2 U' R' U' R2 U' R U2", "boosted_solution": null}
+{"board": "2253632096050532", "grammar": 2, "scramble": "U R2 U' R' U' R2 U' R U2", "boosted_solution": "U' U' R' U R2 U R U R2 U'"}
+{"board": "2253632096050532", "grammar": 3, "scramble": "U R2 U' R' U' R2 U' R U2", "boosted_solution": "U2 R' U R2 U R U R2 U'"}
+{"board": "3745006028395945", "grammar": 0, "scramble": "U' R U2 R U' R U' R U2 R' U", "boosted_solution": "U' R U U R' U R' U R' U' U' R' U"}
+{"board": "3745006028395945", "grammar": 1, "scramble": "U' R U2 R U' R U' R U2 R' U", "boosted_solution": "U' R U2 R' U R' U R' U2 R' U"}
+{"board": "3745006028395945", "grammar": 2, "scramble": "U' R U2 R U' R U' R U2 R' U", "boosted_solution": "U' R U U R' U R' U R' U' U' R' U"}
+{"board": "3745006028395945", "grammar": 3, "scramble": "U' R U2 R U' R U' R U2 R' U", "boosted_solution": "U' R U2 R' U R' U R' U2 R' U"}
+{"board": "2298715999737101", "grammar": 0, "scramble": "U R U2 R U' R U'", "boosted_solution": "U R' U R' U' U' R' U'"}
+{"board": "2298715999737101", "grammar": 1, "scramble": "U R U2 R U' R U'", "boosted_solution": "U R' U R' U2 R' U'"}
+{"board": "2298715999737101", "grammar": 2, "scramble": "U R U2 R U' R U'", "boosted_solution": "U R' U R' U' U' R' U'"}
+{"board": "2298715999737101", "grammar": 3, "scramble": "U R U2 R U' R U'", "boosted_solution": "U R' U R' U2 R' U'"}
+{"board": "1864886011338417", "grammar": 0, "scramble": "U2 R U R' U2 R2 U' R U R U'", "boosted_solution": "U' R' U' R' U' R' U' R' U' R' R' U'"}
+{"board": "1864886011338417", "grammar": 1, "scramble": "U2 R U R' U2 R2 U' R U R U'", "boosted_solution": null}
+{"board": "1864886011338417", "grammar": 2, "scramble": "U2 R U R' U2 R2 U' R U R U'", "boosted_solution": null}
+{"board": "1864886011338417", "grammar": 3, "scramble": "U2 R U R' U2 R2 U' R U R U'", "boosted_solution": null}
+{"board": "1149095221286257", "grammar": 0, "scramble": "U2 R U R' U2 R2 U' R'", "boosted_solution": "R U R' R' U U R U' R' U' U'"}
+{"board": "1149095221286257", "grammar": 1, "scramble": "U2 R U R' U2 R2 U' R'", "boosted_solution": "R U R R U2 R U' R' U2"}
+{"board": "1149095221286257", "grammar": 2, "scramble": "U2 R U R' U2 R2 U' R'", "boosted_solution": "R U R2 U U R U' R' U' U'"}
+{"board": "1149095221286257", "grammar": 3, "scramble": "U2 R U R' U2 R2 U' R'", "boosted_solution": "R U R2 U2 R U' R' U2"}
+{"board": "4119252684997741", "grammar": 0, "scramble": "U' R U R2 U R2 U R' U2 R'", "boosted_solution": "R U' U' R U' R' R' U' R R U' R' U"}
+{"board": "4119252684997741", "grammar": 1, "scramble": "U' R U R2 U R2 U R' U2 R'", "boosted_solution": null}
+{"board": "4119252684997741", "grammar": 2, "scramble": "U' R U R2 U R2 U R' U2 R'", "boosted_solution": "R U' U' R U' R2 U' R2 U' R' U"}
+{"board": "4119252684997741", "grammar": 3, "scramble": "U' R U R2 U R2 U R' U2 R'", "boosted_solution": null}
+{"board": "23690561793867281", "grammar": 0, "scramble": "R' U' R U' R2 U R U2 R' U'", "boosted_solution": "U R U U R' U' R R U R' U R"}
+{"board": "23690561793867281", "grammar": 1, "scramble": "R' U' R U' R2 U R U2 R' U'", "boosted_solution": "U R U2 R' U' R R U R' U R"}
+{"board": "23690561793867281", "grammar": 2, "scramble": "R' U' R U' R2 U R U2 R' U'", "boosted_solution": "U R U' U' R' U' R2 U R' U R"}
+{"board": "23690561793867281", "grammar": 3, "scramble": "R' U' R U' R2 U R U2 R' U'", "boosted_solution": "U R U2 R' U' R2 U R' U R"}
+{"board": "3463473075541348", "grammar": 0, "scramble": "R U' R' U2 R U2 R2 U2 R'", "boosted_solution": null}
+{"board": "3463473075541348", "grammar": 1, "scramble": "R U' R' U2 R U2 R2 U2 R'", "boosted_solution": "R U2 R' R' U2 R' U2 R U R'"}
+{"board": "3463473075541348", "grammar": 2, "scramble": "R U' R' U2 R U2 R2 U2 R'", "boosted_solution": null}
+{"board": "3463473075541348", "grammar": 3, "scramble": "R U' R' U2 R U2 R2 U2 R'", "boosted_solution": "R U2 R2 U2 R' U2 R U R'"}
+{"board": "503648980967792", "grammar": 0, "scramble": "R2 U2 R U2 R' U R' U'", "boosted_solution": "U R U' R U U R' U' U' R' R'"}
+{"board": "503648980967792", "grammar": 1, "scramble": "R2 U2 R U2 R' U R' U'", "boosted_solution": "U R U' R U2 R' U2 R' R'"}
+{"board": "503648980967792", "grammar": 2, "scramble": "R2 U2 R U2 R' U R' U'", "boosted_solution": "U R U' R U U R' U' U' R2"}
+{"board": "503648980967792", "grammar": 3, "scramble": "R2 U2 R U2 R' U R' U'", "boosted_solution": "U R U' R U2 R' U2 R2"}
+{"board": "2310565724701933", "grammar": 0, "scramble": "R2 U' R2 U2 R' U R2", "boosted_solution": "R R U' R U U R R U R' R'"}
+{"board": "2310565724701933", "grammar": 1, "scramble": "R2 U' R2 U2 R' U R2", "boosted_solution": "R' R' U' R U2 R R U R' R'"}
+{"board": "2310565724701933", "grammar": 2, "scramble": "R2 U' R2 U2 R' U R2", "boosted_solution": "R2 U' R U U R2 U R2"}
+{"board": "2310565724701933", "grammar": 3, "scramble": "R2 U' R2 U2 R' U R2", "boosted_solution": "R2 U' R U2 R2 U R2"}
+{"board": "750351266391528", "grammar": 0, "scramble": "R2 U2 R' U' R' U2 R' U R U", "boosted_solution": null}
+{"board": "750351266391528", "grammar": 1, "scramble": "R2 U2 R' U' R' U2 R' U R U", "boosted_solution": null}
+{"board": "750351266391528", "grammar": 2, "scramble": "R2 U2 R' U' R' U2 R' U R U", "boosted_solution": null}
+{"board": "750351266391528", "grammar": 3, "scramble": "R2 U2 R' U' R' U2 R' U R U", "boosted_solution": null}
+{"board": "15844019465978422", "grammar": 0, "scramble": "U' R2 U' R2 U' R2 U R U", "boosted_solution": "U' R' U' R' R' U R R U R' R' U"}
+{"board": "15844019465978422", "grammar": 1, "scramble": "U' R2 U' R2 U' R2 U R U", "boosted_solution": "R U2 R' U2 R' U2 R U R U2"}
+{"board": "15844019465978422", "grammar": 2, "scramble": "U' R2 U' R2 U' R2 U R U", "boosted_solution": "U' R' U' R2 U R2 U R2 U"}
+{"board": "15844019465978422", "grammar": 3, "scramble": "U' R2 U' R2 U' R2 U R U", "boosted_solution": "U' R' U' R2 U R2 U R2 U"}
+{"board": "3413375940857941", "grammar": 0, "scramble": "U2 R' U R2 U' R U2", "boosted_solution": "U U R' U R R U' R U' U'"}
+{"board": "3413375940857941", "grammar": 1, "scramble": "U2 R' U R2 U' R U2", "boosted_solution": "U2 R' U R R U' R U2"}
+{"board": "3413375940857941", "grammar": 2, "scramble": "U2 R' U R2 U' R U2", "boosted_solution": "U U R' U R2 U' R U' U'"}
+{"board": "3413375940857941", "grammar": 3, "scramble": "U2 R' U R2 U' R U2", "boosted_solution": "U2 R' U R2 U' R U2"}
+{"board": "2747724657601705", "grammar": 0, "scramble": "U R U R' U' R U2 R'", "boosted_solution": "R U U R' U R U' R' U'"}
+{"board": "2747724657601705", "grammar": 1, "scramble": "U R U R' U' R U2 R'", "boosted_solution": "R U2 R' U R U' R' U'"}
+{"board": "2747724657601705", "grammar": 2, "scramble": "U R U R' U' R U2 R'", "boosted_solution": "R U U R' U R U' R' U'"}
+{"board": "2747724657601705", "grammar": 3, "scramble": "U R U R' U' R U2 R'", "boosted_solution": "R U2 R' U R U' R' U'"}
+{"board": "2755433052100241", "grammar": 0, "scramble": "U' R' U2 R' U' R U R' U' R'", "boosted_solution": "R U R U' R' U R U' U' R U"}
+{"board": "2755433052100241", "grammar": 1, "scramble": "U' R' U2 R' U' R U R' U' R'", "boosted_solution": "R U R U' R' U R U2 R U"}
+{"board": "2755433052100241", "grammar": 2, "scramble": "U' R' U2 R' U' R U R' U' R'", "boosted_solution": null}
+{"board": "2755433052100241", "grammar": 3, "scramble": "U' R' U2 R' U' R U R' U' R'", "boosted_solution": null}
+{"board": "503682262803825", "grammar": 0, "scramble": "R U' R U2 R U2 R2", "boosted_solution": "R' R' U U R' U U R' U R'"}
+{"board": "503682262803825", "grammar": 1, "scramble": "R U' R U2 R U2 R2", "boosted_solution": "R' R' U2 R' U2 R' U R'"}
+{"board": "503682262803825", "grammar": 2, "scramble": "R U' R U2 R U2 R2", "boosted_solution": "R2 U' U' R' U U R' U R'"}
+{"board": "503682262803825", "grammar": 3, "scramble": "R U' R U2 R U2 R2", "boosted_solution": "R2 U2 R' U2 R' U R'"}
+{"board": "2368829119798708", "grammar": 0, "scramble": "R2 U R U R2 U2 R' U R U", "boosted_solution": null}
+{"board": "2368829119798708", "grammar": 1, "scramble": "R2 U R U R2 U2 R' U R U", "boosted_solution": null}
+{"board": "2368829119798708", "grammar": 2, "scramble": "R2 U R U R2 U2 R' U R U", "boosted_solution": "U' R' U' R U U R2 U' R' U' R2"}
+{"board": "2368829119798708", "grammar": 3, "scramble": "R2 U R U R2 U2 R' U R U", "boosted_solution": "U' R' U' R U2 R2 U' R' U' R2"}
+{"board": "11261680910648752", "grammar": 0, "scramble": "U R U' R2 U R U R2 U'", "boosted_solution": "U R R U' R' U' R R U R' U'"}
+{"board": "11261680910648752", "grammar": 1, "scramble": "U R U' R2 U R U R2 U'", "boosted_solution": "U R' R' U' R' U' R R U R' U'"}
+{"board": "11261680910648752", "grammar": 2, "scramble": "U R U' R2 U R U R2 U'", "boosted_solution": "U R2 U' R' U' R2 U R' U'"}
+{"board": "11261680910648752", "grammar": 3, "scramble": "U R U' R2 U R U R2 U'", "boosted_solution": "U R2 U' R' U' R2 U R' U'"}
+{"board": "1641674277575329", "grammar": 0, "scramble": "U R2 U R2 U2 R U R U R", "boosted_solution": null}
+{"board": "1641674277575329", "grammar": 1, "scramble": "U R2 U R2 U2 R U R U R", "boosted_solution": null}
+{"board": "1641674277575329", "grammar": 2, "scramble": "U R2 U R2 U2 R U R U R", "boosted_solution": null}
+{"board": "1641674277575329", "grammar": 3, "scramble": "U R2 U R2 U2 R U R U R", "boosted_solution": null}
+{"board": "23694578995925424", "grammar": 0, "scramble": "U' R' U2 R' U2 R U R U' R2", "boosted_solution": "U' U' R' U R U R R U' R' U' R' U' R' U R U"}
+{"board": "23694578995925424", "grammar": 1, "scramble": "U' R' U2 R' U2 R U R U' R2", "boosted_solution": null}
+{"board": "23694578995925424", "grammar": 2, "scramble": "U' R' U2 R' U2 R U R U' R2", "boosted_solution": null}
+{"board": "23694578995925424", "grammar": 3, "scramble": "U' R' U2 R' U2 R U R U' R2", "boosted_solution": null}
+{"board": "3001716245505461", "grammar": 0, "scramble": "R U' R U2 R U' R' U' R2 U R'", "boosted_solution": "R U' R R U R U R' U U R' U R'"}
+{"board": "3001716245505461", "grammar": 1, "scramble": "R U' R U2 R U' R' U' R2 U R'", "boosted_solution": "R U' R R U R U R' U2 R' U R'"}
+{"board": "3001716245505461", "grammar": 2, "scramble": "R U' R U2 R U' R' U' R2 U R'", "boosted_solution": null}
+{"board": "3001716245505461", "grammar": 3, "scramble": "R U' R U2 R U' R' U' R2 U R'", "boosted_solution": null}
+{"board": "23725311404484098", "grammar": 0, "scramble": "R2 U' R2 U R U R2 U' R", "boosted_solution": "R' U R' R' U' R' U' R R U R' R'"}
+{"board": "23725311404484098", "grammar": 1, "scramble": "R2 U' R2 U R U R2 U' R", "boosted_solution": null}
+{"board": "23725311404484098", "grammar": 2, "scramble": "R2 U' R2 U R U R2 U' R", "boosted_solution": "R' U R2 U' R' U' R2 U R2"}
+{"board": "23725311404484098", "grammar": 3, "scramble": "R2 U' R2 U R U R2 U' R", "boosted_solution": "R' U R2 U' R' U' R2 U R2"}
+{"board": "23996925036999721", "grammar": 0, "scramble": "R' U R' U R2 U R' U2 R'", "boosted_solution": "R U' U' R U' R R U' R U' R"}
+{"board": "23996925036999721", "grammar": 1, "scramble": "R' U R' U R2 U R' U2 R'", "boosted_solution": "R U2 R U' R R U' R U' R"}
+{"board": "23996925036999721", "grammar": 2, "scramble": "R' U R' U R2 U R' U2 R'", "boosted_solution": "R U' U' R U' R2 U' R U' R"}
+{"board": "23996925036999721", "grammar": 3, "scramble": "R' U R' U R2 U R' U2 R'", "boosted_solution": "R U2 R U' R2 U' R U' R"}
+{"board": "2767814403370691", "grammar": 0, "scramble": "U' R2 U R U' R' U' R2 U' R", "boosted_solution": "R' U R R U R U R' U' R' R' U"}
+{"board": "2767814403370691", "grammar": 1, "scramble": "U' R2 U R U' R' U' R2 U' R", "boosted_solution": "R' U R R U R U R' U' R' R' U"}
+{"board": "2767814403370691", "grammar": 2, "scramble": "U' R2 U R U' R' U' R2 U' R", "boosted_solution": "R' U R2 U R U R' U' R2 U"}
+{"board": "2767814403370691", "grammar": 3, "scramble": "U' R2 U R U' R' U' R2 U' R", "boosted_solution": "R' U R2 U R U R' U' R2 U"}
+{"board": "11261302953162368", "grammar": 0, "scramble": "R2 U R' U2 R U2 R' U2", "boosted_solution": "U U R U U R' U U R U' R' R'"}
+{"board": "11261302953162368", "grammar": 1, "scramble": "R2 U R' U2 R U2 R' U2", "boosted_solution": "U2 R U2 R' U2 R U' R' R'"}
+{"board": "11261302953162368", "grammar": 2, "scramble": "R2 U R' U2 R U2 R' U2", "boosted_solution": "U U R U U R' U U R U' R2"}
+{"board": "11261302953162368", "grammar": 3, "scramble": "R2 U R' U2 R U2 R' U2", "boosted_solution": "U2 R U2 R' U2 R U' R2"}
+{"board": "3872825346819360", "grammar": 0, "scramble": "R U R U R U' R2", "boosted_solution": "R R U R' U' R' U' R'"}
+{"board": "3872825346819360", "grammar": 1, "scramble": "R U R U R U' R2", "boosted_solution": "R R U R' U' R' U' R'"}
+{"board": "3872825346819360", "grammar": 2, "scramble": "R U R U R U' R2", "boosted_solution": "R2 U R' U' R' U' R'"}
+{"board": "3872825346819360", "grammar": 3, "scramble": "R U R U R U' R2", "boosted_solution": "R2 U R' U' R' U' R'"}
+{"board": "23717600019811403", "grammar": 0, "scramble": "R' U2 R U2 R' U2 R'", "boosted_solution": "R U U R U U R' U' U' R"}
+{"board": "23717600019811403", "grammar": 1, "scramble": "R' U2 R U2 R' U2 R'", "boosted_solution": "R U2 R U2 R' U2 R"}
+{"board": "23717600019811403", "grammar": 2, "scramble": "R' U2 R U2 R' U2 R'", "boosted_solution": "R U' U' R U U R' U' U' R"}
+{"board": "23717600019811403", "grammar": 3, "scramble": "R' U2 R U2 R' U2 R'", "boosted_solution": "R U2 R U2 R' U2 R"}
+{"board": "11274464890492418", "grammar": 0, "scramble": "R' U R2 U2 R U2 R' U", "boosted_solution": "U' R U U R' U U R' R' U' R"}
+{"board": "11274464890492418", "grammar": 1, "scramble": "R' U R2 U2 R U2 R' U", "boosted_solution": "U' R U2 R' U2 R' R' U' R"}
+{"board": "11274464890492418", "grammar": 2, "scramble": "R' U R2 U2 R U2 R' U", "boosted_solution": "U' R U U R' U U R2 U' R"}
+{"board": "11274464890492418", "grammar": 3, "scramble": "R' U R2 U2 R U2 R' U", "boosted_solution": "U' R U2 R' U2 R2 U' R"}
+{"board": "1864885626510893", "grammar": 0, "scramble": "U' R' U R U2 R U R' U R'", "boosted_solution": null}
+{"board": "1864885626510893", "grammar": 1, "scramble": "U' R' U R U2 R U R' U R'", "boosted_solution": "R U' R U' R' U2 R' U' R U"}
+{"board": "1864885626510893", "grammar": 2, "scramble": "U' R' U R U2 R U R' U R'", "boosted_solution": null}
+{"board": "1864885626510893", "grammar": 3, "scramble": "U' R' U R U2 R U R' U R'", "boosted_solution": null}
+{"board": "23647555258822132", "grammar": 0, "scramble": "U' R' U' R2 U2 R U R' U R U", "boosted_solution": null}
+{"board": "23647555258822132", "grammar": 1, "scramble": "U' R' U' R2 U2 R U R' U R U", "boosted_solution": null}
+{"board": "23647555258822132", "grammar": 2, "scramble": "U' R' U' R2 U2 R U R' U R U", "boosted_solution": null}
+{"board": "23647555258822132", "grammar": 3, "scramble": "U' R' U' R2 U2 R U R' U R U", "boosted_solution": null}
+{"board": "2994461944614571", "grammar": 0, "scramble": "R' U R U' R U2 R' U R' U", "boosted_solution": "U' R U' R U U R' U R' U' R"}
+{"board": "2994461944614571", "grammar": 1, "scramble": "R' U R U' R U2 R' U R' U", "boosted_solution": "U' R U' R U2 R' U R' U' R"}
+{"board": "2994461944614571", "grammar": 2, "scramble": "R' U R U' R U2 R' U R' U", "boosted_solution": "U' R U' R U U R' U R' U' R"}
+{"board": "2994461944614571", "grammar": 3, "scramble": "R' U R U' R U2 R' U R' U", "boosted_solution": "U' R U' R U2 R' U R' U' R"}
+{"board": "11317757445017101", "grammar": 0, "scramble": "U2 R2 U' R' U' R' U R U' R2", "boosted_solution": null}
+{"board": "11317757445017101", "grammar": 1, "scramble": "U2 R2 U' R' U' R' U R U' R2", "boosted_solution": null}
+{"board": "11317757445017101", "grammar": 2, "scramble": "U2 R2 U' R' U' R' U R U' R2", "boosted_solution": null}
+{"board": "11317757445017101", "grammar": 3, "scramble": "U2 R2 U' R' U' R' U R U' R2", "boosted_solution": null}
+{"board": "15856171041131145", "grammar": 0, "scramble": "R U' R' U' R' U' R' U' R2 U", "boosted_solution": null}
+{"board": "15856171041131145", "grammar": 1, "scramble": "R U' R' U' R' U' R' U' R2 U", "boosted_solution": null}
+{"board": "15856171041131145", "grammar": 2, "scramble": "R U' R' U' R' U' R' U' R2 U", "boosted_solution": null}
+{"board": "15856171041131145", "grammar": 3, "scramble": "R U' R' U' R' U' R' U' R2 U", "boosted_solution": null}
+{"board": "2297982995571887", "grammar": 0, "scramble": "R' U' R U R' U' R' U2 R'", "boosted_solution": "R U' U' R U R U' R' U R"}
+{"board": "2297982995571887", "grammar": 1, "scramble": "R' U' R U R' U' R' U2 R'", "boosted_solution": "R U2 R U R U' R' U R"}
+{"board": "2297982995571887", "grammar": 2, "scramble": "R' U' R U R' U' R' U2 R'", "boosted_solution": "R U U R U R U' R' U R"}
+{"board": "2297982995571887", "grammar": 3, "scramble": "R' U' R U R' U' R' U2 R'", "boosted_solution": "R U2 R U R U' R' U R"}
+{"board": "38986832290224", "grammar": 0, "scramble": "R U2 R' U2 R2 U' R2 U' R'", "boosted_solution": "R U R R U R' R' U U R U' U' R'"}
+{"board": "38986832290224", "grammar": 1, "scramble": "R U2 R' U2 R2 U' R2 U' R'", "boosted_solution": "R U R R U R R U2 R U2 R'"}
+{"board": "38986832290224", "grammar": 2, "scramble": "R U2 R' U2 R2 U' R2 U' R'", "boosted_solution": "R U R2 U R2 U U R U' U' R'"}
+{"board": "38986832290224", "grammar": 3, "scramble": "R U2 R' U2 R2 U' R2 U' R'", "boosted_solution": "R U R2 U R2 U2 R U2 R'"}
+{"board": "1243169764842193", "grammar": 0, "scramble": "U2 R2 U2 R' U2 R U' R' U", "boosted_solution": "U' R U R' U U R U U R' R' U' U'"}
+{"board": "1243169764842193", "grammar": 1, "scramble": "U2 R2 U2 R' U2 R U' R' U", "boosted_solution": "U' R U R' U2 R U2 R' R' U2"}
+{"board": "1243169764842193", "grammar": 2, "scramble": "U2 R2 U2 R' U2 R U' R' U", "boosted_solution": "U' R U R' U U R U U R2 U' U'"}
+{"board": "1243169764842193", "grammar": 3, "scramble": "U2 R2 U2 R' U2 R U' R' U", "boosted_solution": "U' R U R' U2 R U2 R2 U2"}
+{"board": "1137618846946000", "grammar": 0, "scramble": "U2 R U2 R U' R' U R U R' U'", "boosted_solution": null}
+{"board": "1137618846946000", "grammar": 1, "scramble": "U2 R U2 R U' R' U R U R' U'", "boosted_solution": null}
+{"board": "1137618846946000", "grammar": 2, "scramble": "U2 R U2 R U' R' U R U R' U'", "boosted_solution": null}
+{"board": "1137618846946000", "grammar": 3, "scramble": "U2 R U2 R U' R' U R U R' U'", "boosted_solution": null}
+{"board": "23714385237808487", "grammar": 0, "scramble": "U2 R U R' U R2 U2 R U2", "boosted_solution": "U U R' U U R' R' U' R U' R' U' U'"}
+{"board": "23714385237808487", "grammar": 1, "scramble": "U2 R U R' U R2 U2 R U2", "boosted_solution": "U2 R' U2 R' R' U' R U' R' U2"}
+{"board": "23714385237808487", "grammar": 2, "scramble": "U2 R U R' U R2 U2 R U2", "boosted_solution": "U' U' R' U' U' R2 U' R U' R' U' U'"}
+{"board": "23714385237808487", "grammar": 3, "scramble": "U2 R U R' U R2 U2 R U2", "boosted_solution": "U2 R' U2 R2 U' R U' R' U2"}
+{"board": "3459567202780576", "grammar": 0, "scramble": "R2 U R U R U R U", "boosted_solution": "U' R' U' R' U' R' U' R' R'"}
+{"board": "3459567202780576", "grammar": 1, "scramble": "R2 U R U R U R U", "boosted_solution": "U' R' U' R' U' R' U' R' R'"}
+{"board": "3459567202780576", "grammar": 2, "scramble": "R2 U R U R U R U", "boosted_solution": "U' R' U' R' U' R' U' R2"}
+{"board": "3459567202780576", "grammar": 3, "scramble": "R2 U R U R U R U", "boosted_solution": "U' R' U' R' U' R' U' R2"}
+{"board": "2255464535578157", "grammar": 0, "scramble": "R U R U R2 U R U", "boosted_solution": "U' R' U' R R U' R' U' R'"}
+{"board": "2255464535578157", "grammar": 1, "scramble": "R U R U R2 U R U", "boosted_solution": "U' R' U' R R U' R' U' R'"}
+{"board": "2255464535578157", "grammar": 2, "scramble": "R U R U R2 U R U", "boosted_solution": "U' R' U' R2 U' R' U' R'"}
+{"board": "2255464535578157", "grammar": 3, "scramble": "R U R U R2 U R U", "boosted_solution": "U' R' U' R2 U' R' U' R'"}
+{"board": "58358211219121", "grammar": 0, "scramble": "R' U2 R2 U R U2 R", "boosted_solution": "R' U U R' U' R R U' U' R"}
+{"board": "58358211219121", "grammar": 1, "scramble": "R' U2 R2 U R U2 R", "boosted_solution": "R' U2 R' U' R' R' U2 R"}
+{"board": "58358211219121", "grammar": 2, "scramble": "R' U2 R2 U R U2 R", "boosted_solution": "R' U U R' U' R2 U' U' R"}
+{"board": "58358211219121", "grammar": 3, "scramble": "R' U2 R2 U R U2 R", "boosted_solution": "R' U2 R' U' R2 U2 R"}
+{"board": "11294274815006855", "grammar": 0, "scramble": "R' U' R2 U' R U2 R' U' R' U", "boosted_solution": "U' R U R U' U' R' U R' R' U R"}
+{"board": "11294274815006855", "grammar": 1, "scramble": "R' U' R2 U' R U2 R' U' R' U", "boosted_solution": "U' R U R U2 R' U R' R' U R"}
+{"board": "11294274815006855", "grammar": 2, "scramble": "R' U' R2 U' R U2 R' U' R' U", "boosted_solution": "U' R U R U' U' R' U R2 U R"}
+{"board": "11294274815006855", "grammar": 3, "scramble": "R' U' R2 U' R U2 R' U' R' U", "boosted_solution": "U' R U R U2 R' U R2 U R"}
+{"board": "516017847571110", "grammar": 0, "scramble": "R2 U R' U' R' U2 R' U2", "boosted_solution": "U' U' R U' U' R U R U' R' R'"}
+{"board": "516017847571110", "grammar": 1, "scramble": "R2 U R' U' R' U2 R' U2", "boosted_solution": "U2 R U2 R U R U' R' R'"}
+{"board": "516017847571110", "grammar": 2, "scramble": "R2 U R' U' R' U2 R' U2", "boosted_solution": "U' U' R U' U' R U R U' R2"}
+{"board": "516017847571110", "grammar": 3, "scramble": "R2 U R' U' R' U2 R' U2", "boosted_solution": "U2 R U2 R U R U' R2"}
+{"board": "23646201555618500", "grammar": 0, "scramble": "U2 R' U2 R U2 R2 U'", "boosted_solution": "U R' R' U' U' R' U U R U' U'"}
+{"board": "23646201555618500", "grammar": 1, "scramble": "U2 R' U2 R U2 R2 U'", "boosted_solution": "U R' R' U2 R' U2 R U2"}
+{"board": "23646201555618500", "grammar": 2, "scramble": "U2 R' U2 R U2 R2 U'", "boosted_solution": "U R2 U U R' U U R U' U'"}
+{"board": "23646201555618500", "grammar": 3, "scramble": "U2 R' U2 R U2 R2 U'", "boosted_solution": "U R2 U2 R' U2 R U2"}
+{"board": "11753801887783153", "grammar": 0, "scramble": "U' R2 U' R' U' R2 U2 R' U' R'", "boosted_solution": "R U R U U R' R' U R U R' R' U"}
+{"board": "11753801887783153", "grammar": 1, "scramble": "U' R2 U' R' U' R2 U2 R' U' R'", "boosted_solution": "R U R U2 R R U R U R' R' U"}
+{"board": "11753801887783153", "grammar": 2, "scramble": "U' R2 U' R' U' R2 U2 R' U' R'", "boosted_solution": "R U R U' U' R2 U R U R2 U"}
+{"board": "11753801887783153", "grammar": 3, "scramble": "U' R2 U' R' U' R2 U2 R' U' R'", "boosted_solution": "R U R U2 R2 U R U R2 U"}
+{"board": "3729635197714575", "grammar": 0, "scramble": "R' U R U2 R' U2 R2 U", "boosted_solution": "U' R R U U R U U R' U' R"}
+{"board": "3729635197714575", "grammar": 1, "scramble": "R' U R U2 R' U2 R2 U", "boosted_solution": "U' R R U2 R U2 R' U' R"}
+{"board": "3729635197714575", "grammar": 2, "scramble": "R' U R U2 R' U2 R2 U", "boosted_solution": "U' R2 U' U' R U U R' U' R"}
+{"board": "3729635197714575", "grammar": 3, "scramble": "R' U R U2 R' U2 R2 U", "boosted_solution": "U' R2 U2 R U2 R' U' R"}
+{"board": "23729697548488899", "grammar": 0, "scramble": "R U2 R' U' R2 U2 R' U R U", "boosted_solution": null}
+{"board": "23729697548488899", "grammar": 1, "scramble": "R U2 R' U' R2 U2 R' U R U", "boosted_solution": null}
+{"board": "23729697548488899", "grammar": 2, "scramble": "R U2 R' U' R2 U2 R' U R U", "boosted_solution": null}
+{"board": "23729697548488899", "grammar": 3, "scramble": "R U2 R' U' R2 U2 R' U R U", "boosted_solution": "U' R' U' R U2 R2 U R U2 R'"}
+{"board": "23760929505296431", "grammar": 0, "scramble": "R2 U2 R' U' R' U' R' U2 R U", "boosted_solution": null}
+{"board": "23760929505296431", "grammar": 1, "scramble": "R2 U2 R' U' R' U' R' U2 R U", "boosted_solution": null}
+{"board": "23760929505296431", "grammar": 2, "scramble": "R2 U2 R' U' R' U' R' U2 R U", "boosted_solution": null}
+{"board": "23760929505296431", "grammar": 3, "scramble": "R2 U2 R' U' R' U' R' U2 R U", "boosted_solution": null}
+{"board": "515775179238914", "grammar": 0, "scramble": "R U2 R U2 R' U R' U R2 U'", "boosted_solution": "U R R U' R U' R U U R' U' U' R'"}
+{"board": "515775179238914", "grammar": 1, "scramble": "R U2 R U2 R' U R' U R2 U'", "boosted_solution": "U R' R' U' R U' R U2 R' U2 R'"}
+{"board": "515775179238914", "grammar": 2, "scramble": "R U2 R U2 R' U R' U R2 U'", "boosted_solution": "U R2 U' R U' R U U R' U' U' R'"}
+{"board": "515775179238914", "grammar": 3, "scramble": "R U2 R U2 R' U R' U R2 U'", "boosted_solution": "U R2 U' R U' R U2 R' U2 R'"}
+{"board": "1219461831219392", "grammar": 0, "scramble": "U R U2 R U R' U'", "boosted_solution": "U R U' R' U' U' R' U'"}
+{"board": "1219461831219392", "grammar": 1, "scramble": "U R U2 R U R' U'", "boosted_solution": "U R U' R' U2 R' U'"}
+{"board": "1219461831219392", "grammar": 2, "scramble": "U R U2 R U R' U'", "boosted_solution": "U R U' R' U' U' R' U'"}
+{"board": "1219461831219392", "grammar": 3, "scramble": "U R U2 R U R' U'", "boosted_solution": "U R U' R' U2 R' U'"}
+{"board": "23682862054684295", "grammar": 0, "scramble": "U R' U R2 U R' U' R2 U' R' U'", "boosted_solution": "U R U R R U R U' R R U' R U'"}
+{"board": "23682862054684295", "grammar": 1, "scramble": "U R' U R2 U R' U' R2 U' R' U'", "boosted_solution": null}
+{"board": "23682862054684295", "grammar": 2, "scramble": "U R' U R2 U R' U' R2 U' R' U'", "boosted_solution": "U R U R2 U R U' R2 U' R U'"}
+{"board": "23682862054684295", "grammar": 3, "scramble": "U R' U R2 U R' U' R2 U' R' U'", "boosted_solution": null}
+{"board": "11274449224506064", "grammar": 0, "scramble": "U' R U R U2 R U' R' U2 R'", "boosted_solution": "R U U R U R' U U R' U' R' U"}
+{"board": "11274449224506064", "grammar": 1, "scramble": "U' R U R U2 R U' R' U2 R'", "boosted_solution": "R U2 R U R' U2 R' U' R' U"}
+{"board": "11274449224506064", "grammar": 2, "scramble": "U' R U R U2 R U' R' U2 R'", "boosted_solution": null}
+{"board": "11274449224506064", "grammar": 3, "scramble": "U' R U R U2 R U' R' U2 R'", "boosted_solution": "R U2 R U R' U2 R' U' R' U"}
+{"board": "23679187979388263", "grammar": 0, "scramble": "U2 R U R' U' R2 U2 R'", "boosted_solution": "R U U R' R' U R U' R' U' U'"}
+{"board": "23679187979388263", "grammar": 1, "scramble": "U2 R U R' U' R2 U2 R'", "boosted_solution": "R U2 R' R' U R U' R' U2"}
+{"board": "23679187979388263", "grammar": 2, "scramble": "U2 R U R' U' R2 U2 R'", "boosted_solution": "R U' U' R2 U R U' R' U' U'"}
+{"board": "23679187979388263", "grammar": 3, "scramble": "U2 R U R' U' R2 U2 R'", "boosted_solution": "R U2 R2 U R U' R' U2"}
+{"board": "11999451554043298", "grammar": 0, "scramble": "R2 U2 R2 U R' U R U'", "boosted_solution": "U R' U' R U' R R U' U' R' R'"}
+{"board": "11999451554043298", "grammar": 1, "scramble": "R2 U2 R2 U R' U R U'", "boosted_solution": null}
+{"board": "11999451554043298", "grammar": 2, "scramble": "R2 U2 R2 U R' U R U'", "boosted_solution": "U R' U' R U' R2 U' U' R2"}
+{"board": "11999451554043298", "grammar": 3, "scramble": "R2 U2 R2 U R' U R U'", "boosted_solution": "U R' U' R U' R2 U2 R2"}
+{"board": "15764923705629188", "grammar": 0, "scramble": "R U' R' U2 R' U2 R U R2 U'", "boosted_solution": "U R R U' R' U' U' R U U R U R'"}
+{"board": "15764923705629188", "grammar": 1, "scramble": "R U' R' U2 R' U2 R U R2 U'", "boosted_solution": "U R' R' U' R' U2 R U2 R U R'"}
+{"board": "15764923705629188", "grammar": 2, "scramble": "R U' R' U2 R' U2 R U R2 U'", "boosted_solution": "U R2 U' R' U' U' R U U R U R'"}
+{"board": "15764923705629188", "grammar": 3, "scramble": "R U' R' U2 R' U2 R U R2 U'", "boosted_solution": "U R2 U' R' U2 R U2 R U R'"}
+{"board": "3731792570909158", "grammar": 0, "scramble": "R' U' R' U' R' U' R U2 R'", "boosted_solution": "R U U R' U R U R U R"}
+{"board": "3731792570909158", "grammar": 1, "scramble": "R' U' R' U' R' U' R U2 R'", "boosted_solution": "R U2 R' U R U R U R"}
+{"board": "3731792570909158", "grammar": 2, "scramble": "R' U' R' U' R' U' R U2 R'", "boosted_solution": "R U U R' U R U R U R"}
+{"board": "3731792570909158", "grammar": 3, "scramble": "R' U' R' U' R' U' R U2 R'", "boosted_solution": "R U2 R' U R U R U R"}
+{"board": "3752634342704258", "grammar": 0, "scramble": "U' R U' R' U' R U'", "boosted_solution": "U R' U R U R' U"}
+{"board": "3752634342704258", "grammar": 1, "scramble": "U' R U' R' U' R U'", "boosted_solution": "U R' U R U R' U"}
+{"board": "3752634342704258", "grammar": 2, "scramble": "U' R U' R' U' R U'", "boosted_solution": "U R' U R U R' U"}
+{"board": "3752634342704258", "grammar": 3, "scramble": "U' R U' R' U' R U'", "boosted_solution": "U R' U R U R' U"}
+{"board": "71826994673360", "grammar": 0, "scramble": "R U' R U' R U R' U' R2 U R'", "boosted_solution": "R U' R R U R U' R' U R' U R'"}
+{"board": "71826994673360", "grammar": 1, "scramble": "R U' R U' R U R' U' R2 U R'", "boosted_solution": "R U' R R U R U' R' U R' U R'"}
+{"board": "71826994673360", "grammar": 2, "scramble": "R U' R U' R U R' U' R2 U R'", "boosted_solution": "R U' R2 U R U' R' U R' U R'"}
+{"board": "71826994673360", "grammar": 3, "scramble": "R U' R U' R U R' U' R2 U R'", "boosted_solution": "R U' R2 U R U' R' U R' U R'"}
+{"board": "749937198602242", "grammar": 0, "scramble": "U R' U2 R2 U R2 U2", "boosted_solution": "U U R' R' U' R R U' U' R U'"}
+{"board": "749937198602242", "grammar": 1, "scramble": "U R' U2 R2 U R2 U2", "boosted_solution": "U2 R' R' U' R R U2 R U'"}
+{"board": "749937198602242", "grammar": 2, "scramble": "U R' U2 R2 U R2 U2", "boosted_solution": "U U R2 U' R2 U' U' R U'"}
+{"board": "749937198602242", "grammar": 3, "scramble": "U R' U2 R2 U R2 U2", "boosted_solution": "U2 R2 U' R2 U2 R U'"}
+{"board": "1219373549756909", "grammar": 0, "scramble": "U2 R U' R U R2 U R2 U2", "boosted_solution": "U U R R U' R R U' R' U R' U' U'"}
+{"board": "1219373549756909", "grammar": 1, "scramble": "U2 R U' R U R2 U R2 U2", "boosted_solution": "U2 R' R' U' R' R' U' R' U R' U2"}
+{"board": "1219373549756909", "grammar": 2, "scramble": "U2 R U' R U R2 U R2 U2", "boosted_solution": "U' U' R2 U' R2 U' R' U R' U' U'"}
+{"board": "1219373549756909", "grammar": 3, "scramble": "U2 R U' R U R2 U R2 U2", "boosted_solution": "U2 R2 U' R2 U' R' U R' U2"}
+{"board": "4118154230283428", "grammar": 0, "scramble": "R U2 R2 U2 R U2 R' U", "boosted_solution": "U' R U U R' U U R R U' U' R'"}
+{"board": "4118154230283428", "grammar": 1, "scramble": "R U2 R2 U2 R U2 R' U", "boosted_solution": "U' R U2 R' U2 R' R' U2 R'"}
+{"board": "4118154230283428", "grammar": 2, "scramble": "R U2 R2 U2 R U2 R' U", "boosted_solution": "U' R U U R' U U R2 U' U' R'"}
+{"board": "4118154230283428", "grammar": 3, "scramble": "R U2 R2 U2 R U2 R' U", "boosted_solution": "U' R U2 R' U2 R2 U2 R'"}
+{"board": "4116608515080391", "grammar": 0, "scramble": "U' R2 U R U' R2 U R'", "boosted_solution": "R U' R R U R' U' R' R' U"}
+{"board": "4116608515080391", "grammar": 1, "scramble": "U' R2 U R U' R2 U R'", "boosted_solution": "R U' R' R' U R' U' R' R' U"}
+{"board": "4116608515080391", "grammar": 2, "scramble": "U' R2 U R U' R2 U R'", "boosted_solution": "R U' R2 U R' U' R2 U"}
+{"board": "4116608515080391", "grammar": 3, "scramble": "U' R2 U R U' R2 U R'", "boosted_solution": "R U' R2 U R' U' R2 U"}
+{"board": "15869972966286022", "grammar": 0, "scramble": "U R' U' R U R2 U R", "boosted_solution": "R' U' R' R' U' R' U R U'"}
+{"board": "15869972966286022", "grammar": 1, "scramble": "U R' U' R U R2 U R", "boosted_solution": "R' U' R R U' R' U R U'"}
+{"board": "15869972966286022", "grammar": 2, "scramble": "U R' U' R U R2 U R", "boosted_solution": "R' U' R2 U' R' U R U'"}
+{"board": "15869972966286022", "grammar": 3, "scramble": "U R' U' R U R2 U R", "boosted_solution": "R' U' R2 U' R' U R U'"}
+{"board": "11297119157784258", "grammar": 0, "scramble": "R2 U2 R U2 R' U' R U R U", "boosted_solution": "U' R' U' R' U R U U R' U' U' R' R'"}
+{"board": "11297119157784258", "grammar": 1, "scramble": "R2 U2 R U2 R' U' R U R U", "boosted_solution": "U' R' U' R' U R U2 R' U2 R' R'"}
+{"board": "11297119157784258", "grammar": 2, "scramble": "R2 U2 R U2 R' U' R U R U", "boosted_solution": "U' U' R2 U' R2 U R2 U R' U' R' U' R' U' U' R'"}
+{"board": "11297119157784258", "grammar": 3, "scramble": "R2 U2 R U2 R' U' R U R U", "boosted_solution": "U' R' U' R' U R U2 R' U2 R2"}
+{"board": "1500905796674223", "grammar": 0, "scramble": "U2 R' U' R' U R' U' R U' R2", "boosted_solution": "R R U R' U R U' R U R U' U'"}
+{"board": "1500905796674223", "grammar": 1, "scramble": "U2 R' U' R' U R' U' R U' R2", "boosted_solution": "R R U R' U R U' R U R U2"}
+{"board": "1500905796674223", "grammar": 2, "scramble": "U2 R' U' R' U R' U' R U' R2", "boosted_solution": "R2 U R' U R U' R U R U' U'"}
+{"board": "1500905796674223", "grammar": 3, "scramble": "U2 R' U' R' U R' U' R U' R2", "boosted_solution": "R2 U R' U R U' R U R U2"}
+{"board": "354779374198289", "grammar": 0, "scramble": "U' R2 U2 R U2 R2 U' R", "boosted_solution": "R' U R R U U R' U U R' R' U"}
+{"board": "354779374198289", "grammar": 1, "scramble": "U' R2 U2 R U2 R2 U' R", "boosted_solution": "R' U R' R' U2 R' U2 R' R' U"}
+{"board": "354779374198289", "grammar": 2, "scramble": "U' R2 U2 R U2 R2 U' R", "boosted_solution": "R' U R2 U' U' R' U' U' R2 U"}
+{"board": "354779374198289", "grammar": 3, "scramble": "U' R2 U2 R U2 R2 U' R", "boosted_solution": "R' U R2 U2 R' U2 R2 U"}

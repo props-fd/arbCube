@@ -1,0 +1,11 @@
+{
+  "task": "Find a shortest full solve for a 3x3 upper/right-face scramble using only the two component distance tables and the same four-command endgame for each policy.",
+  "primary_panel": "All 3,150 original depth-7-11 test boards, four command rules (12,600 decisions). Previously studied test distribution.",
+  "harder_panel": "1,950 previously studied confirmation boards at both-half-turn depth 12-14, under the same four rules (7,800 decisions). All are in symmetry orbits excluded from training.",
+  "training": "100,000 unique board-rule pairs sampled from the roots and intermediate states of archived training tapes. Discard any orbit present in a validation or test panel. Certify every legal action's child distance using exact search.",
+  "paired_models": "Four-Macro Move-Tree Graph Neural Network and shared perceptron both train with set-valued action cross-entropy and 0.45 times the smooth-L1 error on the total cost of every legal first command. Same width setting, seed, optimizer and 14 epochs. Select checkpoints by equal weight to near and deep validation cross-entropy.",
+  "baselines": "Validation-tuned four- and six-rotation classical lookahead, a shared perceptron with 39,218 parameters, histogram boosting on the 100,000 route examples with both child-cost regression and optimal-action classification compared on validation. Additional old frozen comparators use only prior start-state training.",
+  "deployment": "Take one recommendation at a time, detect repeated states, stop after 24 commands, solve from an exact four-command endgame if it fits. Every method sees the same endgame. No full-search fallback.",
+  "primary_statistic": "Rate of verified shortest complete solutions, paired on boards with four rules kept together. Report all valid complete solves separately. Compare study gains to the classical baseline with greater lookahead and against older checkpoints.",
+  "classical_search_controls": "Backtracking with two admissible component tables and an exact radius-four endgame. Compare a fixed cap of 240 visited positions per case and a variable cap of max(1, 240 times the number of graph recommendations)."
+}

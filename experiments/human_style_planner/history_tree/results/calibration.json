@@ -1,0 +1,17 @@
+{
+  "tree": {
+    "scale": 1.1,
+    "validation_nll": 0.8848773161001158,
+    "base_validation_nll": 0.8881131075392034
+  },
+  "tree_counts": {
+    "scale": 0.9500000000000001,
+    "validation_nll": 0.8790775057742025,
+    "base_validation_nll": 0.8812531625507453
+  },
+  "tree_context": {
+    "scale": 0.75,
+    "validation_nll": 0.8717810932045258,
+    "base_validation_nll": 0.8732108898675979
+  }
+}

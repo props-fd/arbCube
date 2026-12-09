@@ -1,0 +1,27 @@
+{
+  "primary": "leaf_graph",
+  "selected": {
+    "leaf_graph": "leaf_graph_24_1_311",
+    "leaf_flat": "leaf_flat_24_1_311",
+    "graph": "tree_12_0_311",
+    "rewired": "rewired_24_1_311",
+    "sorted": "sorted_48_1_311",
+    "leaf_sorted": "leaf_sorted_48_1_311",
+    "shared": "shared_48_1_311",
+    "flat": "flat_24_1_311",
+    "leaf_shared": "leaf_shared_24_1_311",
+    "leaf_rewired": "leaf_rewired_24_1_311"
+  },
+  "rank_nll": {
+    "leaf_graph": 1.4876240491867065,
+    "leaf_flat": 1.5033528804779053,
+    "graph": 1.5063639879226685,
+    "rewired": 1.5948909521102905,
+    "sorted": 1.5661627054214478,
+    "leaf_sorted": 1.483178734779358,
+    "shared": 1.6128450632095337,
+    "flat": 1.6624839305877686,
+    "leaf_shared": 1.4923677444458008,
+    "leaf_rewired": 1.4865331649780273
+  }
+}

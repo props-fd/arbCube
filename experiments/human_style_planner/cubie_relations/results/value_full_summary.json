@@ -1,0 +1,16 @@
+{
+  "v_graph": {
+    "solved": 240,
+    "mean_turns": 55.03333333333333,
+    "mean_expansions": 366.6333333333333,
+    "within_64": 53,
+    "within_128": 94
+  },
+  "v_mlp": {
+    "solved": 240,
+    "mean_turns": 54.704166666666666,
+    "mean_expansions": 432.325,
+    "within_64": 53,
+    "within_128": 81
+  }
+}

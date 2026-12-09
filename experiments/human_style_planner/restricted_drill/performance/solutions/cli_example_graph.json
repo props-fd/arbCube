@@ -1,0 +1,23 @@
+{
+  "scramble": "R U R2 U2 R U' R' U R2 U2 R' U2",
+  "grammar": "both",
+  "legal_commands": [
+    "U",
+    "U2",
+    "U'",
+    "R",
+    "R2",
+    "R'"
+  ],
+  "policy": "graph",
+  "method": "two-ended greedy",
+  "max_commands": 24,
+  "forward_decisions": 8,
+  "inverse_decisions": 8,
+  "branches_solved": 2,
+  "solved": true,
+  "solution": "U2 R U2 R2 U' R U R' U2 R2 U' R'",
+  "commands": 12,
+  "chosen": "forward",
+  "verified_all_54_stickers": true
+}

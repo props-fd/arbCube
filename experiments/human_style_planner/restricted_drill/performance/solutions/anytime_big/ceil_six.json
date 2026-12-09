@@ -1,0 +1,102 @@
+{
+  "validation": {
+    "16": [
+      {
+        "weight": 0,
+        "shortest": 451,
+        "solved": 451,
+        "evaluated": 512,
+        "expanded": 16.0
+      },
+      {
+        "weight": 0.25,
+        "shortest": 376,
+        "solved": 376,
+        "evaluated": 512,
+        "expanded": 16.0
+      },
+      {
+        "weight": 0.75,
+        "shortest": 271,
+        "solved": 271,
+        "evaluated": 512,
+        "expanded": 16.0
+      },
+      {
+        "weight": 1.5,
+        "shortest": 184,
+        "solved": 184,
+        "evaluated": 512,
+        "expanded": 16.0
+      },
+      {
+        "weight": 3.0,
+        "shortest": 134,
+        "solved": 134,
+        "evaluated": 512,
+        "expanded": 16.0
+      }
+    ],
+    "32": [
+      {
+        "weight": 0,
+        "shortest": 504,
+        "solved": 504,
+        "evaluated": 512,
+        "expanded": 31.921875
+      },
+      {
+        "weight": 0.25,
+        "shortest": 478,
+        "solved": 478,
+        "evaluated": 512,
+        "expanded": 31.921875
+      },
+      {
+        "weight": 0.75,
+        "shortest": 411,
+        "solved": 411,
+        "evaluated": 512,
+        "expanded": 31.966796875
+      },
+      {
+        "weight": 1.5,
+        "shortest": 360,
+        "solved": 360,
+        "evaluated": 512,
+        "expanded": 31.986328125
+      },
+      {
+        "weight": 3.0,
+        "shortest": 302,
+        "solved": 302,
+        "evaluated": 512,
+        "expanded": 31.99609375
+      }
+    ]
+  },
+  "harder": {
+    "16": [
+      {
+        "weight": 0,
+        "shortest": 7151,
+        "solved": 7151,
+        "evaluated": 7800,
+        "expanded": 16.0
+      }
+    ],
+    "32": [
+      {
+        "weight": 0,
+        "shortest": 7742,
+        "solved": 7742,
+        "evaluated": 7800,
+        "expanded": 31.94
+      }
+    ]
+  },
+  "selected_weights": {
+    "16": 0,
+    "32": 0
+  }
+}

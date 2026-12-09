@@ -1,0 +1,13 @@
+{
+  "learned_messages": 270,
+  "rerouted_to_different_first_turn": 259,
+  "kept_original_parent": 11,
+  "sibling_order_cases": 240,
+  "changed_winning_moves": 0,
+  "maximum_logit_difference": 1.9073486328125e-06,
+  "turns_evaluated_per_rank_call": [
+    18,
+    270,
+    4050
+  ]
+}

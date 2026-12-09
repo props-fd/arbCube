@@ -1,0 +1,81 @@
+{
+  "n": 12,
+  "median": 1.6248085414699744,
+  "maximum": 1.7106868329574354,
+  "under2": 12,
+  "under15": 12,
+  "runs": [
+    {
+      "id": "wca-4311029",
+      "wall_seconds": 1.626014374953229,
+      "turns": 62,
+      "instructions": 8
+    },
+    {
+      "id": "wca-4531648",
+      "wall_seconds": 1.6359026250429451,
+      "turns": 71,
+      "instructions": 7
+    },
+    {
+      "id": "wca-482699",
+      "wall_seconds": 1.6215011249878444,
+      "turns": 66,
+      "instructions": 8
+    },
+    {
+      "id": "wca-2432122",
+      "wall_seconds": 1.7106868329574354,
+      "turns": 69,
+      "instructions": 7
+    },
+    {
+      "id": "wca-4747794",
+      "wall_seconds": 1.6217459159670398,
+      "turns": 55,
+      "instructions": 8
+    },
+    {
+      "id": "wca-1353189",
+      "wall_seconds": 1.6619034999748692,
+      "turns": 63,
+      "instructions": 8
+    },
+    {
+      "id": "wca-5268615",
+      "wall_seconds": 1.7021953749936074,
+      "turns": 59,
+      "instructions": 8
+    },
+    {
+      "id": "wca-3655791",
+      "wall_seconds": 1.614574833016377,
+      "turns": 60,
+      "instructions": 8
+    },
+    {
+      "id": "wca-305564",
+      "wall_seconds": 1.62360270798672,
+      "turns": 64,
+      "instructions": 8
+    },
+    {
+      "id": "wca-3220848",
+      "wall_seconds": 1.6030384170007892,
+      "turns": 56,
+      "instructions": 7
+    },
+    {
+      "id": "wca-920156",
+      "wall_seconds": 1.6219389589969069,
+      "turns": 64,
+      "instructions": 8
+    },
+    {
+      "id": "wca-5932643",
+      "wall_seconds": 1.6714838750194758,
+      "turns": 68,
+      "instructions": 8
+    }
+  ]
+}

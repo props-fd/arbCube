@@ -1,0 +1,501 @@
+{
+  "models": {
+    "short_piece": {
+      "attempts": 240,
+      "solved": 240,
+      "staged": 240,
+      "htm": 59.233333333333334,
+      "judge": -1.5879728093743324,
+      "milestone_progress": 0.586189078557279,
+      "distinct_early_stages": 6.0,
+      "bd_fixed": 17.220833333333335,
+      "bd_best_fixed_grip": 4.375,
+      "reorientation_proxy": 2.7875,
+      "rotations": 0.7875,
+      "display_bd": 4.85,
+      "instructions": 7.7875,
+      "max_steps": 8,
+      "p50_seconds": 0.11746585450600833,
+      "p95_seconds": 0.15422446666052564,
+      "max_seconds": 0.1876822089543566,
+      "under2": 240,
+      "under15": 240,
+      "judge_emitted": -1.6230822334686914,
+      "htm_reduced": 58.708333333333336
+    },
+    "short_tree": {
+      "attempts": 240,
+      "solved": 240,
+      "staged": 240,
+      "htm": 59.05416666666667,
+      "judge": -1.4899765570958456,
+      "milestone_progress": 0.5899754921659796,
+      "distinct_early_stages": 5.9875,
+      "bd_fixed": 20.708333333333332,
+      "bd_best_fixed_grip": 4.425,
+      "reorientation_proxy": 2.7666666666666666,
+      "rotations": 0.8083333333333333,
+      "display_bd": 4.766666666666667,
+      "instructions": 7.791666666666667,
+      "max_steps": 8,
+      "p50_seconds": 0.1842633539927192,
+      "p95_seconds": 0.22087113337474876,
+      "max_seconds": 0.30023716599680483,
+      "under2": 240,
+      "under15": 240,
+      "judge_emitted": -1.5166857933004698,
+      "htm_reduced": 58.5375
+    },
+    "cubie_graph": {
+      "attempts": 240,
+      "solved": 240,
+      "staged": 240,
+      "htm": 61.55,
+      "judge": -1.6420368313789369,
+      "milestone_progress": 0.5656245819791385,
+      "distinct_early_stages": 5.991666666666666,
+      "bd_fixed": 17.466666666666665,
+      "bd_best_fixed_grip": 6.045833333333333,
+      "reorientation_proxy": 3.0541666666666667,
+      "rotations": 0.8291666666666667,
+      "display_bd": 6.45,
+      "instructions": 7.820833333333334,
+      "max_steps": 8,
+      "p50_seconds": 0.09592481251456775,
+      "p95_seconds": 0.11636576183955183,
+      "max_seconds": 0.172535624995362,
+      "under2": 240,
+      "under15": 240,
+      "judge_emitted": -1.6757622758547466,
+      "htm_reduced": 60.90833333333333
+    },
+    "boosted": {
+      "attempts": 240,
+      "solved": 240,
+      "staged": 240,
+      "htm": 61.475,
+      "judge": -1.6076043471693993,
+      "milestone_progress": 0.5677571040560607,
+      "distinct_early_stages": 5.9875,
+      "bd_fixed": 19.679166666666667,
+      "bd_best_fixed_grip": 5.679166666666666,
+      "reorientation_proxy": 2.9166666666666665,
+      "rotations": 0.825,
+      "display_bd": 5.904166666666667,
+      "instructions": 7.8125,
+      "max_steps": 8,
+      "p50_seconds": 0.13273979198129382,
+      "p95_seconds": 0.14623512288962956,
+      "max_seconds": 0.16566899997997098,
+      "under2": 240,
+      "under15": 240,
+      "judge_emitted": -1.638474837442239,
+      "htm_reduced": 60.925
+    },
+    "markov": {
+      "attempts": 240,
+      "solved": 240,
+      "staged": 240,
+      "htm": 59.9625,
+      "judge": -1.6618501474459966,
+      "milestone_progress": 0.5691332229658699,
+      "distinct_early_stages": 5.975,
+      "bd_fixed": 17.770833333333332,
+      "bd_best_fixed_grip": 5.620833333333334,
+      "reorientation_proxy": 2.941666666666667,
+      "rotations": 0.8458333333333333,
+      "display_bd": 5.895833333333333,
+      "instructions": 7.816666666666666,
+      "max_steps": 8,
+      "p50_seconds": 0.07228370850498322,
+      "p95_seconds": 0.08296463335136649,
+      "max_seconds": 0.10609037498943508,
+      "under2": 240,
+      "under15": 240,
+      "judge_emitted": -1.6943899542093277,
+      "htm_reduced": 59.32083333333333
+    },
+    "rule": {
+      "attempts": 240,
+      "solved": 240,
+      "staged": 240,
+      "htm": 65.78333333333333,
+      "judge": -1.8234202394882837,
+      "milestone_progress": 0.5295807703200954,
+      "distinct_early_stages": 5.9875,
+      "bd_fixed": 22.1125,
+      "bd_best_fixed_grip": 9.95,
+      "reorientation_proxy": 4.695833333333334,
+      "rotations": 0.8375,
+      "display_bd": 14.083333333333334,
+      "instructions": 7.820833333333334,
+      "max_steps": 8,
+      "p50_seconds": 0.020907854501274414,
+      "p95_seconds": 0.024641935386171095,
+      "max_seconds": 0.03747162499348633,
+      "under2": 240,
+      "under15": 240,
+      "judge_emitted": -1.8767780209581058,
+      "htm_reduced": 64.51666666666667
+    },
+    "combined_piece": {
+      "attempts": 240,
+      "solved": 240,
+      "staged": 240,
+      "htm": 62.7875,
+      "judge": -1.5080012202262878,
+      "milestone_progress": 0.5721776706738263,
+      "distinct_early_stages": 5.970833333333333,
+      "bd_fixed": 21.325,
+      "bd_best_fixed_grip": 5.104166666666667,
+      "reorientation_proxy": 2.9833333333333334,
+      "rotations": 0.8416666666666667,
+      "display_bd": 5.5875,
+      "instructions": 7.804166666666666,
+      "max_steps": 8,
+      "p50_seconds": 0.11899335400084965,
+      "p95_seconds": 0.1709123645588988,
+      "max_seconds": 0.21585316699929535,
+      "under2": 240,
+      "under15": 240,
+      "judge_emitted": -1.5121185138821602,
+      "htm_reduced": 62.704166666666666
+    },
+    "combined_rewired": {
+      "attempts": 240,
+      "solved": 240,
+      "staged": 240,
+      "htm": 62.9875,
+      "judge": -1.5101314822832743,
+      "milestone_progress": 0.5706046447597389,
+      "distinct_early_stages": 5.975,
+      "bd_fixed": 20.529166666666665,
+      "bd_best_fixed_grip": 5.175,
+      "reorientation_proxy": 2.9458333333333333,
+      "rotations": 0.8125,
+      "display_bd": 5.654166666666667,
+      "instructions": 7.783333333333333,
+      "max_steps": 8,
+      "p50_seconds": 0.14220187501632608,
+      "p95_seconds": 0.19222781215212306,
+      "max_seconds": 0.2433232910116203,
+      "under2": 240,
+      "under15": 240,
+      "judge_emitted": -1.5162667070825895,
+      "htm_reduced": 62.8625
+    },
+    "combined_tree": {
+      "attempts": 240,
+      "solved": 240,
+      "staged": 240,
+      "htm": 64.45,
+      "judge": -1.440174079934756,
+      "milestone_progress": 0.5648699838659328,
+      "distinct_early_stages": 5.983333333333333,
+      "bd_fixed": 25.854166666666668,
+      "bd_best_fixed_grip": 5.35,
+      "reorientation_proxy": 3.075,
+      "rotations": 0.8708333333333333,
+      "display_bd": 5.766666666666667,
+      "instructions": 7.85,
+      "max_steps": 8,
+      "p50_seconds": 0.18760520848445594,
+      "p95_seconds": 0.23482938923698382,
+      "max_seconds": 0.28320524998707697,
+      "under2": 240,
+      "under15": 240,
+      "judge_emitted": -1.444091935455799,
+      "htm_reduced": 64.37916666666666
+    },
+    "combined_prior": {
+      "attempts": 240,
+      "solved": 240,
+      "staged": 240,
+      "htm": 66.94583333333334,
+      "judge": -1.4926369314392407,
+      "milestone_progress": 0.5567418998384653,
+      "distinct_early_stages": 5.979166666666667,
+      "bd_fixed": 23.433333333333334,
+      "bd_best_fixed_grip": 7.1125,
+      "reorientation_proxy": 3.3208333333333333,
+      "rotations": 0.7458333333333333,
+      "display_bd": 12.045833333333333,
+      "instructions": 7.716666666666667,
+      "max_steps": 8,
+      "p50_seconds": 0.13092181301908568,
+      "p95_seconds": 0.18547493127698544,
+      "max_seconds": 0.24156175000825897,
+      "under2": 240,
+      "under15": 240,
+      "judge_emitted": -1.4926369314392407,
+      "htm_reduced": 66.94583333333334
+    },
+    "combined_piece_tree": {
+      "attempts": 240,
+      "solved": 240,
+      "staged": 240,
+      "htm": 64.1875,
+      "judge": -1.5148468549052874,
+      "milestone_progress": 0.572223170650317,
+      "distinct_early_stages": 5.979166666666667,
+      "bd_fixed": 21.645833333333332,
+      "bd_best_fixed_grip": 5.0,
+      "reorientation_proxy": 2.933333333333333,
+      "rotations": 0.8625,
+      "display_bd": 5.383333333333334,
+      "instructions": 7.833333333333333,
+      "max_steps": 8,
+      "p50_seconds": 0.16534081246936694,
+      "p95_seconds": 0.19779405689914709,
+      "max_seconds": 0.2798892499995418,
+      "under2": 240,
+      "under15": 240,
+      "judge_emitted": -1.5198430875937143,
+      "htm_reduced": 64.07083333333334
+    }
+  },
+  "paired": {
+    "short_piece minus cubie_graph": {
+      "judge": [
+        0.05406402200460434,
+        0.021739191201825936,
+        0.08729598651329676
+      ],
+      "htm": [
+        -2.316666666666667,
+        -3.1876041666666666,
+        -1.4458333333333333
+      ],
+      "reorientation_proxy": [
+        -0.26666666666666666,
+        -0.4875,
+        -0.041666666666666664
+      ],
+      "bd_best_fixed_grip": [
+        -1.6708333333333334,
+        -2.0541666666666667,
+        -1.2916666666666667
+      ]
+    },
+    "short_tree minus boosted": {
+      "judge": [
+        0.11762779007355371,
+        0.08523583944886923,
+        0.15107428938150405
+      ],
+      "htm": [
+        -2.4208333333333334,
+        -3.254166666666667,
+        -1.612395833333333
+      ],
+      "reorientation_proxy": [
+        -0.15,
+        -0.35833333333333334,
+        0.05
+      ],
+      "bd_best_fixed_grip": [
+        -1.2541666666666667,
+        -1.6333333333333333,
+        -0.8833333333333333
+      ]
+    },
+    "short_piece minus short_tree": {
+      "judge": [
+        -0.09799625227848689,
+        -0.12678455889225004,
+        -0.0684690585359931
+      ],
+      "htm": [
+        0.17916666666666667,
+        -0.6041666666666666,
+        1.025104166666667
+      ],
+      "reorientation_proxy": [
+        0.020833333333333332,
+        -0.1417708333333333,
+        0.19583333333333333
+      ],
+      "bd_best_fixed_grip": [
+        -0.05,
+        -0.3541666666666667,
+        0.2542708333333337
+      ]
+    },
+    "short_piece minus markov": {
+      "judge": [
+        0.07387733807166418,
+        0.041626799826820694,
+        0.10626761728276808
+      ],
+      "htm": [
+        -0.7291666666666666,
+        -1.5959375,
+        0.1125
+      ],
+      "reorientation_proxy": [
+        -0.15416666666666667,
+        -0.3541666666666667,
+        0.041666666666666664
+      ],
+      "bd_best_fixed_grip": [
+        -1.2458333333333333,
+        -1.6166666666666667,
+        -0.8875
+      ]
+    },
+    "short_piece minus rule": {
+      "judge": [
+        0.23544743011395136,
+        0.20149469179411728,
+        0.26877475338677564
+      ],
+      "htm": [
+        -6.55,
+        -7.654166666666667,
+        -5.537395833333332
+      ],
+      "reorientation_proxy": [
+        -1.9083333333333334,
+        -2.1625,
+        -1.6541666666666666
+      ],
+      "bd_best_fixed_grip": [
+        -5.575,
+        -6.066666666666666,
+        -5.104166666666667
+      ]
+    },
+    "combined_piece minus short_piece": {
+      "judge": [
+        0.07997158914804459,
+        0.048756001219153404,
+        0.11220927345256013
+      ],
+      "htm": [
+        3.5541666666666667,
+        2.595833333333333,
+        4.5375
+      ],
+      "reorientation_proxy": [
+        0.19583333333333333,
+        0.008333333333333333,
+        0.37083333333333335
+      ],
+      "bd_best_fixed_grip": [
+        0.7291666666666666,
+        0.4041666666666667,
+        1.0541666666666667
+      ]
+    },
+    "combined_piece minus combined_rewired": {
+      "judge": [
+        0.002130262056986491,
+        -0.017981780966122945,
+        0.02232418414205313
+      ],
+      "htm": [
+        -0.2,
+        -0.8958333333333334,
+        0.4709375000000004
+      ],
+      "reorientation_proxy": [
+        0.0375,
+        -0.1125,
+        0.1875
+      ],
+      "bd_best_fixed_grip": [
+        -0.07083333333333333,
+        -0.3542708333333333,
+        0.2125
+      ]
+    },
+    "combined_piece minus combined_tree": {
+      "judge": [
+        -0.06782714029153188,
+        -0.09330852666248877,
+        -0.04258965445061525
+      ],
+      "htm": [
+        -1.6625,
+        -2.4625,
+        -0.8457291666666663
+      ],
+      "reorientation_proxy": [
+        -0.09166666666666666,
+        -0.2667708333333333,
+        0.075
+      ],
+      "bd_best_fixed_grip": [
+        -0.24583333333333332,
+        -0.5625,
+        0.0875
+      ]
+    },
+    "combined_piece minus combined_prior": {
+      "judge": [
+        -0.015364288787047068,
+        -0.04737475094695886,
+        0.016116665986677024
+      ],
+      "htm": [
+        -4.158333333333333,
+        -5.279270833333333,
+        -3.024687499999999
+      ],
+      "reorientation_proxy": [
+        -0.3375,
+        -0.525,
+        -0.15416666666666667
+      ],
+      "bd_best_fixed_grip": [
+        -2.0083333333333333,
+        -2.4208333333333334,
+        -1.599895833333333
+      ]
+    },
+    "combined_piece minus combined_piece_tree": {
+      "judge": [
+        0.006845634678999583,
+        -0.017462439462542532,
+        0.03082209476580224
+      ],
+      "htm": [
+        -1.4,
+        -2.1751041666666664,
+        -0.6082291666666663
+      ],
+      "reorientation_proxy": [
+        0.05,
+        -0.12083333333333333,
+        0.20833333333333334
+      ],
+      "bd_best_fixed_grip": [
+        0.10416666666666667,
+        -0.20416666666666666,
+        0.4083333333333333
+      ]
+    },
+    "combined_piece minus rule": {
+      "judge": [
+        0.31541901926199595,
+        0.28240599947671097,
+        0.3486681144932906
+      ],
+      "htm": [
+        -2.995833333333333,
+        -4.0584375,
+        -1.962395833333333
+      ],
+      "reorientation_proxy": [
+        -1.7125,
+        -1.95,
+        -1.4833333333333334
+      ],
+      "bd_best_fixed_grip": [
+        -4.845833333333333,
+        -5.3334375,
+        -4.383333333333334
+      ]
+    }
+  }
+}

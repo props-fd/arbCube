@@ -1,0 +1,23 @@
+{
+  "graph": {
+    "solved": 240,
+    "mean_turns": 54.75416666666667,
+    "mean_expansions": 357.34166666666664,
+    "within_64": 60,
+    "within_128": 98
+  },
+  "classical": {
+    "solved": 240,
+    "mean_turns": 54.575,
+    "mean_expansions": 401.3208333333333,
+    "within_64": 52,
+    "within_128": 91
+  },
+  "shared": {
+    "solved": 240,
+    "mean_turns": 55.1625,
+    "mean_expansions": 382.0125,
+    "within_64": 61,
+    "within_128": 95
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "fixed_cross": "D",
+  "verified_all": true,
+  "full": {
+    "fixed_ida": {
+      "solved": 237,
+      "mean_turns": 54.63291139240506,
+      "median_turns": 55.0
+    },
+    "max_pdb": {
+      "solved": 239,
+      "mean_turns": 54.88702928870293,
+      "median_turns": 55.0
+    },
+    "tuned_pdb": {
+      "solved": 240,
+      "mean_turns": 55.11666666666667,
+      "median_turns": 55.0
+    },
+    "flat_mlp": {
+      "solved": 240,
+      "mean_turns": 55.295833333333334,
+      "median_turns": 55.0
+    },
+    "shared_mlp": {
+      "solved": 240,
+      "mean_turns": 55.4,
+      "median_turns": 55.0
+    },
+    "graph": {
+      "solved": 240,
+      "mean_turns": 54.975,
+      "median_turns": 55.0
+    },
+    "rewired": {
+      "solved": 240,
+      "mean_turns": 55.325,
+      "median_turns": 55.0
+    },
+    "typed_graph": {
+      "solved": 240,
+      "mean_turns": 55.03333333333333,
+      "median_turns": 55.0
+    },
+    "typed_rewired": {
+      "solved": 240,
+      "mean_turns": 55.28333333333333,
+      "median_turns": 55.0
+    },
+    "shortest_cross": {
+      "solved": 240,
+      "mean_turns": 60.84583333333333,
+      "median_turns": 61.0
+    }
+  },
+  "graph_minus_turns": {
+    "fixed_ida": {
+      "n": 237,
+      "delta": 0.3628691983122363,
+      "ci": [
+        -0.38396624472573837,
+        1.1012658227848102
+      ]
+    },
+    "max_pdb": {
+      "n": 239,
+      "delta": 0.08368200836820083,
+      "ci": [
+        -0.6192468619246861,
+        0.7782426778242678
+      ]
+    },
+    "tuned_pdb": {
+      "n": 240,
+      "delta": -0.14166666666666666,
+      "ci": [
+        -0.6166666666666667,
+        0.3625
+      ]
+    },
+    "flat_mlp": {
+      "n": 240,
+      "delta": -0.32083333333333336,
+      "ci": [
+        -0.7666666666666667,
+        0.12916666666666668
+      ]
+    },
+    "shared_mlp": {
+      "n": 240,
+      "delta": -0.425,
+      "ci": [
+        -0.95,
+        0.10416666666666667
+      ]
+    },
+    "graph": {
+      "n": 240,
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "rewired": {
+      "n": 240,
+      "delta": -0.35,
+      "ci": [
+        -0.7626041666666665,
+        0.058333333333333334
+      ]
+    },
+    "typed_graph": {
+      "n": 240,
+      "delta": -0.058333333333333334,
+      "ci": [
+        -0.5291666666666667,
+        0.40010416666666515
+      ]
+    },
+    "typed_rewired": {
+      "n": 240,
+      "delta": -0.30833333333333335,
+      "ci": [
+        -0.7541666666666667,
+        0.12916666666666668
+      ]
+    },
+    "shortest_cross": {
+      "n": 240,
+      "delta": -5.870833333333334,
+      "ci": [
+        -6.8,
+        -4.945833333333334
+      ]
+    }
+  }
+}

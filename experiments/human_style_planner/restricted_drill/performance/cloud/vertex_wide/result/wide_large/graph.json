@@ -1,0 +1,166 @@
+{
+  "curves": [
+    {
+      "epoch": 1,
+      "near_val_ce": 0.09585107862949371,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6583344340324402,
+      "far_val_acc": 0.8354687690734863,
+      "selection": 0.470839982231458
+    },
+    {
+      "epoch": 2,
+      "near_val_ce": 0.09489410370588303,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6530295014381409,
+      "far_val_acc": 0.8368750214576721,
+      "selection": 0.4669843688607216
+    },
+    {
+      "epoch": 3,
+      "near_val_ce": 0.09463438391685486,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6547088027000427,
+      "far_val_acc": 0.8349999785423279,
+      "selection": 0.4680173297723134
+    },
+    {
+      "epoch": 4,
+      "near_val_ce": 0.09444864094257355,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6512195467948914,
+      "far_val_acc": 0.8362500071525574,
+      "selection": 0.4656292448441188
+    },
+    {
+      "epoch": 5,
+      "near_val_ce": 0.09420863538980484,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6481279730796814,
+      "far_val_acc": 0.83984375,
+      "selection": 0.46348819384972256
+    },
+    {
+      "epoch": 6,
+      "near_val_ce": 0.0944439098238945,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6497198343276978,
+      "far_val_acc": 0.8374999761581421,
+      "selection": 0.46462785949309665
+    },
+    {
+      "epoch": 7,
+      "near_val_ce": 0.09437455981969833,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6502623558044434,
+      "far_val_acc": 0.8362500071525574,
+      "selection": 0.46496642380952835
+    },
+    {
+      "epoch": 8,
+      "near_val_ce": 0.0943438857793808,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6490201354026794,
+      "far_val_acc": 0.8376562595367432,
+      "selection": 0.4641280521949132
+    },
+    {
+      "epoch": 9,
+      "near_val_ce": 0.09423837810754776,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6475093960762024,
+      "far_val_acc": 0.8392187356948853,
+      "selection": 0.46308572341998416
+    },
+    {
+      "epoch": 10,
+      "near_val_ce": 0.0943232923746109,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6476134657859802,
+      "far_val_acc": 0.8381249904632568,
+      "selection": 0.46318340798219043
+    },
+    {
+      "epoch": 11,
+      "near_val_ce": 0.09482094645500183,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6467664837837219,
+      "far_val_acc": 0.8370312452316284,
+      "selection": 0.4627846380074819
+    },
+    {
+      "epoch": 12,
+      "near_val_ce": 0.09419836103916168,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.648855447769165,
+      "far_val_acc": 0.8379687666893005,
+      "selection": 0.46396975219249725
+    },
+    {
+      "epoch": 13,
+      "near_val_ce": 0.09421447664499283,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6470658183097839,
+      "far_val_acc": 0.8379687666893005,
+      "selection": 0.46278203775485355
+    },
+    {
+      "epoch": 14,
+      "near_val_ce": 0.09418313950300217,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6468473076820374,
+      "far_val_acc": 0.8371875286102295,
+      "selection": 0.4626259182890256
+    },
+    {
+      "epoch": 15,
+      "near_val_ce": 0.0941888615489006,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6450625061988831,
+      "far_val_acc": 0.83984375,
+      "selection": 0.46143795798222226
+    },
+    {
+      "epoch": 16,
+      "near_val_ce": 0.0942029133439064,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6468285322189331,
+      "far_val_acc": 0.8370312452316284,
+      "selection": 0.4626199925939242
+    },
+    {
+      "epoch": 17,
+      "near_val_ce": 0.09416364878416061,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.646226167678833,
+      "far_val_acc": 0.8378124833106995,
+      "selection": 0.46220532804727554
+    },
+    {
+      "epoch": 18,
+      "near_val_ce": 0.09409996122121811,
+      "near_val_acc": 1.0,
+      "far_val_ce": 0.6453564167022705,
+      "far_val_acc": 0.8373437523841858,
+      "selection": 0.461604264875253
+    }
+  ],
+  "hardware": "Tesla T4",
+  "steps": 6894,
+  "seed": 9991,
+  "optimizer_evidence": {
+    "gradient": "cuda:0",
+    "adam": "cuda:0",
+    "norm": 0.05751786753535271
+  },
+  "params": 44386,
+  "aux_weight": 0.25,
+  "near_test": {
+    "ce": 0.09589798003435135,
+    "acc": 1.0
+  },
+  "far_test": {
+    "ce": 0.42251214385032654,
+    "acc": 0.92208331823349
+  }
+}

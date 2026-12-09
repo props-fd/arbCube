@@ -1,0 +1,11 @@
+{
+  "stage": {
+    "selected_rounds": 200,
+    "test_metric": 0.85704548385314
+  },
+  "remaining": {
+    "selected_rounds": 200,
+    "test_metric": 6.407696723937988
+  },
+  "elapsed_seconds": 32.425934541999595
+}

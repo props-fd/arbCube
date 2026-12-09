@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "graph",
+    "pool": 199999,
+    "validation_nll": 0.9713981747627258,
+    "validation_accuracy": 0.9837499856948853,
+    "official_accuracy": 0.9698089956869994,
+    "updates": 288
+  },
+  {
+    "kind": "graph",
+    "pool": 30000,
+    "validation_nll": 0.9697216749191284,
+    "validation_accuracy": 0.9827499985694885,
+    "official_accuracy": 0.9696549599507086,
+    "updates": 288
+  },
+  {
+    "kind": "graph",
+    "pool": 6000,
+    "validation_nll": 0.9707881808280945,
+    "validation_accuracy": 0.9807500243186951,
+    "official_accuracy": 0.9685767097966729,
+    "updates": 288
+  },
+  {
+    "kind": "move_mlp",
+    "pool": 199999,
+    "validation_nll": 1.0674973726272583,
+    "validation_accuracy": 0.9794999957084656,
+    "official_accuracy": 0.9588724584103512,
+    "updates": 288
+  },
+  {
+    "kind": "move_mlp",
+    "pool": 30000,
+    "validation_nll": 1.0672245025634766,
+    "validation_accuracy": 0.9800000190734863,
+    "official_accuracy": 0.9576401725200246,
+    "updates": 288
+  },
+  {
+    "kind": "move_mlp",
+    "pool": 6000,
+    "validation_nll": 1.0708070993423462,
+    "validation_accuracy": 0.9785000085830688,
+    "official_accuracy": 0.9579482439926063,
+    "updates": 288
+  }
+]

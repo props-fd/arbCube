@@ -1,0 +1,16 @@
+{
+  "rows": 6492,
+  "pattern_columns": 6,
+  "total_table_memory_bytes": 47775744,
+  "uint8_feature_bytes_per_observation": 1728,
+  "ordered_distance_lookups_per_observation": 1728,
+  "open_cached_bank_seconds": 0.10480237499999998,
+  "batch_seconds_5_repeats": [
+    0.1286675,
+    0.175098959,
+    0.12621320800000002,
+    0.13570508400000003,
+    0.15071891599999987
+  ],
+  "median_microseconds_per_state": 20.90343253234751
+}

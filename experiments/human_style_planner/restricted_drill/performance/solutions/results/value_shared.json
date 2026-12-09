@@ -1,0 +1,108 @@
+{
+  "validation1": {
+    "pick": [
+      "value",
+      0.0
+    ],
+    "trials": [
+      {
+        "mode": "value",
+        "weight": 0.0,
+        "shortest": 99,
+        "solved": 108,
+        "nodes": 16.41796875
+      },
+      {
+        "mode": "value",
+        "weight": 0.25,
+        "shortest": 99,
+        "solved": 108,
+        "nodes": 16.41796875
+      },
+      {
+        "mode": "value",
+        "weight": 0.75,
+        "shortest": 99,
+        "solved": 108,
+        "nodes": 16.41796875
+      },
+      {
+        "mode": "value_gated",
+        "weight": 0.25,
+        "shortest": 98,
+        "solved": 106,
+        "nodes": 16.52734375
+      }
+    ],
+    "cases": 256
+  },
+  "validation8": {
+    "pick": [
+      "value",
+      0.75
+    ],
+    "trials": [
+      {
+        "mode": "value",
+        "weight": 0.0,
+        "shortest": 195,
+        "solved": 198,
+        "nodes": 71.8125
+      },
+      {
+        "mode": "value",
+        "weight": 0.25,
+        "shortest": 201,
+        "solved": 208,
+        "nodes": 67.25
+      },
+      {
+        "mode": "value",
+        "weight": 0.75,
+        "shortest": 206,
+        "solved": 211,
+        "nodes": 65.875
+      },
+      {
+        "mode": "value_gated",
+        "weight": 0.25,
+        "shortest": 201,
+        "solved": 203,
+        "nodes": 69.03125
+      }
+    ],
+    "cases": 256
+  },
+  "test1": {
+    "pick": [
+      "value",
+      0.0
+    ],
+    "trials": [
+      {
+        "mode": "value",
+        "weight": 0.0,
+        "shortest": 383,
+        "solved": 418,
+        "nodes": 16.3935546875
+      }
+    ],
+    "cases": 1024
+  },
+  "test8": {
+    "pick": [
+      "value",
+      0.75
+    ],
+    "trials": [
+      {
+        "mode": "value",
+        "weight": 0.75,
+        "shortest": 826,
+        "solved": 839,
+        "nodes": 64.03125
+      }
+    ],
+    "cases": 1024
+  }
+}

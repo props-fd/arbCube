@@ -1,0 +1,29 @@
+{
+  "winner": "guided@8",
+  "scores": {
+    "guided@0": {
+      "n": 24,
+      "mean_human_logp": -1.9852758646011353,
+      "mean_htm": 53.166666666666664,
+      "median_seconds": 0.10565989601309411
+    },
+    "guided@0.5": {
+      "n": 24,
+      "mean_human_logp": -1.88140070438385,
+      "mean_htm": 52.666666666666664,
+      "median_seconds": 0.10636187449563295
+    },
+    "guided@2": {
+      "n": 24,
+      "mean_human_logp": -1.8971547186374664,
+      "mean_htm": 53.083333333333336,
+      "median_seconds": 0.10555766650941223
+    },
+    "guided@8": {
+      "n": 24,
+      "mean_human_logp": -1.8674119710922241,
+      "mean_htm": 53.916666666666664,
+      "median_seconds": 0.107058292007423
+    }
+  }
+}

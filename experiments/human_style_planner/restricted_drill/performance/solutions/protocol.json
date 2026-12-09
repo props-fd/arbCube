@@ -1,0 +1,4 @@
+{
+ "width_one_and_eight": {"validation_boards": "validation[0:64]", "test_boards":"test[192:448]", "grammar":"all four", "depth_limit":24, "endgame_radius":4, "selection":"highest shortest count, highest solved count, lowest expansions on validation only"},
+ "one_advice_at_a_time": {"test_boards":"all 3,150 archived test boards, four rules per board", "policy":"apply highest-ranked legal move; resolve ties by canonical command index; finish at the fixed exact radius-four endgame, abort on a repeated board or upon reaching the common 24-command cap", "hyperparameter_selection":"none", "outcome":"first report shortest verified complete routes; distinguish any full solution from shortest", "uncertainty":"paired bootstrap over 3,150 physical boards with all four rules kept together"}
+}

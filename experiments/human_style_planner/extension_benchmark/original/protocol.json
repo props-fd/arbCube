@@ -1,0 +1,26 @@
+{
+  "n": 240,
+  "original_manifest_sha256": "b44462cd52d0ec3d1f22fa9e0f95bdc47e1824886576ae68595fd52bee312275",
+  "human_judge_sha256": "5a53e9d814fc5728879f58a178ed659ce650de3c1a51ea6c49e0f81c2d376188",
+  "primary_style": "average of per-start mean log probability per canonical turn; same evaluator, cross-instruction merges match human-data training",
+  "sensitivity": "emitted fixed-frame turn likelihood is the historical machine-system metric",
+  "HTM": "all emitted face turns; reduced HTM separately available",
+  "uncertainty": "10000 paired competition bootstrap resamples, seed 80371, fixed fitted weights, pointwise intervals",
+  "comparison": "frozen physical cubie model versus matched degree-preserving nonphysical pair wiring; original ranker beta 8, gamma 2; compare old model, classical priors and boosted models using the same starts",
+  "extended": "compute budget sensitivity; graph and control selected by validation before original planner metrics; same gamma 2",
+  "tree": "cubie features at original graph gamma 2 and original tuned tree gamma 0; no choice on the 240 cases",
+  "two_seed_analysis": "Independent replication and validation-selected two-seed probability blend with degree-matched rewired control, evaluated at the original held-GNN search beta 8 gamma 2.",
+  "checkpoint_sha256": {
+    "cubie_graph.pt": "0235b7b2d7bc76608d9e27bca3f4998d6a157351a6a421a8ad12ba056bae5499",
+    "cubie_graph_ensemble.pt": "2a34a14a6c823710bdbf13d80784a1d142d1dff35121b9d13573a029ff481aba",
+    "cubie_graph_extended.pt": "07427d735b4f89703e11f860a6ff0d19e17a33d45d52d081b4324e2b24ee8192",
+    "cubie_graph_seed738.pt": "57e2c8fcad2830c30665d3913e5e813a14ab43adf1a3c15ff541015dfef958dc",
+    "cubie_rewired.pt": "3dc1871ec890f6bbee438b976e1327c8a97a4278287e29c5083acd06193d772b",
+    "cubie_rewired_ensemble.pt": "4a1ec275d230e56e13676478b776a85c9796785de93ce5651cf8ab830120b21f",
+    "cubie_rewired_extended.pt": "0c8be69a40487b82f1e3c3b576f408ab6605a8646e972a0ede9e57d1c49ac1f6",
+    "cubie_rewired_seed738.pt": "fb758f7ad725973d6ff2232dfa5b7bf40fe0201e38cfd987d112aae87a630152",
+    "cubie_tree_move.ubj": "310defef70a9c0365d751cca0067fc9085094a8097e1e031aa303da2686a0fa2",
+    "cubie_tree_remaining.ubj": "e893190ce65db5d18628c23c6750e48122e99df201696896b6f09c424c42091b",
+    "cubie_tree_stage.ubj": "e43d5efdd9c232868c3ab16d0a5566f6b04150cd80b280db908d0e475149a38c"
+  }
+}

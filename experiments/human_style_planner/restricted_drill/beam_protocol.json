@@ -1,0 +1,11 @@
+{
+  "status": "Follow-up deployment experiment, designed after observing the original policy-only beam failure; existing neural weights are frozen.",
+  "development_boards": "first 64 shuffled validation boards, all four grammars (256 instances)",
+  "replication_boards": "next 128 test boards, indices 64:192, all four grammars (512 instances). Their planner outcomes have never been evaluated; their first-move decisions contributed to the original sealed test panel.",
+  "bridge": "All states at most four legal commands from solved have exact suffixes obtained by reverse BFS. Every hybrid receives the same table. Every training/development/test starting board has unrestricted distance at least seven.",
+  "width":8,"cap":24,
+  "selection": "Maximize count of shortest verified complete solutions, then count solved, then minimize visited nodes, on validation only. Candidate order breaks any remaining ties.",
+  "gates": ["none","heuristic6","heuristic8","first_only"],
+  "priority_weights": [0,0.25,0.75],
+  "sensitivity":"Original beam, identical terminal bridge for fixed and fitted classical, shared MLP, graph, and graph-first-only control. The policy and missing-half-turn specification are unchanged."
+}

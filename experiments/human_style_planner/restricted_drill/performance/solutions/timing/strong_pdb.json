@@ -1,0 +1,16 @@
+{
+  "1": {
+    "decision_median_ms": 0.051666500000102644,
+    "solve_attempt_mean_ms": 0.5110390625000516,
+    "throughput_ms_per_returned_full_solution": 0.5110390625000516,
+    "attempted": 32,
+    "returned": 32
+  },
+  "128": {
+    "decision_median_ms": 0.01016308593749897,
+    "solve_attempt_mean_ms": 0.05915462239583271,
+    "throughput_ms_per_returned_full_solution": 0.05915462239583271,
+    "attempted": 768,
+    "returned": 768
+  }
+}

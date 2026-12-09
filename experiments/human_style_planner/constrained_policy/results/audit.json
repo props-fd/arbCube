@@ -1,0 +1,9 @@
+{
+  "child_labels_crosschecked": 600,
+  "verified_rollouts": {
+    "extra": 116856,
+    "official": 4320,
+    "fresh": 54000
+  },
+  "full_solutions_replayed": 4320
+}

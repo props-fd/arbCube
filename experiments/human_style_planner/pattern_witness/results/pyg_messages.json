@@ -1,0 +1,37 @@
+{
+  "pytorch": "2.8.0",
+  "pyg": "2.6.1",
+  "synthetic": {
+    "to_pattern": {
+      "forward_max_abs": 2.220446049250313e-16,
+      "gradient_max_abs": 4.440892098500626e-16
+    },
+    "to_turn": {
+      "forward_max_abs": 2.220446049250313e-16,
+      "gradient_max_abs": 1.7763568394002505e-15
+    }
+  },
+  "official": {
+    "split": "extra (official competition scrambles)",
+    "input_rows": 6492,
+    "selection": "64 evenly spaced rows including both endpoints",
+    "positions": 64,
+    "candidate_graphs": 1152,
+    "edge_count": 103680,
+    "checkpoint": "graph_24_199999_438.pt",
+    "width": 24,
+    "first_scramble_id": "wca-1785314",
+    "last_scramble_id": "wca-2060494",
+    "type_edge_counts": [
+      22123,
+      59155,
+      22402
+    ],
+    "message_max_abs": {
+      "to_pattern": 2.384185791015625e-07,
+      "to_turn": 9.5367431640625e-07
+    },
+    "logit_max_abs": 3.814697265625e-06,
+    "identical_top_moves": 64
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "training_solves": 4479,
+  "validation_solves": 1453,
+  "direct_test_solves": 1764,
+  "direct_test_athletes": 65,
+  "panel_starts_in_pretrained_policy_training_fold": 0,
+  "panel_starts": 42,
+  "panel_references": 103,
+  "complete_verified_candidates": 1303,
+  "candidate_coverage": [
+    0.9484126984126983,
+    0.9007936507936508,
+    0.9880952380952381
+  ],
+  "recorded_human_pair_agreement": [
+    0.40396825396825403,
+    0.2706349206349207,
+    0.5428571428571428
+  ],
+  "unrestricted_first_turn": {
+    "exact_distance": {
+      "accuracy_athlete_ci": [
+        0.282312925170068,
+        0.27279811432584705,
+        0.30149637778719324
+      ],
+      "move_nll": 2.297621011734009
+    },
+    "physical_graph": {
+      "accuracy_athlete_ci": [
+        0.2885487528344671,
+        0.26774910833812826,
+        0.3313254519579821
+      ],
+      "move_nll": 2.268608570098877
+    },
+    "rewired_graph": {
+      "accuracy_athlete_ci": [
+        0.2789115646258503,
+        0.26163652062929144,
+        0.31629416974913765
+      ],
+      "move_nll": 2.2679977416992188
+    },
+    "paired_graph_minus_classical": [
+      0.006235827664399093,
+      -0.011671930522259795,
+      0.04316571812188132
+    ],
+    "paired_graph_minus_rewired": [
+      0.00963718820861678,
+      0.0020780087509253403,
+      0.025505072678040856
+    ],
+    "paired_graph_minus_classical_nll": [
+      -0.02901243045926094,
+      -0.06596642323562261,
+      -0.010307721474374174
+    ],
+    "paired_graph_minus_rewired_nll": [
+      0.0006107478402554989,
+      -0.010396449087279543,
+      0.005506576363788032
+    ]
+  },
+  "complete_plan_first_turn": {
+    "exact_distance": [
+      0.2523809523809524,
+      0.1492063492063492,
+      0.36507936507936506
+    ],
+    "physical_graph": [
+      0.3166666666666667,
+      0.20476190476190476,
+      0.4357142857142857
+    ],
+    "rewired_graph": [
+      0.29285714285714287,
+      0.18333333333333332,
+      0.4071428571428572
+    ]
+  },
+  "mean_plan_turns": {
+    "exact_distance": 53.0,
+    "physical_graph": 54.11904761904762,
+    "rewired_graph": 53.30952380952381
+  },
+  "plan_graph_minus_classical": [
+    0.0642857142857143,
+    -0.015079365079365078,
+    0.1523809523809524
+  ],
+  "prior_planner_first_turn": [
+    0.1507936507936508,
+    0.06507936507936508,
+    0.2515873015873016
+  ],
+  "plan_graph_minus_prior_planner": [
+    0.16587301587301587,
+    0.061111111111111116,
+    0.2761904761904762
+  ],
+  "plan_graph_minus_rewired": [
+    0.023809523809523808,
+    0.0,
+    0.07142857142857142
+  ]
+}

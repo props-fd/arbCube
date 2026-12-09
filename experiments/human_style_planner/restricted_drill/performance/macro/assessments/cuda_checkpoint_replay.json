@@ -1,0 +1,17 @@
+{
+  "graph": {
+    "argmax_disagreements": 0,
+    "max_cpu_logit_gap": 0.0,
+    "max_logit_difference": 7.62939453125e-06
+  },
+  "shared": {
+    "argmax_disagreements": 0,
+    "max_cpu_logit_gap": 0.0,
+    "max_logit_difference": 9.5367431640625e-06
+  },
+  "rewired": {
+    "argmax_disagreements": 0,
+    "max_cpu_logit_gap": 0.0,
+    "max_logit_difference": 3.814697265625e-06
+  }
+}

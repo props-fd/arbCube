@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "id": "056d3e784624e49d9f0b",
+      "seconds": 2.6065383750246838,
+      "verified_plans": 3
+    },
+    {
+      "id": "00956734ecdf8e03d7fe",
+      "seconds": 3.2225128749851137,
+      "verified_plans": 3
+    },
+    {
+      "id": "7111fecfab7ea4fcf3e8",
+      "seconds": 3.3613229999900796,
+      "verified_plans": 3
+    },
+    {
+      "id": "943ff456b37e088a9ede",
+      "seconds": 2.939608042011969,
+      "verified_plans": 3
+    },
+    {
+      "id": "190ca91707ec29f45c84",
+      "seconds": 2.7009277080069296,
+      "verified_plans": 3
+    },
+    {
+      "id": "42661cc0cc9e41cb86d5",
+      "seconds": 2.601313291990664,
+      "verified_plans": 3
+    }
+  ],
+  "solved_input_checks": 2
+}

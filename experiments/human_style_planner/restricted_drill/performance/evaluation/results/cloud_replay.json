@@ -1,0 +1,200 @@
+{
+  "mixed": {
+    "graph": {
+      "optimizer_steps": 3344,
+      "test_correct_gpu": 11673,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    },
+    "shared": {
+      "optimizer_steps": 3344,
+      "test_correct_gpu": 11531,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    },
+    "rewired": {
+      "optimizer_steps": 3344,
+      "test_correct_gpu": 11356,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    }
+  },
+  "macro": {
+    "graph": {
+      "optimizer_steps": 2424,
+      "test_correct_gpu": 9971,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    },
+    "shared": {
+      "optimizer_steps": 2424,
+      "test_correct_gpu": 9650,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    },
+    "rewired": {
+      "optimizer_steps": 2424,
+      "test_correct_gpu": 8643,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    }
+  },
+  "dual": {
+    "graph": {
+      "optimizer_steps": 3636,
+      "test_correct_gpu": 8295,
+      "cpu_replay": {
+        "argmax_mismatches": 6,
+        "max_logit_regret": 9.5367431640625e-07
+      }
+    },
+    "shared": {
+      "optimizer_steps": 3636,
+      "test_correct_gpu": 8132,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    },
+    "rewired": {
+      "optimizer_steps": 3636,
+      "test_correct_gpu": 8177,
+      "cpu_replay": {
+        "argmax_mismatches": 5,
+        "max_logit_regret": 0.0
+      }
+    }
+  },
+  "mixed_second": {
+    "graph": {
+      "optimizer_steps": 3344,
+      "test_correct_gpu": 11671,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    },
+    "shared": {
+      "optimizer_steps": 3344,
+      "test_correct_gpu": 11520,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    }
+  },
+  "depth": {
+    "graph": {
+      "optimizer_steps": 3636,
+      "test_correct_gpu": 12306,
+      "cpu_replay": {
+        "argmax_mismatches": 3,
+        "max_logit_regret": 0.0
+      },
+      "cpu_hard_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    },
+    "shared": {
+      "optimizer_steps": 3636,
+      "test_correct_gpu": 12288,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      },
+      "cpu_hard_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    },
+    "rewired": {
+      "optimizer_steps": 3636,
+      "test_correct_gpu": 12232,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      },
+      "cpu_hard_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    }
+  },
+  "depth_second": {
+    "graph": {
+      "optimizer_steps": 3636,
+      "test_correct_gpu": 12318,
+      "cpu_replay": {
+        "argmax_mismatches": 1,
+        "max_logit_regret": 1.9073486328125e-06
+      },
+      "cpu_hard_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    },
+    "shared": {
+      "optimizer_steps": 3636,
+      "test_correct_gpu": 12290,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      },
+      "cpu_hard_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    }
+  },
+  "wide_large": {
+    "graph": {
+      "optimizer_steps": 6894,
+      "test_correct_gpu": 12600,
+      "cpu_replay": {
+        "argmax_mismatches": 2,
+        "max_logit_regret": 3.814697265625e-06
+      },
+      "cpu_hard_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    },
+    "shared": {
+      "optimizer_steps": 6894,
+      "test_correct_gpu": 12600,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      },
+      "cpu_hard_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    },
+    "rewired": {
+      "optimizer_steps": 6894,
+      "test_correct_gpu": 12600,
+      "cpu_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      },
+      "cpu_hard_replay": {
+        "argmax_mismatches": 0,
+        "max_logit_regret": 0.0
+      }
+    }
+  }
+}

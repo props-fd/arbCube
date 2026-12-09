@@ -1,0 +1,87 @@
+{
+  "best_epoch": 8,
+  "epochs": [
+    {
+      "epoch": 1,
+      "validation_nll": 1.5362049341201782,
+      "validation_top1": 0.5108642578125
+    },
+    {
+      "epoch": 2,
+      "validation_nll": 1.3965933322906494,
+      "validation_top1": 0.5565185546875
+    },
+    {
+      "epoch": 3,
+      "validation_nll": 1.3303860425949097,
+      "validation_top1": 0.57684326171875
+    },
+    {
+      "epoch": 4,
+      "validation_nll": 1.2964369058609009,
+      "validation_top1": 0.5885009765625
+    },
+    {
+      "epoch": 5,
+      "validation_nll": 1.2715191841125488,
+      "validation_top1": 0.597412109375
+    },
+    {
+      "epoch": 6,
+      "validation_nll": 1.2650890350341797,
+      "validation_top1": 0.60028076171875
+    },
+    {
+      "epoch": 7,
+      "validation_nll": 1.2627218961715698,
+      "validation_top1": 0.60150146484375
+    },
+    {
+      "epoch": 8,
+      "validation_nll": 1.261258602142334,
+      "validation_top1": 0.60791015625
+    },
+    {
+      "epoch": 9,
+      "validation_nll": 1.2703361511230469,
+      "validation_top1": 0.60723876953125
+    },
+    {
+      "epoch": 10,
+      "validation_nll": 1.2803642749786377,
+      "validation_top1": 0.60919189453125
+    },
+    {
+      "epoch": 11,
+      "validation_nll": 1.2826204299926758,
+      "validation_top1": 0.61297607421875
+    },
+    {
+      "epoch": 12,
+      "validation_nll": 1.2959867715835571,
+      "validation_top1": 0.60992431640625
+    }
+  ],
+  "seed": 20261208,
+  "steps": 3324,
+  "train_rows": 283146,
+  "presentations": 3397752,
+  "device_verification": {
+    "logit_device": "mps:0",
+    "loss_device": "mps:0",
+    "parameter_device": "mps:0",
+    "gradient_device": "mps:0",
+    "optimizer_moment_device": "mps:0",
+    "first_optimizer_max_abs_parameter_update": 0.0014017671346664429
+  },
+  "seconds": 67.48680983303348,
+  "observed_driver_allocated_bytes": 2848063488,
+  "trainable_parameters": 444274,
+  "chip": "Apple M1 Pro",
+  "os": "macOS-26.2-arm64-arm-64bit",
+  "torch_version": "2.12.0",
+  "backend": "MPS",
+  "batch": 1024,
+  "track_replay_checks": 6522,
+  "validation_selection_seed": 9781
+}

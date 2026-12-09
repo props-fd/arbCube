@@ -1,0 +1,18 @@
+{
+  "n_features": 328,
+  "training": 283146,
+  "validation": 8192,
+  "test": 108566,
+  "heads": {
+    "stage": {
+      "rounds": 200,
+      "accuracy": 0.8970948547427371,
+      "nll": 0.308120995759964
+    },
+    "remaining": {
+      "rounds": 199,
+      "mae": 6.008211135864258
+    }
+  },
+  "runtime_seconds": 125.761299875041
+}

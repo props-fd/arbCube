@@ -1,0 +1,35 @@
+{
+  "training_states": 80000,
+  "training_candidates": 496422,
+  "negatives": "one random negative per positive within each state, capped by available negatives",
+  "trials": [
+    [
+      15,
+      70,
+      1.7767582585081532,
+      0.8195
+    ],
+    [
+      15,
+      140,
+      1.7278678800772906,
+      0.82825
+    ],
+    [
+      31,
+      70,
+      1.7417702693080999,
+      0.82575
+    ],
+    [
+      31,
+      140,
+      1.7027345488500265,
+      0.83125
+    ]
+  ],
+  "selected": [
+    31,
+    140
+  ]
+}
