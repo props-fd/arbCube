@@ -4,6 +4,10 @@ Can a graph neural network choose better moves, and do those choices produce sho
 
 [Academic report (PDF)](../../report/report.pdf) · [Verified full solution from the scaled model](solutions/cli_example_wide.json)
 
+## Learning to finish a route
+
+On 12,600 moderate cases, the graph trained on 100,000 route positions found **8,644 shortest full solutions in one attempt**. The shared perceptron found 7,616, boosted trees 7,410, the rewired graph 6,650 and the matched four-rotation classical rule 6,444. Classical backtracking found 12,403 at the graph’s total piece-distance lookup allowance. The four-rotation graph found only 319 shortest routes on 7,800 harder cases. [Full comparison, replayable sequences and live solver](route_policy/README.md) · [Short report](../../report/summary.pdf)
+
 ## Where the graph helps
 
 **Choosing a first move.** On 3,150 test boards at depths 7–11, under all four rules, the **Four-Macro Move-Tree Graph Neural Network** identified a shortest first command in **79.13%** of 12,600 decisions. The network passes messages from future rotations to the move that reaches them. Every comparator could inspect the same corner and edge distances across all 240 nodes. The matched shared multilayer perceptron reached **76.59%**, histogram gradient boosting **74.16%**, and the tuned classical search rule **63.65%**. Rewiring the graph’s edges dropped accuracy to **68.60%**. The graph gained **2.55 percentage points** over the perceptron (95% paired interval 1.72–3.43) and **4.98** over boosting (4.12–5.87). A larger classical search inspecting up to 2,184 nodes reached **77.79%**. [Architecture, checkpoints and controlled comparisons](macro/README.md)

@@ -70,5 +70,7 @@ def main():
     args=['pandoc','report.md','--resource-path=.', '--standalone']
     subprocess.run(args+['-t','html5','--mathml','--embed-resources','--metadata','pagetitle=Learning to plan a human-style Rubik’s Cube solve','-o','report.html'],cwd=HERE,check=True)
     subprocess.run(args+['--pdf-engine=pdflatex','-o','report.pdf'],cwd=HERE,check=True)
+    subprocess.run(['pandoc','summary.md','--resource-path=.','--standalone',
+                    '--pdf-engine=pdflatex','-o','summary.pdf'],cwd=HERE,check=True)
 
 if __name__=='__main__':main()

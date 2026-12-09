@@ -18,7 +18,7 @@ header-includes:
 
 ## Abstract
 
-A cube coach has to choose a useful next turn and explain how to finish. We studied both decisions. In a practice drill with two moving faces, the **Four-Macro Move-Tree Graph Neural Network** learned which future positions support each first turn. It chose a shortest first move on **79.13%** of 12,600 cases. The **Action-Shared Multilayer Perceptron** reached 76.59% and **Histogram Gradient Boosting** reached 74.16% with the same observations. On harder scrambles, the **Six-Piece Pattern-Distance Graph Neural Network** found **7,317 shortest complete solutions in 7,800 trials**, compared with 7,209 for the **Six-Piece Classical Pattern-Distance Ranker**. The other learned methods finished close to the graph. For ordinary six-face scrambles, the **Corner–Edge Pair Graph Neural Network** helped a separate planner produce complete, named practice instructions on all 240 competition starts.
+Can learning which turns follow each other help a Rubik’s Cube coach finish a scramble? We trained the **Four-Macro Move-Tree Graph Neural Network** on positions along complete solutions. On 12,600 two-face drills, it found a shortest solution in one attempt **68.60%** of the time. The **Action-Shared Multilayer Perceptron** reached 60.44%, **Histogram Gradient Boosting** 58.81%, and a classical rule looking ahead the same four rotations 51.14%. **Iterative Deepening A-Star Search**, which could try alternative paths, reached 98.44% with the graph’s per-case allowance for checking piece distances. On harder drills a separate **Six-Piece Pattern-Distance Graph Neural Network** found 7,317 shortest solutions in 7,800 cases using two attempts. On ordinary six-face scrambles, the **Corner–Edge Pair Graph Neural Network** guided a planner that returned complete practice instructions on all 240 starts.
 
 ## 1. Three questions about the same puzzle
 
@@ -52,7 +52,7 @@ We use the upper (U) and right (R) faces of a full 3×3 cube. A prime denotes a 
 | Deeper validation / development test | 1,600 / 1,200 | 6,400 / 4,800 | Select settings / check transfer |
 | Final confirmation, depths 12–14 | 1,950 | 7,800 | Evaluate harder decisions and full solves |
 
-The final confirmation has 650 boards at each depth. Swapping the faces or reversing both turn directions can produce equivalent boards. We excluded such matches across confirmation and every other split. The original test includes some equivalent boards, so page 4 also reports its symmetry-disjoint subset. Paired confidence intervals resample a *board* with its four rules together. A separate sticker-based search checked 96 sampled exact distances on each harder evaluation panel. [Data generation and split audit](../restricted_drill/performance/data/README.md)
+The final confirmation has 650 boards at each depth. Swapping the faces or reversing both turn directions can produce equivalent boards. We excluded such matches across confirmation and every other split. The original first-move experiment had some equivalent boards across splits. For our new route training we excluded every validation and test start, including its symmetry equivalents. Both evaluation panels had been examined in earlier experiments. Paired confidence intervals resample a *board* with its four rules together. A separate sticker-based search checked 96 sampled exact distances on each harder evaluation panel. [Data generation and split audit](../restricted_drill/performance/data/README.md)
 
 **Human supervision.** For the six-face coach we replayed 10,089 community reconstructions from 418 people. We trained on 4,505 solves (283,146 actions), tuned on 1,453, tested on 1,764 and reserved 2,367 for the style evaluator. Athletes and rotation-equivalent starting boards stay in one split. Competition records supply scrambles. Reconstructions supply the turns people took. [Human data and attribution](../data/README.md)
 
@@ -70,7 +70,7 @@ assert turn.x.shape == (54, 60) and turn.y.numel() == 1
 
 **What is a node?** A node is the position reached by a sequence of rotations, together with the cost of the last rotation. A *macro* combines consecutive turns of one face into a single net rotation. After choosing U, U2 or U', we need only consider R, R2 or R' next. Two successive rotations of the same face can always be combined or canceled. The cost still follows the practice rule. For example, a half turn can cost two commands. Four levels contain 6, 18, 54 and 162 positions, respectively, for 240 in total.
 
-![Two branches of the four-level tree. After U the three continuations act on R. After R they act on U. Arrows point toward the parent because the network uses the future positions to score the earlier choice.](figures/move_tree.png){width=87%}
+![Two branches of the four-level tree. After U the three continuations act on R. After R they act on U. Arrows point toward the parent because the network uses the future positions to score the earlier choice.](figures/move_tree.png){width=68%}
 
 **What does a node know?** Two tables give the exact number of commands needed to solve just the active corners or just the active edges under the current rule. The larger distance is a lower bound on the remaining work. If the corners need five commands and the edges need four, solving the whole board takes at least five. The estimates cannot simply be added since one turn moves both kinds of pieces. The network encodes the two distances, their relationship, the move cost and a classical estimate backed up from the descendants.
 
@@ -87,34 +87,32 @@ def pool_children(children):
     return [scatter(children, parent, dim=0, reduce=r) for r in ("mean", "max")]
 ```
 
-**Training.** The target distributes equal probability across all shortest first commands. A second loss rewards predicting the correct solution length for these moves. The graph, rewired graph and perceptron trained for 12 epochs with the same seed, examples and 2,424 optimizer updates each on a Tesla T4. We selected each checkpoint by validation cross-entropy.
+**How we trained.** In the original first-move experiment, the neural models trained on 77,544 starting decisions for 12 epochs each. For route training we sampled 100,000 distinct board–rule pairs from 81,559 boards, including intermediate positions. Exact search labeled the remaining length after every legal turn. The graph and perceptron used the same seed, 3,654 updates over 14 epochs, and losses for shortest moves and all legal move costs. Both validation panels had equal weight in choosing checkpoints. Boosting used the same examples. Only graph variants trained on the local Apple GPU. [Training and data](../restricted_drill/performance/route_policy/README.md)
 
 \newpage
 
-## 4. What the move tree adds over strong baselines
+## 4. Does the move tree help finish the scramble?
 
-**Classical lookahead.** At each projected position, a hand-designed rule scores the corner and edge distances. For the four-rotation run, validation favored the larger of the two distances, with an extra tie-break based on the position after the first rotation. Working back from the leaves, it finds the cheapest continuation after paying its command cost and combines that value with the current estimate. Validation chooses the component weighting and tie-break. A second run permits six rotations, increasing the number of positions from 240 to 2,184. This tests what more search buys without learning messages.
+**Matched decision policies.** All four-rotation policies see the same 240 projected positions each time they choose a command. The *classical rule* works back up the tree, combining rotation cost with corner and edge distances. Validation selects its weights and tie-break. *Histogram Gradient Boosting* fits decision trees to each candidate’s ordered distances and branch summaries. We compared predicting the remaining cost and predicting a shortest first action. The *Action-Shared Multilayer Perceptron* concatenates all 40 positions below each first rotation and uses the same network for each branch (39,218 parameters). The graph has 30,314. To test its edges we retrained it after assigning children to different parents, preserving the degrees, input values and classical scores.
 
-**Histogram Gradient Boosting.** Each legal first command becomes a candidate with a binary label indicating whether it starts a shortest solve. Small decision trees are fitted in sequence, each correcting earlier predictions. The inputs include the ordered raw distances in the candidate’s subtree, level summaries and several classical scores. At inference, the highest-scoring legal candidate wins. The classifier can learn nonlinear combinations of the observations without propagating a feature from child to parent.
+**Full-solve test.** Take one recommended command at a time. Stop on a repeated board or after 24 commands. Within four commands of the goal, every method can use the same exact finishing table. We replay every returned sequence on all 54 stickers and compare its length with the exact minimum. Cases combine a physical board with one of four move rules.
 
-**Action-Shared Multilayer Perceptron.** Each first rotation has 40 nodes in its subtree, counting the first position itself. We concatenate their features in a fixed order and apply the same fully connected network to each candidate. This preserves branch membership and gives the perceptron access to every descendant. It has 39,218 trainable parameters. The move-tree graph has 30,314.
+| Method using separate corner and edge tables | Shortest, depth 7–11 (12,600) | Shortest, depth 12–14 (7,800) |
+|:--------------------------------------|------------:|-----------:|
+| Four-Macro Move-Tree Graph Neural Network | **8,644** | **319** |
+| Action-Shared Multilayer Perceptron | 7,616 | 262 |
+| Histogram Gradient Boosting | 7,410 | 215 |
+| Rewired graph | 6,650 | 144 |
+| Classical four-rotation rule | 6,444 | 141 |
+| Classical six-rotation rule | 9,160 | 320 |
+| Iterative Deepening A-Star Search, 240 positions per case | 10,379 | 393 |
+| Same search, graph’s total allowance per case | 12,403 | 3,034 |
 
-**Rewired graph.** We shift each column of children to different parents while preserving all node features, three children per parent, the original classical score and the graph’s parameter count. Training starts again with these connections. The comparison measures the effect of routing learned information along legal continuations.
+On the moderate panel the graph returned **8,898 complete solutions**, of which **8,644 were shortest**. For shortest solutions the gain was **8.16 percentage points** over the perceptron (95% paired interval 7.23–9.13), **9.79** over boosting (8.92–10.69), **15.83** over rewiring (14.81–16.85) and **17.46** over the matched classical rule (16.38–18.58). Intervals resample whole boards. Only one training seed was tested. [All sequences, failures and intervals](../restricted_drill/performance/route_policy/README.md)
 
-| First-move predictor | All 3,150 boards | 1,651 symmetry-disjoint boards |
-|:----------------------------------------|-------------:|-----------------:|
-| Four-Macro Move-Tree Graph Neural Network | **79.13%** | **68.31%** |
-| Action-Shared Multilayer Perceptron | 76.59% | 65.82% |
-| Histogram Gradient Boosting | 74.16% | 62.84% |
-| Rewired move tree | 68.60% | 57.21% |
-| Classical four-rotation lookahead | 63.65% | 52.59% |
-| Classical six-rotation lookahead | 77.79% | 68.23% |
+**What changes the ranking?** Six rotations expose 2,184 positions per recommendation. Iterative Deepening A-Star Search can revisit a choice and explore branches within increasing length limits. Given 240 pairs of piece-distance lookups per graph decision, pooled across a case, search found 12,403 shortest routes. The allowance measures lookups. Wall-clock costs can differ. On the harder panel the four-rotation graph found only 4.09% shortest routes. Section 5 changes the information available about the pieces.
 
-Each board contributes four decisions. Across the full test, the graph gained **2.55 percentage points** over the perceptron (95% paired interval 1.72–3.43), **4.98** over boosting (4.12–5.87), and **10.54** over rewiring (9.60–11.52). On symmetry-disjoint boards its lead over six-rotation classical search narrowed to 0.08 points (-1.61 to 1.77). [Paired results and subset analysis](../restricted_drill/performance/macro/assessments/cuda_paired.json)
-
-**One disagreement, checked by exact search.** The scramble was `R2 U2 R U' R U' R U' R' U' R'` (test row 122). For the solution, U2 costs one command and R2 costs two. The graph chose R, the only first move that permits a 12-command solution. The perceptron, boosted trees, rewired graph and four-rotation classical rule chose U2. Six-rotation search chose U. Either alternative requires at least 14 commands. The graph’s choice permits `R U R U R' U R' U R' U2 R R`, a shortest solution. [Test boards and reference paths](../restricted_drill/dataset/test.npz)
-
-On the deeper development boards the graph trained at depths 7–11 reached just **39.38%**, compared with **40.58%** for boosting. Looking ahead four rotations still leaves much of a deep solution unseen. This result motivated changing both the piece information and the training depths for the next experiment.
+**Why train on routes?** The original first-move graph chose a shortest opening on 79.13% of moderate cases (perceptron 76.59%, trees 74.16%, four-rotation rule 63.65%), but reached a shortest finish on only 628. Training on complete trajectories raised shortest finishes to 8,644 even as opening accuracy fell to 76.83%. The changes to examples, targets and training schedule were tested together.
 
 \newpage
 
@@ -208,4 +206,4 @@ The style score is mean log probability per turn under a separate evaluator trai
 
 All 48 face turns solve the scramble. A short-path solver answers a different practical question. Kociemba’s two-phase search first reaches a restricted set of positions, then finishes with a smaller set of moves. On the same 240 starts it averaged **20.8 turns**. In a separate 1.8-second CPU search per start, DeepCubeA solved 124/240 with a mean of 34.6 turns among successes. These search methods optimize short paths. The staged coach prioritizes recognizable instructions. [Full plan records](../temporal_planner/guided/physical.jsonl) · [Kociemba’s two-phase method](https://kociemba.org/cube.htm)
 
-**Conclusion.** The strongest graph-specific result is on the controlled first-turn task, where rewiring costs 10.54 points. On complete two-face solves, correct connections improve shortest-route counts relative to a matched classical rule. On ordinary competition scrambles, the graph improves imitation and yields complete plans, with smaller differences among the strongest planners. [Code, checkpoints and solutions](../restricted_drill/performance/README.md) · [Detailed experimental notes](technical_notes.md) · [Three-page summary](summary.pdf)
+**Conclusion.** The legal move tree improved shortest-route completion by 8.16 points over the perceptron on moderate drills. Classical backtracking was stronger overall. Richer piece tables narrowed the differences among learned solvers. [Code and solutions](../restricted_drill/performance/README.md) · [Three-page summary](summary.pdf)

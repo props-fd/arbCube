@@ -2,12 +2,13 @@
 
 Given a 3×3 competition scramble, this practice tool returns the starting grip, named stages, and every turn through to a solved cube. The revised Corner–Edge Pair Graph Neural Network reads the 20 movable pieces. A graph score, a move-frequency model learned from human recordings, and an exact cross-distance table guide a beam of legal stage continuations.
 
-[Academic report (PDF)](report/report.pdf) · [Illustrated article (HTML)](report/report.html) · [Executed notebook](tutorial.ipynb)
+[Full report (8 pages)](report/report.pdf) · [Short report (3 pages)](report/summary.pdf) · [Illustrated article (HTML)](report/report.html) · [Executed notebook](tutorial.ipynb)
 
 ## Where the graph adds value
 
 | Experiment | Matched result | Code and full sequences |
 |---|---|---|
+| Finish a two-face scramble one command at a time | On 12,600 moderate cases, 8,644 shortest solutions for the move-tree graph, 7,616 for the shared perceptron, 7,410 for boosting and 6,444 for the matched classical rule. Classical backtracking with the graph’s total piece-distance lookup allowance found 12,403. | [Training, comparison and complete sequences](restricted_drill/performance/route_policy/README.md) |
 | Choose the first move for a cross and pair with compact models | 6,492 official starts, one-turn lookahead: 60.30% physical piece graph, 59.21% rewired, 56.81% boosted trees and 55.50% MLP. At two turns, the graph produced a shortest entire opening on 456/1,000 versus 265 for the tuned classical rule, 418 for validation-tuned boosting and 436 for the MLP. | [Compact cubie interactions](cubie_relations/README.md) |
 | Choose a shortest move with four rotations of lookahead and generate full two-face solutions | On 12,600 decisions the move-tree graph reached 79.13%, the shared perceptron 76.59%, boosting 74.16%, and the classical rule 63.65%. On harder starts, the larger six-piece graph produced 7,317 shortest complete solutions out of 7,800, versus 7,209 for the matched classical rule. | [GPU experiments, full solutions and live solver](restricted_drill/performance/README.md) |
 | Choose a legal command that starts a shortest full two-face solve | 60.23% graph, 58.90% shared MLP, 58.72% boosting and 52.82% classical pattern scoring on 12,600 board–rule combinations. The graph-assisted planner produced 398/512 shortest full solutions, versus 381 for classical, 395 for boosting and 396 for the shared MLP. | [Restricted full-cube drill](restricted_drill/README.md) |
