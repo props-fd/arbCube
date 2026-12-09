@@ -1,0 +1,22 @@
+{
+  "boosted_paths_new_128.jsonl": {
+    "instances": 512,
+    "verified_routes": 400
+  },
+  "boosted_paths_original_64.jsonl": {
+    "instances": 256,
+    "verified_routes": 209
+  },
+  "full_routes.jsonl": {
+    "instances": 256,
+    "verified_routes": 656
+  },
+  "hybrid_paths_new_128.jsonl": {
+    "instances": 512,
+    "verified_routes": 2464
+  },
+  "hybrid_paths_original_64.jsonl": {
+    "instances": 256,
+    "verified_routes": 1276
+  }
+}

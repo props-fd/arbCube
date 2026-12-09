@@ -1,0 +1,14 @@
+{
+  "selection": "lower one-third original and two-thirds deeper validation cross entropy",
+  "candidates": [
+    [
+      0.4793464197256445,
+      "big_controls"
+    ],
+    [
+      0.4764086953383539,
+      "big_controls_reg"
+    ]
+  ],
+  "selected": "big_controls_reg"
+}

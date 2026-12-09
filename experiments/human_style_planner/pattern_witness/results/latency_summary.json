@@ -1,0 +1,316 @@
+{
+  "hardware": {
+    "Model Name": "MacBook Pro",
+    "Chip": "Apple M1 Pro",
+    "Total Number of Cores": "8 (6 performance and 2 efficiency)",
+    "Memory": "16 GB"
+  },
+  "host_os": "macOS-26.2-arm64-arm-64bit",
+  "python": "3.9.6",
+  "torch": "2.8.0",
+  "numpy": "2.0.2",
+  "node": "v25.9.0",
+  "torch_threads": 1,
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "runner": "Sequential CPU solves; each of four methods warmed once. Method order rotates by scramble.",
+  "warm_scope": "Parse scramble, project pieces, search, complete, verify, produce named instructions. Excludes warm-up, file reading, formatting/printing.",
+  "fresh_scope": "Unmodified CLI in fresh Python and Node processes, cached five-piece table, normal OS file cache. Includes process launch, imports, all model loading, parse, solve, verification, JSON output and exit. No build cost.",
+  "stage_timing": "Stage-loop wall times include skipped loops. other_completion_ms covers remaining completion, initial board, replay, validation and assembly.",
+  "warm_starts": 240,
+  "fresh_starts": 8,
+  "stages": [
+    "cross",
+    "pair",
+    "pair",
+    "pair",
+    "pair",
+    "oll",
+    "pll"
+  ],
+  "methods": {
+    "graph": {
+      "warm_ms": {
+        "total_ms": {
+          "mean": 16.756392175000038,
+          "median": 16.46422899999922,
+          "p95": 19.50734410000105,
+          "maximum": 31.41279100000105
+        },
+        "parse_state_ms": {
+          "mean": 0.04064824166663724,
+          "median": 0.039708500001012226,
+          "p95": 0.04500210000006888,
+          "maximum": 0.120415999999679
+        },
+        "opening_ms": {
+          "mean": 4.9614672083334,
+          "median": 4.731187499999567,
+          "p95": 6.691452050000412,
+          "maximum": 15.710834000000062
+        },
+        "completion_ms": {
+          "mean": 11.754276725000002,
+          "median": 11.671957999999538,
+          "p95": 13.141522899999945,
+          "maximum": 21.699999999999164
+        },
+        "cross_ms": {
+          "mean": 0.022755924999987947,
+          "median": 0.02247900000007519,
+          "p95": 0.028336049999611035,
+          "maximum": 0.04183300000004664
+        },
+        "pair_ms": {
+          "mean": 6.465637866666583,
+          "median": 6.379228999999986,
+          "p95": 7.376802950000194,
+          "maximum": 14.824917000000326
+        },
+        "oll_ms": {
+          "mean": 2.2514785041666387,
+          "median": 2.250416999999949,
+          "p95": 2.597633349999917,
+          "maximum": 3.2005840000000063
+        },
+        "pll_ms": {
+          "mean": 2.7229548541666273,
+          "median": 2.7195205000001277,
+          "p95": 3.0775827000001144,
+          "maximum": 3.7217919999994464
+        },
+        "other_completion_ms": {
+          "mean": 0.29144957500016516,
+          "median": 0.28618650000300505,
+          "p95": 0.360769800000682,
+          "maximum": 0.44462399999645186
+        }
+      },
+      "fresh_process_ms": {
+        "mean": 1382.6703802500006,
+        "median": 1350.9398539999966,
+        "p95": 1475.6221794000007,
+        "maximum": 1510.7870000000005
+      },
+      "stage_count_distribution": {
+        "6": 233,
+        "5": 7
+      },
+      "mean_turns": 54.9875,
+      "verified": 240
+    },
+    "classical": {
+      "warm_ms": {
+        "total_ms": {
+          "mean": 12.28088838333328,
+          "median": 12.278791499999997,
+          "p95": 13.764035699999864,
+          "maximum": 22.79154200000022
+        },
+        "parse_state_ms": {
+          "mean": 0.04054444166665302,
+          "median": 0.039812500000069306,
+          "p95": 0.04442114999978486,
+          "maximum": 0.08558400000069355
+        },
+        "opening_ms": {
+          "mean": 0.6031355833333585,
+          "median": 0.5677079999999446,
+          "p95": 0.8633708500000559,
+          "maximum": 1.1934580000003692
+        },
+        "completion_ms": {
+          "mean": 11.63720835833327,
+          "median": 11.648645499999333,
+          "p95": 13.053317000001563,
+          "maximum": 22.25595800000013
+        },
+        "cross_ms": {
+          "mean": 0.018494387500001912,
+          "median": 0.017354500000177353,
+          "p95": 0.024377049998935973,
+          "maximum": 0.037749999998837325
+        },
+        "pair_ms": {
+          "mean": 6.329566141666524,
+          "median": 6.33368650000099,
+          "p95": 7.234990450000578,
+          "maximum": 12.871332000000013
+        },
+        "oll_ms": {
+          "mean": 2.243216358333268,
+          "median": 2.249313000000086,
+          "p95": 2.58760420000006,
+          "maximum": 3.982082999999914
+        },
+        "pll_ms": {
+          "mean": 2.756074850000033,
+          "median": 2.734708500000238,
+          "p95": 3.1331353999998863,
+          "maximum": 4.690291999999818
+        },
+        "other_completion_ms": {
+          "mean": 0.28985662083344244,
+          "median": 0.28375149999915195,
+          "p95": 0.34471629999952563,
+          "maximum": 0.6796680000002979
+        }
+      },
+      "fresh_process_ms": {
+        "mean": 1377.9538336250014,
+        "median": 1380.5793959999999,
+        "p95": 1413.7153504500027,
+        "maximum": 1423.6526670000026
+      },
+      "stage_count_distribution": {
+        "6": 231,
+        "5": 9
+      },
+      "mean_turns": 55.13333333333333,
+      "verified": 240
+    },
+    "linear_classical": {
+      "warm_ms": {
+        "total_ms": {
+          "mean": 14.439348812499976,
+          "median": 13.707021000000097,
+          "p95": 15.86996284999993,
+          "maximum": 150.97437500000055
+        },
+        "parse_state_ms": {
+          "mean": 0.04064375833335854,
+          "median": 0.039854499999325554,
+          "p95": 0.04526459999949494,
+          "maximum": 0.12962500000002208
+        },
+        "opening_ms": {
+          "mean": 2.080906958333323,
+          "median": 1.9543124999998884,
+          "p95": 3.1017170000000256,
+          "maximum": 7.447333
+        },
+        "completion_ms": {
+          "mean": 12.317798095833295,
+          "median": 11.619750499999526,
+          "p95": 13.422641349999552,
+          "maximum": 143.4848330000005
+        },
+        "cross_ms": {
+          "mean": 0.023282395833364628,
+          "median": 0.019083500000016684,
+          "p95": 0.028340199999599133,
+          "maximum": 0.6861669999997932
+        },
+        "pair_ms": {
+          "mean": 6.602855358333364,
+          "median": 6.365685999999426,
+          "p95": 7.498277449998358,
+          "maximum": 55.65374999999939
+        },
+        "oll_ms": {
+          "mean": 2.4102751125000017,
+          "median": 2.2453124999999297,
+          "p95": 2.663112500000086,
+          "maximum": 24.129750000000172
+        },
+        "pll_ms": {
+          "mean": 2.985872212499976,
+          "median": 2.742500000000092,
+          "p95": 3.118921449999656,
+          "maximum": 62.818708
+        },
+        "other_completion_ms": {
+          "mean": 0.2955130166665885,
+          "median": 0.28510399999781555,
+          "p95": 0.34271409999977465,
+          "maximum": 1.1227089999996664
+        }
+      },
+      "fresh_process_ms": {
+        "mean": 1362.0162343750003,
+        "median": 1354.5664585000009,
+        "p95": 1405.1716061500042,
+        "maximum": 1413.4912080000036
+      },
+      "stage_count_distribution": {
+        "6": 232,
+        "5": 8
+      },
+      "mean_turns": 55.045833333333334,
+      "verified": 240
+    },
+    "full_data_classical": {
+      "warm_ms": {
+        "total_ms": {
+          "mean": 14.159793962499984,
+          "median": 13.617458499999735,
+          "p95": 15.74215269999992,
+          "maximum": 95.05304199999998
+        },
+        "parse_state_ms": {
+          "mean": 0.04093979583334092,
+          "median": 0.03964550000112865,
+          "p95": 0.044547299999853074,
+          "maximum": 0.15125000000004718
+        },
+        "opening_ms": {
+          "mean": 2.1051059166666395,
+          "median": 1.9438544999994534,
+          "p95": 2.8984124999997793,
+          "maximum": 17.71883299999999
+        },
+        "completion_ms": {
+          "mean": 12.013748250000004,
+          "median": 11.656395500000194,
+          "p95": 13.217016350000254,
+          "maximum": 77.22354200000048
+        },
+        "cross_ms": {
+          "mean": 0.02010019583327527,
+          "median": 0.01887500000019582,
+          "p95": 0.02568689999997708,
+          "maximum": 0.08029199999981529
+        },
+        "pair_ms": {
+          "mean": 6.452218520833269,
+          "median": 6.381437000000378,
+          "p95": 7.331671100000081,
+          "maximum": 21.66262499999938
+        },
+        "oll_ms": {
+          "mean": 2.2601644000000363,
+          "median": 2.250187499999612,
+          "p95": 2.663815200000108,
+          "maximum": 3.5162080000006313
+        },
+        "pll_ms": {
+          "mean": 2.985852954166637,
+          "median": 2.725812000000216,
+          "p95": 3.141383350000004,
+          "maximum": 60.519790999999046
+        },
+        "other_completion_ms": {
+          "mean": 0.29541217916678647,
+          "median": 0.2857310000001778,
+          "p95": 0.36174910000053007,
+          "maximum": 1.1735830000034753
+        }
+      },
+      "fresh_process_ms": {
+        "mean": 1353.989348874999,
+        "median": 1353.9439790000004,
+        "p95": 1375.7214812499992,
+        "maximum": 1379.5482499999991
+      },
+      "stage_count_distribution": {
+        "6": 233,
+        "5": 7
+      },
+      "mean_turns": 54.88333333333333,
+      "verified": 240
+    }
+  }
+}

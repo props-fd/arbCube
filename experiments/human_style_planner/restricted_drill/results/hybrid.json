@@ -1,0 +1,208 @@
+{
+  "original_64": {
+    "classical": {
+      "n": 256,
+      "solved": 201,
+      "shortest": 199,
+      "mean_expanded": 67.71875,
+      "mean_length_among_solved": 9.805970149253731
+    },
+    "linear": {
+      "n": 256,
+      "solved": 207,
+      "shortest": 206,
+      "mean_expanded": 64.46875,
+      "mean_length_among_solved": 9.830917874396135
+    },
+    "shared": {
+      "n": 256,
+      "solved": 205,
+      "shortest": 204,
+      "mean_expanded": 65.21875,
+      "mean_length_among_solved": 9.770731707317074
+    },
+    "graph": {
+      "n": 256,
+      "solved": 204,
+      "shortest": 204,
+      "mean_expanded": 65.65625,
+      "mean_length_among_solved": 9.75
+    },
+    "graph_first": {
+      "n": 256,
+      "solved": 203,
+      "shortest": 201,
+      "mean_expanded": 66.34375,
+      "mean_length_among_solved": 9.768472906403941
+    },
+    "graph_minus_shortest": {
+      "classical": [
+        0.01953125,
+        -0.01953125,
+        0.0546875
+      ],
+      "linear": [
+        -0.0078125,
+        -0.0390625,
+        0.0234375
+      ],
+      "shared": [
+        0.0,
+        -0.0234375,
+        0.0234375
+      ],
+      "graph_first": [
+        0.01171875,
+        -0.01171875,
+        0.0390625
+      ]
+    },
+    "graph_minus_solved": {
+      "classical": [
+        0.01171875,
+        -0.02734375,
+        0.05078125
+      ],
+      "linear": [
+        -0.01171875,
+        -0.046875,
+        0.0234375
+      ],
+      "shared": [
+        -0.00390625,
+        -0.03125,
+        0.01953125
+      ],
+      "graph_first": [
+        0.00390625,
+        -0.0234375,
+        0.03125
+      ]
+    },
+    "graph_minus_expanded": {
+      "classical": [
+        -2.0625,
+        -7.063281249999999,
+        3.0007812499999886
+      ],
+      "linear": [
+        1.1875,
+        -3.28125,
+        5.65625
+      ],
+      "shared": [
+        0.4375,
+        -2.71875,
+        3.78125
+      ],
+      "graph_first": [
+        -0.6875,
+        -4.250781249999999,
+        2.59375
+      ]
+    }
+  },
+  "new_128": {
+    "classical": {
+      "n": 512,
+      "solved": 385,
+      "shortest": 381,
+      "mean_expanded": 73.4375,
+      "mean_length_among_solved": 9.953246753246754
+    },
+    "linear": {
+      "n": 512,
+      "solved": 384,
+      "shortest": 380,
+      "mean_expanded": 73.828125,
+      "mean_length_among_solved": 9.971354166666666
+    },
+    "shared": {
+      "n": 512,
+      "solved": 401,
+      "shortest": 396,
+      "mean_expanded": 69.671875,
+      "mean_length_among_solved": 10.072319201995013
+    },
+    "graph": {
+      "n": 512,
+      "solved": 399,
+      "shortest": 398,
+      "mean_expanded": 69.3125,
+      "mean_length_among_solved": 9.924812030075188
+    },
+    "graph_first": {
+      "n": 512,
+      "solved": 383,
+      "shortest": 380,
+      "mean_expanded": 73.59375,
+      "mean_length_among_solved": 9.885117493472585
+    },
+    "graph_minus_shortest": {
+      "classical": [
+        0.033203125,
+        0.009765625,
+        0.05864257812499929
+      ],
+      "linear": [
+        0.03515625,
+        0.0078125,
+        0.064453125
+      ],
+      "shared": [
+        0.00390625,
+        -0.013671875,
+        0.021484375
+      ],
+      "graph_first": [
+        0.03515625,
+        0.01171875,
+        0.05859375
+      ]
+    },
+    "graph_minus_solved": {
+      "classical": [
+        0.02734375,
+        0.001953125,
+        0.052734375
+      ],
+      "linear": [
+        0.029296875,
+        0.001953125,
+        0.056640625
+      ],
+      "shared": [
+        -0.00390625,
+        -0.0234375,
+        0.013671875
+      ],
+      "graph_first": [
+        0.03125,
+        0.0078125,
+        0.0546875
+      ]
+    },
+    "graph_minus_expanded": {
+      "classical": [
+        -4.125,
+        -7.546875,
+        -0.875
+      ],
+      "linear": [
+        -4.515625,
+        -8.344140625,
+        -0.8121093750000057
+      ],
+      "shared": [
+        -0.359375,
+        -2.65625,
+        2.0003906249999943
+      ],
+      "graph_first": [
+        -4.28125,
+        -7.34375,
+        -1.296875
+      ]
+    }
+  }
+}

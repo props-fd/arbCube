@@ -1,0 +1,181 @@
+{
+  "methods": [
+    "wide_shared",
+    "wide_large_shared",
+    "balanced_shared",
+    "depth_shared",
+    "macro_shared"
+  ],
+  "weights": {
+    "wide_shared": 0.1219988406900343,
+    "wide_large_shared": 0.8780011593099658,
+    "balanced_shared": 4.20128341838133e-18,
+    "depth_shared": 0.0,
+    "macro_shared": 0.0
+  },
+  "temperatures": {
+    "wide_shared": 1.0,
+    "wide_large_shared": 1.0,
+    "balanced_shared": 1.1813604128656459,
+    "depth_shared": 1.1813604128656459,
+    "macro_shared": 2.718281828459045
+  },
+  "selection": "Equal weight to original and depth-expanded validation mean cross entropy. Temperature calibrated on validation, then fit nonnegative mixture.",
+  "panels": {
+    "validation": {
+      "correct": 9692,
+      "accuracy": 1.0,
+      "paired_against": {
+        "wide_shared": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wide_large_shared": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "balanced_shared": [
+          0.0070160957490713995,
+          0.005262071811803549,
+          0.008976475443664879
+        ],
+        "depth_shared": [
+          0.0252785802723896,
+          0.021254643004539827,
+          0.029405695418902186
+        ],
+        "macro_shared": [
+          0.22255468427569128,
+          0.20965486999587288,
+          0.2353487412298803
+        ]
+      }
+    },
+    "hard_val": {
+      "correct": 5370,
+      "accuracy": 0.8390625,
+      "paired_against": {
+        "wide_shared": [
+          0.00984375,
+          0.00375,
+          0.01625
+        ],
+        "wide_large_shared": [
+          -0.000625,
+          -0.00265625,
+          0.00140625
+        ],
+        "balanced_shared": [
+          0.32203125,
+          0.30515625,
+          0.33891015625
+        ],
+        "depth_shared": [
+          0.331875,
+          0.31421875,
+          0.34891015624999994
+        ],
+        "macro_shared": [
+          0.425625,
+          0.4071875,
+          0.44515625
+        ]
+      }
+    },
+    "test": {
+      "correct": 12600,
+      "accuracy": 1.0,
+      "paired_against": {
+        "wide_shared": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wide_large_shared": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "balanced_shared": [
+          0.006904761904761905,
+          0.005317460317460317,
+          0.00865079365079365
+        ],
+        "depth_shared": [
+          0.024761904761904763,
+          0.02134920634920635,
+          0.028253968253968254
+        ],
+        "macro_shared": [
+          0.23412698412698413,
+          0.22246031746031747,
+          0.2457936507936508
+        ]
+      }
+    },
+    "hard_panel": {
+      "correct": 4397,
+      "accuracy": 0.9160416666666666,
+      "paired_against": {
+        "wide_shared": [
+          0.0027083333333333334,
+          -0.0022916666666666667,
+          0.0077083333333333335
+        ],
+        "wide_large_shared": [
+          -0.0004166666666666667,
+          -0.001875,
+          0.0010416666666666667
+        ],
+        "balanced_shared": [
+          0.3720833333333333,
+          0.353125,
+          0.3908333333333333
+        ],
+        "depth_shared": [
+          0.40166666666666667,
+          0.38311979166666665,
+          0.420625
+        ],
+        "macro_shared": [
+          0.514375,
+          0.49395833333333333,
+          0.5352135416666666
+        ]
+      }
+    },
+    "confirmation": {
+      "correct": 7104,
+      "accuracy": 0.9107692307692308,
+      "paired_against": {
+        "wide_shared": [
+          0.004743589743589744,
+          0.0008974358974358974,
+          0.00858974358974359
+        ],
+        "wide_large_shared": [
+          0.0003846153846153846,
+          -0.0008974358974358974,
+          0.0015384615384615385
+        ],
+        "balanced_shared": [
+          0.37333333333333335,
+          0.3594839743589744,
+          0.38769230769230767
+        ],
+        "depth_shared": [
+          0.3844871794871795,
+          0.3696153846153846,
+          0.3992307692307692
+        ],
+        "macro_shared": [
+          0.5060256410256411,
+          0.4896153846153846,
+          0.5225641025641026
+        ]
+      }
+    }
+  }
+}

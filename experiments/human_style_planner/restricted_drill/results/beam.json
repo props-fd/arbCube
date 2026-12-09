@@ -1,0 +1,30 @@
+{
+  "classical": {
+    "n": 256,
+    "solved": 197,
+    "shortest": 196,
+    "mean_solved_commands": 9.746192893401016,
+    "mean_expanded": 88.86328125
+  },
+  "linear": {
+    "n": 256,
+    "solved": 200,
+    "shortest": 199,
+    "mean_solved_commands": 9.745,
+    "mean_expanded": 87.4375
+  },
+  "shared": {
+    "n": 256,
+    "solved": 3,
+    "shortest": 1,
+    "mean_solved_commands": 13.666666666666666,
+    "mean_expanded": 180.98046875
+  },
+  "graph": {
+    "n": 256,
+    "solved": 0,
+    "shortest": 0,
+    "mean_solved_commands": null,
+    "mean_expanded": 182.0
+  }
+}

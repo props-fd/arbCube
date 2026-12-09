@@ -1,0 +1,17 @@
+{
+  "dual/data/test.npz": "89fdd7afd0e62e4e0f7d891dd1415fe957b5db114f56ad5823fa25ad2e64f437",
+  "dual/data/train.npz": "aaad3353b41099f62004ee2b06c5e9c817ccb52ec3bbbaeaefdfddf380d13c4c",
+  "dual/data/validation.npz": "071b7e53e303f42d589ae85733344d300724f39efe493ced0d0e10bc127978b0",
+  "dual/dual_model.py": "efd0d622aebeba2c331b90f56327f1c0092b56228c84ef07489b3fa2fdfaf940",
+  "dual/worker.py": "b8bd154e7a02408d6777edd68986565a2ff18a814f4703431956fb627d69d6a1",
+  "macro/data/test.npz": "b7c998a2079635b5c1d033998b490f92d35b294036dbd0fc1ff6873636b2dbfb",
+  "macro/data/train.npz": "fd3cd09caf30f707f3771b1c2637e9b08ab5ed26a581f9c89cf450f657acafc8",
+  "macro/data/validation.npz": "c15d4509e07d70fe259a43ea1bc3547bfa585b138aff97d484731821c387f037",
+  "macro/train_macro.py": "58e35e2dd58a72b86128677a034d26fef20feddd6baad945990ffa88eb7ec0e2",
+  "mixed/data2/schema.json": "bbfcced1d2b47f00dca1ea4583c7f5f3b0ec1fdcbdad3864a759ef6a8cda222c",
+  "mixed/data2/test.npz": "8c8aba1cec17c7625bf562b7082364172608c3a67f9950f567937d98d78022de",
+  "mixed/data2/train.npz": "711b7471455c74024be30fa8de28176de342cb18aab8729fbac99e1b33fd5576",
+  "mixed/data2/validation.npz": "8d8ae3942002e6c118b68e36051f0cd7d86fae8388c226661ece8092ed45d801",
+  "mixed/model.py": "100897c071101b38f83096b9d75d99d129d7663b0300a1719ade4b5d29ec790e",
+  "mixed/run.py": "6b9fb5a0c94004b2eb9fc4c15a307bea96feb15b7fe83029c54bb2a3f061b337"
+}

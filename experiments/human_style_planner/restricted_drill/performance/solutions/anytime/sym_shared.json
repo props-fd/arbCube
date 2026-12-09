@@ -1,0 +1,55 @@
+{
+  "validation": {
+    "32": [
+      {
+        "weight": 0,
+        "shortest": 256,
+        "solved": 256,
+        "evaluated": 256,
+        "expanded": 23.109375
+      },
+      {
+        "weight": 0.25,
+        "shortest": 256,
+        "solved": 256,
+        "evaluated": 256,
+        "expanded": 23.125
+      },
+      {
+        "weight": 0.75,
+        "shortest": 256,
+        "solved": 256,
+        "evaluated": 256,
+        "expanded": 23.28515625
+      },
+      {
+        "weight": 1.5,
+        "shortest": 256,
+        "solved": 256,
+        "evaluated": 256,
+        "expanded": 23.33984375
+      },
+      {
+        "weight": 3.0,
+        "shortest": 256,
+        "solved": 256,
+        "evaluated": 256,
+        "expanded": 23.3515625
+      }
+    ]
+  },
+  "harder": {
+    "32": [
+      {
+        "weight": 0,
+        "shortest": 2706,
+        "solved": 2706,
+        "evaluated": 4800,
+        "expanded": 31.919166666666666
+      }
+    ]
+  },
+  "selected_weights": {
+    "32": 0
+  }
+}

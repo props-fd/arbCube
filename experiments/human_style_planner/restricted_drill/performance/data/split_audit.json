@@ -1,0 +1,45 @@
+{
+  "orbit_intersections": {
+    "hard_val": {
+      "train": 0,
+      "validation": 0,
+      "test": 0,
+      "hard_panel": 0
+    },
+    "hard_train": {
+      "train": 0,
+      "validation": 0,
+      "test": 0,
+      "hard_panel": 0,
+      "hard_val": 0
+    },
+    "confirmation": {
+      "train": 0,
+      "validation": 0,
+      "test": 0,
+      "hard_panel": 0,
+      "hard_val": 0,
+      "hard_train": 0
+    },
+    "extra_far": {
+      "train": 0,
+      "validation": 0,
+      "test": 0,
+      "hard_panel": 0,
+      "hard_val": 0,
+      "hard_train": 0,
+      "confirmation": 0
+    }
+  },
+  "distinct_orbits": {
+    "train": 14245,
+    "validation": 2311,
+    "test": 2968,
+    "hard_panel": 1200,
+    "hard_val": 1600,
+    "hard_train": 18000,
+    "confirmation": 1950,
+    "extra_far": 36000
+  },
+  "verified_new_complete_routes": 235000
+}

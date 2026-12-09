@@ -1,0 +1,25 @@
+{
+  "sample_frozen": "735aa868d60a5f112f5bd6a9b8e82fb8a018637effe339ca6d5110426d436611",
+  "generated_before_scoring": {
+    "manifest_sha256": "735aa868d60a5f112f5bd6a9b8e82fb8a018637effe339ca6d5110426d436611",
+    "core_settings_sha256": "4508d43328d8c85074352b9c9da2a0162d6d0e69cc1ac9179f93d5e54e783be6",
+    "score_implementation_sha256": "a5e1ce8384ab46fee27f2e2a4b17aec821dd327c9d6c45ab2972692a47c703ae",
+    "normalized_search_selection_sha256": "5f83172eeaed41b76d08cc0589fd3b7c4f548d0174116a2392eeba84c2e5115c",
+    "timestamp_utc": "2026-12-09T04:31:38+00:00"
+  },
+  "timing": "Baseline and normalized planner trajectories were generated while the new neural policies trained. Aggregate fresh style scores were withheld from the model and search teams during checkpoint and hyperparameter selection. Canonical-versus-emitted handling was checked on old development cases before any aggregate fresh comparisons.",
+  "checkpoint_lock": {
+    "time_utc": "2026-12-09T04:32:06+00:00",
+    "additional_prespecified_benchmarks": {
+      "cubie_tree_g0": "piece-aware XGBoost, original tree weights beta 8, gamma 0",
+      "cubie_tree_g2": "piece-aware XGBoost, original graph weights beta 8, gamma 2",
+      "mean_cubie": "cubie_graph with validation-frozen search-extension normalization",
+      "mean_rewired": "cubie_rewired with validation-frozen search-extension normalization"
+    },
+    "outcomes_observed_at_lock": false,
+    "sha256": {
+      "cubie_graph.pt": "0235b7b2d7bc76608d9e27bca3f4998d6a157351a6a421a8ad12ba056bae5499",
+      "cubie_rewired.pt": "3dc1871ec890f6bbee438b976e1327c8a97a4278287e29c5083acd06193d772b"
+    }
+  }
+}

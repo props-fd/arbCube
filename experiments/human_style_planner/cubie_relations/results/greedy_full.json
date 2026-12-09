@@ -1,0 +1,32 @@
+{
+  "v_graph": {
+    "solved": 240,
+    "greedy_completed": 225,
+    "mean_full_turns": 57.3625,
+    "mean_full_turns_greedy_completed": 57.46222222222222
+  },
+  "v_mlp": {
+    "solved": 240,
+    "greedy_completed": 223,
+    "mean_full_turns": 57.15833333333333,
+    "mean_full_turns_greedy_completed": 57.152466367713004
+  },
+  "trees": {
+    "solved": 240,
+    "greedy_completed": 219,
+    "mean_full_turns": 56.6875,
+    "mean_full_turns_greedy_completed": 56.730593607305934
+  },
+  "small_rule": {
+    "solved": 240,
+    "greedy_completed": 176,
+    "mean_full_turns": 57.15416666666667,
+    "mean_full_turns_greedy_completed": 57.92045454545455
+  },
+  "two_ply_rule": {
+    "solved": 240,
+    "greedy_completed": 228,
+    "mean_full_turns": 56.65833333333333,
+    "mean_full_turns_greedy_completed": 56.80263157894737
+  }
+}

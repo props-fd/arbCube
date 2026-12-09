@@ -1,0 +1,7 @@
+{
+  "independent_bfs_depth": 4,
+  "distinct_bfs_states": 23673,
+  "sampled_verified_labels": 2001,
+  "seed": 784,
+  "verified_entire_action_set": true
+}

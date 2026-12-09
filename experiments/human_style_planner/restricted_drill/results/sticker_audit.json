@@ -1,0 +1,22 @@
+[
+  {
+    "grammar": 0,
+    "sticker_states_through_depth_6": 575,
+    "move_sets_checked": 222
+  },
+  {
+    "grammar": 1,
+    "sticker_states_through_depth_6": 1069,
+    "move_sets_checked": 384
+  },
+  {
+    "grammar": 2,
+    "sticker_states_through_depth_6": 1069,
+    "move_sets_checked": 384
+  },
+  {
+    "grammar": 3,
+    "sticker_states_through_depth_6": 2184,
+    "move_sets_checked": 702
+  }
+]

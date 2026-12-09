@@ -1,0 +1,4 @@
+graph 7568 / 12600   CPU replay discrepancies 0 max logit difference 0.0
+rewired 7143 / 12600   CPU replay discrepancies 0 max logit difference 0.0
+shared 7463 / 12600   CPU replay discrepancies 0 max logit difference 0.0
+Verified predictions, CUDA evidence, data, checkpoints, and paired intervals.

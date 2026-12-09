@@ -1,0 +1,53 @@
+{
+  "selected_tree_beta": 0.35,
+  "panels": {
+    "extra": {
+      "validation_tuned_tree": {
+        "shortest": 418,
+        "solved16": 1000,
+        "graph_minus_shortest": {
+          "delta": 0.038,
+          "ci": [
+            0.008964143426294821,
+            0.06653426017874876
+          ]
+        }
+      },
+      "three_ply_classical": {
+        "shortest": 475,
+        "solved16": 993,
+        "graph_minus_shortest": {
+          "delta": -0.019,
+          "ci": [
+            -0.052527910685805417,
+            0.014910536779324055
+          ]
+        }
+      }
+    },
+    "official": {
+      "validation_tuned_tree": {
+        "shortest": 86,
+        "solved16": 240,
+        "graph_minus_shortest": {
+          "delta": 0.016666666666666666,
+          "ci": [
+            -0.04583333333333333,
+            0.07916666666666666
+          ]
+        }
+      },
+      "three_ply_classical": {
+        "shortest": 98,
+        "solved16": 236,
+        "graph_minus_shortest": {
+          "delta": -0.03333333333333333,
+          "ci": [
+            -0.1,
+            0.0375
+          ]
+        }
+      }
+    }
+  }
+}

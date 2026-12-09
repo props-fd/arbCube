@@ -1,0 +1,20 @@
+{
+  "graph": {
+    "k": 64,
+    "temperature": 0.015,
+    "weight": 0.26,
+    "validation_nll": 0.7381934124011529
+  },
+  "classical": {
+    "k": 64,
+    "temperature": 0.05,
+    "weight": 0.04,
+    "validation_nll": 0.7562249088166006
+  },
+  "rewired": {
+    "k": 64,
+    "temperature": 0.015,
+    "weight": 0.22,
+    "validation_nll": 0.7390654727140824
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "validation": [
+    {
+      "epoch": 1,
+      "val_nll": 0.9670659899711609,
+      "val_accuracy": 0.69873046875
+    },
+    {
+      "epoch": 2,
+      "val_nll": 0.9031612873077393,
+      "val_accuracy": 0.7171630859375
+    },
+    {
+      "epoch": 3,
+      "val_nll": 0.8563665151596069,
+      "val_accuracy": 0.7359619140625
+    },
+    {
+      "epoch": 4,
+      "val_nll": 0.8296801447868347,
+      "val_accuracy": 0.743896484375
+    },
+    {
+      "epoch": 5,
+      "val_nll": 0.8184539675712585,
+      "val_accuracy": 0.751708984375
+    },
+    {
+      "epoch": 6,
+      "val_nll": 0.7998477220535278,
+      "val_accuracy": 0.75830078125
+    },
+    {
+      "epoch": 7,
+      "val_nll": 0.7936578989028931,
+      "val_accuracy": 0.760986328125
+    }
+  ],
+  "seed": 91,
+  "kind": "flat",
+  "width": 24,
+  "training_cases": 283146,
+  "parameters": 358543,
+  "iterations": 2583,
+  "device": "mps:0",
+  "gpu": "mps:0",
+  "gradient_device": "mps:0",
+  "optimizer_state_device": "mps:0",
+  "seconds": 228.956488416
+}

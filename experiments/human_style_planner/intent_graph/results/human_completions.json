@@ -1,0 +1,53 @@
+{
+  "graph": {
+    "matched": 158,
+    "completed": 240,
+    "mean_generated_turns": 50.333333333333336
+  },
+  "shared": {
+    "matched": 150,
+    "completed": 240,
+    "mean_generated_turns": 50.44583333333333
+  },
+  "flat": {
+    "matched": 161,
+    "completed": 240,
+    "mean_generated_turns": 50.420833333333334
+  },
+  "rewired": {
+    "matched": 163,
+    "completed": 240,
+    "mean_generated_turns": 50.270833333333336
+  },
+  "lookup": {
+    "matched": 160,
+    "completed": 240,
+    "mean_generated_turns": 50.47083333333333
+  },
+  "tree": {
+    "matched": 164,
+    "completed": 240,
+    "mean_generated_turns": 50.53333333333333
+  },
+  "residual graph": {
+    "matched": 161,
+    "completed": 240,
+    "mean_generated_turns": 50.641666666666666
+  },
+  "residual shared": {
+    "matched": 163,
+    "completed": 240,
+    "mean_generated_turns": 50.516666666666666
+  },
+  "residual rewired": {
+    "matched": 162,
+    "completed": 240,
+    "mean_generated_turns": 50.604166666666664
+  },
+  "residual flat": {
+    "matched": 164,
+    "completed": 240,
+    "mean_generated_turns": 50.53333333333333
+  },
+  "athlete_count": 32
+}

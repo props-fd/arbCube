@@ -1,0 +1,28 @@
+{
+  "protocol_version": 1,
+  "description": "Solve an entire two-adjacent-face scramble. U, U', R, R' always cost one. Only the half turns enabled by the two dataset bits are available as single commands. All four grammars remain reversible.",
+  "unit": "single canonical full cube state; all four grammars of the same board assigned to the same split",
+  "strata": "Balanced over the board's minimum 6-action command depth 7 through 11. The intersection must have exact distances to goal under all four grammars, with a per-grammar reverse-BFS cap of 13.",
+  "seed": 712391,
+  "boards_per_depth": {
+    "train": 4000,
+    "validation": 500,
+    "test": 650
+  },
+  "selection": "Use validation summed cross entropy over uniformly weighted optimal commands. Model configs, including classical weight sweep, selected by validation. Score each selected architecture once on test after freezing selections.",
+  "controls": [
+    "two-ply min of max pattern distances plus validation-tuned tie breakers",
+    "fitted linear logistic aggregation on identical tree",
+    "flat MLP",
+    "action-shared MLP",
+    "tree messages",
+    "routed-parent permutation control"
+  ],
+  "outcomes": [
+    "top-one valid shortest first command",
+    "paired bootstrap clustered by underlying board",
+    "full-route sticker replay"
+  ],
+  "known_limitation": "A two-adjacent-face move grammar represents a finger-trick exercise. Command restrictions have no measured physical timing or individual ergonomic calibration.",
+  "pretest_amendment": "A width-80 shared MLP is included as a parameter-matched control against the width-48 graph, before any test scores were viewed. The validation metric and held boards are unchanged."
+}

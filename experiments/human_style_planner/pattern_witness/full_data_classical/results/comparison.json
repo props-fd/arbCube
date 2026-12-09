@@ -1,0 +1,245 @@
+{
+  "selected_graph": "graph_24_199999_438",
+  "panels": {
+    "extra": {
+      "all": {
+        "n": 6492,
+        "groups": 4757,
+        "cluster_by": "competition",
+        "correct": {
+          "selected": 6264,
+          "neural_loss_matched": 6264,
+          "graph": 6331
+        },
+        "graph_minus": {
+          "selected": {
+            "delta": 0.010320394331484904,
+            "ci": [
+              0.006158536130194749,
+              0.014701490856679576
+            ]
+          },
+          "neural_loss_matched": {
+            "delta": 0.010320394331484904,
+            "ci": [
+              0.006158536130194749,
+              0.014701490856679576
+            ]
+          }
+        }
+      },
+      "distance8plus": {
+        "n": 5048,
+        "groups": 3929,
+        "cluster_by": "competition",
+        "correct": {
+          "selected": 4820,
+          "neural_loss_matched": 4820,
+          "graph": 4887
+        },
+        "graph_minus": {
+          "selected": {
+            "delta": 0.013272583201267828,
+            "ci": [
+              0.007771982012394352,
+              0.018927460508113333
+            ]
+          },
+          "neural_loss_matched": {
+            "delta": 0.013272583201267828,
+            "ci": [
+              0.007771982012394352,
+              0.018927460508113333
+            ]
+          }
+        }
+      },
+      "distance9plus": {
+        "n": 1406,
+        "groups": 1292,
+        "cluster_by": "competition",
+        "correct": {
+          "selected": 1303,
+          "neural_loss_matched": 1303,
+          "graph": 1340
+        },
+        "graph_minus": {
+          "selected": {
+            "delta": 0.02631578947368421,
+            "ci": [
+              0.012765731260461119,
+              0.03977485037204785
+            ]
+          },
+          "neural_loss_matched": {
+            "delta": 0.02631578947368421,
+            "ci": [
+              0.012765731260461119,
+              0.03977485037204785
+            ]
+          }
+        }
+      }
+    },
+    "official": {
+      "all": {
+        "n": 240,
+        "groups": 240,
+        "cluster_by": "competition",
+        "correct": {
+          "selected": 235,
+          "neural_loss_matched": 235,
+          "graph": 238
+        },
+        "graph_minus": {
+          "selected": {
+            "delta": 0.0125,
+            "ci": [
+              -0.008333333333333333,
+              0.03333333333333333
+            ]
+          },
+          "neural_loss_matched": {
+            "delta": 0.0125,
+            "ci": [
+              -0.008333333333333333,
+              0.03333333333333333
+            ]
+          }
+        }
+      },
+      "distance8plus": {
+        "n": 193,
+        "groups": 193,
+        "cluster_by": "competition",
+        "correct": {
+          "selected": 188,
+          "neural_loss_matched": 188,
+          "graph": 191
+        },
+        "graph_minus": {
+          "selected": {
+            "delta": 0.015544041450777202,
+            "ci": [
+              -0.010362694300518135,
+              0.04145077720207254
+            ]
+          },
+          "neural_loss_matched": {
+            "delta": 0.015544041450777202,
+            "ci": [
+              -0.010362694300518135,
+              0.04145077720207254
+            ]
+          }
+        }
+      },
+      "distance9plus": {
+        "n": 54,
+        "groups": 54,
+        "cluster_by": "competition",
+        "correct": {
+          "selected": 51,
+          "neural_loss_matched": 51,
+          "graph": 53
+        },
+        "graph_minus": {
+          "selected": {
+            "delta": 0.037037037037037035,
+            "ci": [
+              -0.037037037037037035,
+              0.1111111111111111
+            ]
+          },
+          "neural_loss_matched": {
+            "delta": 0.037037037037037035,
+            "ci": [
+              -0.037037037037037035,
+              0.1111111111111111
+            ]
+          }
+        }
+      }
+    },
+    "uniform": {
+      "all": {
+        "n": 12000,
+        "groups": 12000,
+        "cluster_by": "state",
+        "correct": {
+          "selected": 11590,
+          "neural_loss_matched": 11590,
+          "graph": 11676
+        },
+        "graph_minus": {
+          "selected": {
+            "delta": 0.007166666666666667,
+            "ci": [
+              0.004083333333333333,
+              0.01025
+            ]
+          },
+          "neural_loss_matched": {
+            "delta": 0.007166666666666667,
+            "ci": [
+              0.004083333333333333,
+              0.01025
+            ]
+          }
+        }
+      },
+      "distance8plus": {
+        "n": 9452,
+        "groups": 9452,
+        "cluster_by": "state",
+        "correct": {
+          "selected": 9046,
+          "neural_loss_matched": 9046,
+          "graph": 9133
+        },
+        "graph_minus": {
+          "selected": {
+            "delta": 0.009204401184934406,
+            "ci": [
+              0.005289885738468049,
+              0.013224714346170122
+            ]
+          },
+          "neural_loss_matched": {
+            "delta": 0.009204401184934406,
+            "ci": [
+              0.005289885738468049,
+              0.013224714346170122
+            ]
+          }
+        }
+      },
+      "distance9plus": {
+        "n": 2705,
+        "groups": 2705,
+        "cluster_by": "state",
+        "correct": {
+          "selected": 2540,
+          "neural_loss_matched": 2540,
+          "graph": 2563
+        },
+        "graph_minus": {
+          "selected": {
+            "delta": 0.008502772643253234,
+            "ci": [
+              -0.0014787430683918669,
+              0.018484288354898338
+            ]
+          },
+          "neural_loss_matched": {
+            "delta": 0.008502772643253234,
+            "ci": [
+              -0.0014787430683918669,
+              0.018484288354898338
+            ]
+          }
+        }
+      }
+    }
+  }
+}

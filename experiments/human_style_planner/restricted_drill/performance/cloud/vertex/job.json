@@ -1,0 +1,19 @@
+{
+  "name": "projects/880844786042/locations/us-central1/customJobs/5524513980694921216",
+  "displayName": "arbcube-three-graph-architectures",
+  "createTime": "2026-12-09T07:33:05.875330Z",
+  "startTime": "2026-12-09T07:39:04Z",
+  "endTime": "2026-12-09T07:46:38Z",
+  "state": "JOB_STATE_SUCCEEDED",
+  "machineSpec": {
+    "acceleratorCount": 1,
+    "acceleratorType": "NVIDIA_TESLA_T4",
+    "machineType": "n1-standard-4"
+  },
+  "scheduling": {
+    "disableRetries": true,
+    "strategy": "SPOT",
+    "timeout": "2700s"
+  },
+  "replicaCount": "1"
+}

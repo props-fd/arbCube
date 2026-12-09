@@ -1,0 +1,42 @@
+{
+  "official_scrambles": 240,
+  "distinct_competitions": 240,
+  "no_pending_pair": 0,
+  "eligible_targets": 960,
+  "verified_target_candidates": 960,
+  "graph_plans_verified": 240,
+  "mean_cross_turns": 4.791666666666667,
+  "mean_face_turns": {
+    "graph": 57.025,
+    "shortest_first_pair": 57.0,
+    "shortest_full_candidate": 53.25833333333333
+  },
+  "graph_minus_baseline_turns": {
+    "shortest_first_pair": [
+      0.025,
+      -0.5291666666666667,
+      0.5708333333333333
+    ],
+    "shortest_full_candidate": [
+      3.7666666666666666,
+      3.2457291666666666,
+      4.325
+    ]
+  },
+  "comparison_counts": {
+    "shortest_first_pair": {
+      "graph_shorter": 56,
+      "equal": 118,
+      "graph_longer": 66
+    },
+    "shortest_full_candidate": {
+      "graph_shorter": 0,
+      "equal": 83,
+      "graph_longer": 157
+    }
+  },
+  "median_all_candidate_seconds": 0.06901208350000054,
+  "verification": "Every candidate and graph path replayed with the independent sticker simulator.",
+  "comparator": "Shortest first macro breaks ties lexicographically on the macro then target index. The shortest full candidate is a hindsight length bound within the same candidate pool.",
+  "domain": "Official benchmark scrambles do not have a human pair label. This evaluates legal standalone solves and turn count."
+}

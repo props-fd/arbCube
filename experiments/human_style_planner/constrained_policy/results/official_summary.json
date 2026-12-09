@@ -1,0 +1,452 @@
+{
+  "selected": {
+    "leaf_graph": "leaf_graph_24_1_311",
+    "leaf_flat": "leaf_flat_24_1_311",
+    "graph": "tree_12_0_311",
+    "rewired": "rewired_24_1_311",
+    "sorted": "sorted_48_1_311",
+    "leaf_sorted": "leaf_sorted_48_1_311",
+    "shared": "shared_48_1_311",
+    "flat": "flat_24_1_311",
+    "leaf_shared": "leaf_shared_24_1_311",
+    "leaf_rewired": "leaf_rewired_24_1_311"
+  },
+  "methods": {
+    "graph": {
+      "n": 240,
+      "optimal": 166,
+      "reached": 240,
+      "first": 194,
+      "hard_n": 54,
+      "hard_optimal": 30,
+      "mean_success_turns": 8.420833333333333,
+      "paired_optimal": [
+        0.03333333333333333,
+        -0.0125,
+        0.07916666666666666
+      ],
+      "paired_first": [
+        0.004166666666666667,
+        -0.029166666666666667,
+        0.0375
+      ]
+    },
+    "leaf_graph": {
+      "n": 240,
+      "optimal": 174,
+      "reached": 240,
+      "first": 195,
+      "hard_n": 54,
+      "hard_optimal": 34,
+      "mean_success_turns": 8.370833333333334,
+      "paired_optimal": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_first": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "leaf_rule": {
+      "n": 240,
+      "optimal": 177,
+      "reached": 240,
+      "first": 195,
+      "hard_n": 54,
+      "hard_optimal": 39,
+      "mean_success_turns": 8.316666666666666,
+      "paired_optimal": [
+        -0.0125,
+        -0.04583333333333333,
+        0.020833333333333332
+      ],
+      "paired_first": [
+        0.0,
+        -0.020833333333333332,
+        0.020833333333333332
+      ]
+    },
+    "leaf_boosted": {
+      "n": 240,
+      "optimal": 166,
+      "reached": 240,
+      "first": 190,
+      "hard_n": 54,
+      "hard_optimal": 30,
+      "mean_success_turns": 8.479166666666666,
+      "paired_optimal": [
+        0.03333333333333333,
+        0.0,
+        0.06666666666666667
+      ],
+      "paired_first": [
+        0.020833333333333332,
+        -0.004166666666666667,
+        0.05
+      ]
+    },
+    "leaf_flat": {
+      "n": 240,
+      "optimal": 173,
+      "reached": 240,
+      "first": 196,
+      "hard_n": 54,
+      "hard_optimal": 35,
+      "mean_success_turns": 8.316666666666666,
+      "paired_optimal": [
+        0.004166666666666667,
+        -0.0375,
+        0.04583333333333333
+      ],
+      "paired_first": [
+        -0.004166666666666667,
+        -0.029166666666666667,
+        0.025
+      ]
+    },
+    "leaf_shared": {
+      "n": 240,
+      "optimal": 174,
+      "reached": 240,
+      "first": 191,
+      "hard_n": 54,
+      "hard_optimal": 36,
+      "mean_success_turns": 8.345833333333333,
+      "paired_optimal": [
+        0.0,
+        -0.041666666666666664,
+        0.041666666666666664
+      ],
+      "paired_first": [
+        0.016666666666666666,
+        -0.0125,
+        0.04583333333333333
+      ]
+    },
+    "leaf_sorted": {
+      "n": 240,
+      "optimal": 173,
+      "reached": 240,
+      "first": 194,
+      "hard_n": 54,
+      "hard_optimal": 34,
+      "mean_success_turns": 8.391666666666667,
+      "paired_optimal": [
+        0.004166666666666667,
+        -0.020833333333333332,
+        0.029166666666666667
+      ],
+      "paired_first": [
+        0.004166666666666667,
+        -0.016666666666666666,
+        0.025
+      ]
+    },
+    "leaf_rewired": {
+      "n": 240,
+      "optimal": 176,
+      "reached": 240,
+      "first": 195,
+      "hard_n": 54,
+      "hard_optimal": 36,
+      "mean_success_turns": 8.316666666666666,
+      "paired_optimal": [
+        -0.008333333333333333,
+        -0.05,
+        0.03333333333333333
+      ],
+      "paired_first": [
+        0.0,
+        -0.029166666666666667,
+        0.03333333333333333
+      ]
+    },
+    "flat": {
+      "n": 240,
+      "optimal": 135,
+      "reached": 240,
+      "first": 171,
+      "hard_n": 54,
+      "hard_optimal": 23,
+      "mean_success_turns": 8.695833333333333,
+      "paired_optimal": [
+        0.1625,
+        0.09583333333333334,
+        0.22916666666666666
+      ],
+      "paired_first": [
+        0.1,
+        0.04583333333333333,
+        0.15416666666666667
+      ]
+    },
+    "shared": {
+      "n": 240,
+      "optimal": 150,
+      "reached": 240,
+      "first": 183,
+      "hard_n": 54,
+      "hard_optimal": 30,
+      "mean_success_turns": 8.5375,
+      "paired_optimal": [
+        0.1,
+        0.04583333333333333,
+        0.15416666666666667
+      ],
+      "paired_first": [
+        0.05,
+        0.004166666666666667,
+        0.1
+      ]
+    },
+    "sorted": {
+      "n": 240,
+      "optimal": 154,
+      "reached": 240,
+      "first": 186,
+      "hard_n": 54,
+      "hard_optimal": 25,
+      "mean_success_turns": 8.533333333333333,
+      "paired_optimal": [
+        0.08333333333333333,
+        0.029166666666666667,
+        0.1375
+      ],
+      "paired_first": [
+        0.0375,
+        -0.004166666666666667,
+        0.07916666666666666
+      ]
+    },
+    "rewired": {
+      "n": 240,
+      "optimal": 132,
+      "reached": 240,
+      "first": 171,
+      "hard_n": 54,
+      "hard_optimal": 24,
+      "mean_success_turns": 8.666666666666666,
+      "paired_optimal": [
+        0.175,
+        0.1125,
+        0.23333333333333334
+      ],
+      "paired_first": [
+        0.1,
+        0.04583333333333333,
+        0.15416666666666667
+      ]
+    },
+    "boosted": {
+      "n": 240,
+      "optimal": 168,
+      "reached": 240,
+      "first": 194,
+      "hard_n": 54,
+      "hard_optimal": 33,
+      "mean_success_turns": 8.4875,
+      "paired_optimal": [
+        0.025,
+        -0.020833333333333332,
+        0.07083333333333333
+      ],
+      "paired_first": [
+        0.004166666666666667,
+        -0.020833333333333332,
+        0.029166666666666667
+      ]
+    },
+    "ridge": {
+      "n": 240,
+      "optimal": 158,
+      "reached": 240,
+      "first": 188,
+      "hard_n": 54,
+      "hard_optimal": 30,
+      "mean_success_turns": 8.508333333333333,
+      "paired_optimal": [
+        0.06666666666666667,
+        0.016666666666666666,
+        0.11666666666666667
+      ],
+      "paired_first": [
+        0.029166666666666667,
+        -0.016666666666666666,
+        0.07083333333333333
+      ]
+    },
+    "rule": {
+      "n": 240,
+      "optimal": 140,
+      "reached": 240,
+      "first": 180,
+      "hard_n": 54,
+      "hard_optimal": 21,
+      "mean_success_turns": 8.645833333333334,
+      "paired_optimal": [
+        0.14166666666666666,
+        0.07916666666666666,
+        0.20416666666666666
+      ],
+      "paired_first": [
+        0.0625,
+        0.016666666666666666,
+        0.1125
+      ]
+    },
+    "five_rule": {
+      "n": 240,
+      "optimal": 227,
+      "reached": 240,
+      "first": 233,
+      "hard_n": 54,
+      "hard_optimal": 46,
+      "mean_success_turns": 8.045833333333333,
+      "paired_optimal": [
+        -0.22083333333333333,
+        -0.2833333333333333,
+        -0.1625
+      ],
+      "paired_first": [
+        -0.15833333333333333,
+        -0.20833333333333334,
+        -0.10833333333333334
+      ]
+    },
+    "five_linear": {
+      "n": 240,
+      "optimal": 235,
+      "reached": 240,
+      "first": 235,
+      "hard_n": 54,
+      "hard_optimal": 51,
+      "mean_success_turns": 8.0125,
+      "paired_optimal": [
+        -0.25416666666666665,
+        -0.3125,
+        -0.19583333333333333
+      ],
+      "paired_first": [
+        -0.16666666666666666,
+        -0.22083333333333333,
+        -0.11666666666666667
+      ]
+    },
+    "five_graph": {
+      "n": 240,
+      "optimal": 238,
+      "reached": 240,
+      "first": 238,
+      "hard_n": 54,
+      "hard_optimal": 53,
+      "mean_success_turns": 8.0,
+      "paired_optimal": [
+        -0.26666666666666666,
+        -0.325,
+        -0.2125
+      ],
+      "paired_first": [
+        -0.17916666666666667,
+        -0.23333333333333334,
+        -0.12916666666666668
+      ]
+    }
+  },
+  "limit": 16,
+  "primary": "leaf_graph",
+  "full": {
+    "graph": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 54.954166666666666
+    },
+    "leaf_graph": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 54.9625
+    },
+    "leaf_rule": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.05
+    },
+    "leaf_boosted": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 54.795833333333334
+    },
+    "leaf_flat": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.0625
+    },
+    "leaf_shared": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.479166666666664
+    },
+    "leaf_sorted": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.19166666666667
+    },
+    "leaf_rewired": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.1125
+    },
+    "flat": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.525
+    },
+    "shared": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.36666666666667
+    },
+    "sorted": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.275
+    },
+    "rewired": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.55
+    },
+    "boosted": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 54.920833333333334
+    },
+    "ridge": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.18333333333333
+    },
+    "rule": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.1375
+    },
+    "five_rule": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.07083333333333
+    },
+    "five_linear": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.0625
+    },
+    "five_graph": {
+      "solved": 240,
+      "fallback": 0,
+      "average_turns": 55.11666666666667
+    }
+  }
+}

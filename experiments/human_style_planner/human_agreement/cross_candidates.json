@@ -1,0 +1,282 @@
+{
+  "summary": {
+    "distinct_turns": {
+      "starts": 42,
+      "mean": 8.833333333333334,
+      "interval": [
+        8.523809523809524,
+        9.142857142857142
+      ]
+    },
+    "opening_available": {
+      "starts": 42,
+      "mean": 0.5396825396825397,
+      "interval": [
+        0.41904761904761906,
+        0.6619047619047619
+      ]
+    },
+    "opening_and_cross_available": {
+      "starts": 36,
+      "mean": 0.15833333333333333,
+      "interval": [
+        0.06574074074074072,
+        0.2648148148148148
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "056d3e784624e49d9f0b",
+      "distinct_turns": 7,
+      "opening_available": 0.5,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "a6a9d056610d9723f201",
+      "distinct_turns": 9,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 1.0
+    },
+    {
+      "id": "c00dcc725720c5bad015",
+      "distinct_turns": 9,
+      "opening_available": 0.2,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "1da986942f773708eefc",
+      "distinct_turns": 10,
+      "opening_available": 1.0,
+      "opening_and_cross_available": null
+    },
+    {
+      "id": "75cc72984610b66f676b",
+      "distinct_turns": 8,
+      "opening_available": 0.0,
+      "opening_and_cross_available": null
+    },
+    {
+      "id": "2980a74dbad116b0b785",
+      "distinct_turns": 8,
+      "opening_available": 0.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "2058d6b0091824ee3e87",
+      "distinct_turns": 9,
+      "opening_available": 0.5,
+      "opening_and_cross_available": null
+    },
+    {
+      "id": "00956734ecdf8e03d7fe",
+      "distinct_turns": 9,
+      "opening_available": 0.6666666666666666,
+      "opening_and_cross_available": 0.3333333333333333
+    },
+    {
+      "id": "b070e4b7231a673cf1a8",
+      "distinct_turns": 10,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "b87b946654dc5ad2f22a",
+      "distinct_turns": 9,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 0.5
+    },
+    {
+      "id": "c0af8fce9f1120e7bf34",
+      "distinct_turns": 8,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "b27f7aafbcad5360af44",
+      "distinct_turns": 9,
+      "opening_available": 0.4,
+      "opening_and_cross_available": 0.2
+    },
+    {
+      "id": "dd85ad98bd01de5d5b42",
+      "distinct_turns": 8,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 1.0
+    },
+    {
+      "id": "e5c8b64a518fc1dac28f",
+      "distinct_turns": 10,
+      "opening_available": 0.6,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "7111fecfab7ea4fcf3e8",
+      "distinct_turns": 9,
+      "opening_available": 0.6666666666666666,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "1beec543f48cfe28a60f",
+      "distinct_turns": 9,
+      "opening_available": 0.5,
+      "opening_and_cross_available": null
+    },
+    {
+      "id": "1a7103e62b1594f33f99",
+      "distinct_turns": 10,
+      "opening_available": 0.5,
+      "opening_and_cross_available": 0.5
+    },
+    {
+      "id": "58ab481792e7d35812dc",
+      "distinct_turns": 8,
+      "opening_available": 0.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "62696469393b0ecbb82b",
+      "distinct_turns": 8,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "1d3a91656f0ec2509b3e",
+      "distinct_turns": 8,
+      "opening_available": 0.5,
+      "opening_and_cross_available": 0.5
+    },
+    {
+      "id": "5b435e1842b45ecf0f55",
+      "distinct_turns": 10,
+      "opening_available": 0.5,
+      "opening_and_cross_available": null
+    },
+    {
+      "id": "943ff456b37e088a9ede",
+      "distinct_turns": 8,
+      "opening_available": 0.8,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "56a0956a71e5de65b138",
+      "distinct_turns": 8,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "29e1e5e677bf2fc81d4a",
+      "distinct_turns": 8,
+      "opening_available": 0.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "debc323f580b3c4d2795",
+      "distinct_turns": 10,
+      "opening_available": 0.5,
+      "opening_and_cross_available": null
+    },
+    {
+      "id": "28480091b52eefcad455",
+      "distinct_turns": 10,
+      "opening_available": 0.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "3934cc14f49ea54af1d4",
+      "distinct_turns": 7,
+      "opening_available": 0.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "562bfc062736a0bdb8b9",
+      "distinct_turns": 8,
+      "opening_available": 0.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "190ca91707ec29f45c84",
+      "distinct_turns": 9,
+      "opening_available": 0.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "e4a622f8d0ae65374201",
+      "distinct_turns": 10,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "19598e5c6c0e11589b66",
+      "distinct_turns": 8,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "e2a9563c0ef013b7f4ea",
+      "distinct_turns": 8,
+      "opening_available": 0.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "e7fe4281d147705cdc8c",
+      "distinct_turns": 9,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 1.0
+    },
+    {
+      "id": "f1153985873bdbb00f18",
+      "distinct_turns": 11,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "deb364f505e77cc37c0f",
+      "distinct_turns": 7,
+      "opening_available": 0.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "42661cc0cc9e41cb86d5",
+      "distinct_turns": 10,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "e5a37842d748d306851f",
+      "distinct_turns": 11,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "700f86eef5f0422365df",
+      "distinct_turns": 7,
+      "opening_available": 0.3333333333333333,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "d6c1f53952b0c28e3423",
+      "distinct_turns": 8,
+      "opening_available": 0.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "8bb62192a04654290b93",
+      "distinct_turns": 10,
+      "opening_available": 0.0,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "5843a45bbfc70b3d20e1",
+      "distinct_turns": 9,
+      "opening_available": 0.5,
+      "opening_and_cross_available": 0.0
+    },
+    {
+      "id": "cea006e88ffd4da5d51e",
+      "distinct_turns": 10,
+      "opening_available": 1.0,
+      "opening_and_cross_available": 0.6666666666666666
+    }
+  ]
+}

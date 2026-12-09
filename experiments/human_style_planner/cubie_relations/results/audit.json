@@ -1,0 +1,24 @@
+{
+  "greedy_full_replays": {
+    "greedy_full.jsonl": 1200,
+    "backup_greedy_full.jsonl": 960
+  },
+  "split_counts": {
+    "train": 69999,
+    "additional": 130000,
+    "value-extra": 400000,
+    "validation": 4000,
+    "extra": 6492,
+    "official": 240,
+    "fresh": 12000
+  },
+  "disjoint": true,
+  "triple_table_bytes": 276480,
+  "single_pair_triple_bytes": 285264,
+  "child_triples_checked": 64800,
+  "grandchild_triples_checked": 972000,
+  "full_replay": {
+    "value_full_plans.jsonl": 480,
+    "full_plans.jsonl": 720
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "mean_cubie": {
+    "emitted_style": -1.6529063830773036,
+    "htm": 65.08333333333333,
+    "candidates": 65.16666666666667,
+    "median_s": 0.10443822902743705
+  },
+  "lookahead_cubie": {
+    "emitted_style": -1.6508647153774898,
+    "htm": 65.83333333333333,
+    "candidates": 80.5,
+    "median_s": 0.12427124998066574
+  },
+  "mean_tree": {
+    "emitted_style": -1.618600736061732,
+    "htm": 66.16666666666667,
+    "candidates": 65.20833333333333,
+    "median_s": 0.16415424950537272
+  },
+  "lookahead_tree": {
+    "emitted_style": -1.6339764098326366,
+    "htm": 67.29166666666667,
+    "candidates": 80.33333333333333,
+    "median_s": 0.19145397949614562
+  },
+  "selected_lookahead": true,
+  "selection": "Keep one candidate per color until pair 1 if the cubie policy improves mean emitted style on the 24 development scrambles. Apply the same search to the feature comparator."
+}

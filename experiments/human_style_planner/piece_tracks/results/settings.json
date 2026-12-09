@@ -1,0 +1,12 @@
+{
+  "physical": {
+    "weight": 0.02,
+    "validation_nll": 0.7577405642369665,
+    "standalone_nll": 1.2612586161407981
+  },
+  "rewired": {
+    "weight": 0.0,
+    "validation_nll": 0.7579607059161018,
+    "standalone_nll": 1.2798687491102372
+  }
+}

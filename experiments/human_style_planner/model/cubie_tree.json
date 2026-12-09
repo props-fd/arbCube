@@ -1,0 +1,24 @@
+{
+  "n_features": 328,
+  "training": 283146,
+  "validation": 8192,
+  "test": 108566,
+  "heads": {
+    "move": {
+      "rounds": 200,
+      "accuracy": 0.7179135272553101,
+      "nll": 0.9311665296554565,
+      "top3": 0.8901589816332922
+    },
+    "stage": {
+      "rounds": 200,
+      "accuracy": 0.8970948547427371,
+      "nll": 0.308120995759964
+    },
+    "remaining": {
+      "rounds": 199,
+      "mae": 6.008211135864258
+    }
+  },
+  "timing_note": "Move and progress heads were fitted concurrently in this release; separate progress pass lasted 125.76 seconds."
+}

@@ -1,0 +1,14 @@
+{
+  "data": "data",
+  "out": "typed_out",
+  "models": [
+    "typed",
+    "typed_rewired"
+  ],
+  "epochs": 12,
+  "width": 24,
+  "batch": 384,
+  "limit": null,
+  "seed": 7321,
+  "device": "mps"
+}

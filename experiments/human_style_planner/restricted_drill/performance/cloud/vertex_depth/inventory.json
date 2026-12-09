@@ -1,0 +1,117 @@
+{
+  "input/inputs.tar": {
+    "generation": "1796801911590275",
+    "md5Hash": "KDRaokswPz3/MDOfWsHr8A==",
+    "name": "input/inputs.tar"
+  },
+  "result/depth/graph.json": {
+    "generation": "1796802551116228",
+    "md5Hash": "GINzJMuWdA/+cqpNGeG+ZQ==",
+    "name": "result/depth/graph.json"
+  },
+  "result/depth/graph.pt": {
+    "generation": "1796802551391998",
+    "md5Hash": "9mBUMPh0XnkgeO10INDrdA==",
+    "name": "result/depth/graph.pt"
+  },
+  "result/depth/graph_far.npy": {
+    "generation": "1796802551474172",
+    "md5Hash": "SQpVpkkdi5ROQhkxxPpgtg==",
+    "name": "result/depth/graph_far.npy"
+  },
+  "result/depth/graph_near.npy": {
+    "generation": "1796802551550692",
+    "md5Hash": "Ua/O5FS2JrpvScCua3pG6w==",
+    "name": "result/depth/graph_near.npy"
+  },
+  "result/depth/rewired.json": {
+    "generation": "1796802551613932",
+    "md5Hash": "g0otefrrEX4BCzwN2w6YiA==",
+    "name": "result/depth/rewired.json"
+  },
+  "result/depth/rewired.pt": {
+    "generation": "1796802551681760",
+    "md5Hash": "RPPrjrVXPi7Tij2m9eX0+g==",
+    "name": "result/depth/rewired.pt"
+  },
+  "result/depth/rewired_far.npy": {
+    "generation": "1796802551749028",
+    "md5Hash": "JCo5s5Yp3+EbSuvR7BtB8Q==",
+    "name": "result/depth/rewired_far.npy"
+  },
+  "result/depth/rewired_near.npy": {
+    "generation": "1796802551830674",
+    "md5Hash": "NuJaGg13tQviJ0gacoiuMg==",
+    "name": "result/depth/rewired_near.npy"
+  },
+  "result/depth/shared.json": {
+    "generation": "1796802551898746",
+    "md5Hash": "iTlEUTAHN49u7W1A8oOh1w==",
+    "name": "result/depth/shared.json"
+  },
+  "result/depth/shared.pt": {
+    "generation": "1796802551959883",
+    "md5Hash": "dpju3Bx/XD6YQu2+70wbuA==",
+    "name": "result/depth/shared.pt"
+  },
+  "result/depth/shared_far.npy": {
+    "generation": "1796802552033055",
+    "md5Hash": "ZHhocmFQVGtzLC/iDaw8rQ==",
+    "name": "result/depth/shared_far.npy"
+  },
+  "result/depth/shared_near.npy": {
+    "generation": "1796802552101370",
+    "md5Hash": "35WmIs2A/GqwDqpuUQA6VA==",
+    "name": "result/depth/shared_near.npy"
+  },
+  "result/depth/worker.log": {
+    "generation": "1796802552161105",
+    "md5Hash": "w3C5EcF5vjqi2L4NOBkRXg==",
+    "name": "result/depth/worker.log"
+  },
+  "result/depth_second/graph.json": {
+    "generation": "1796802608687208",
+    "md5Hash": "yyk8WH49E1j1DfOUExmkdA==",
+    "name": "result/depth_second/graph.json"
+  },
+  "result/depth_second/graph.pt": {
+    "generation": "1796802608760132",
+    "md5Hash": "pGtyrmBLk6g7yf7ojujG4Q==",
+    "name": "result/depth_second/graph.pt"
+  },
+  "result/depth_second/graph_far.npy": {
+    "generation": "1796802608848761",
+    "md5Hash": "MmyIDL/4i//zHAkHy+n5IA==",
+    "name": "result/depth_second/graph_far.npy"
+  },
+  "result/depth_second/graph_near.npy": {
+    "generation": "1796802608949362",
+    "md5Hash": "RSMAPUS/kaDC+RQi5NUJLQ==",
+    "name": "result/depth_second/graph_near.npy"
+  },
+  "result/depth_second/shared.json": {
+    "generation": "1796802609029502",
+    "md5Hash": "NDjosyFejUL800igRJaAOQ==",
+    "name": "result/depth_second/shared.json"
+  },
+  "result/depth_second/shared.pt": {
+    "generation": "1796802609099048",
+    "md5Hash": "qngOfQwyaQsYFuDAzKni0g==",
+    "name": "result/depth_second/shared.pt"
+  },
+  "result/depth_second/shared_far.npy": {
+    "generation": "1796802609215633",
+    "md5Hash": "yzuEqAq2vbanEJjIzMXV1w==",
+    "name": "result/depth_second/shared_far.npy"
+  },
+  "result/depth_second/shared_near.npy": {
+    "generation": "1796802609289796",
+    "md5Hash": "FbT2qEg1ocdjfpYG8zKl0w==",
+    "name": "result/depth_second/shared_near.npy"
+  },
+  "result/depth_second/worker.log": {
+    "generation": "1796802609362096",
+    "md5Hash": "BHYsUCJsN9W3N88hL+iO3g==",
+    "name": "result/depth_second/worker.log"
+  }
+}

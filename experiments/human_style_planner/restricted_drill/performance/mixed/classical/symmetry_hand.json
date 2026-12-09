@@ -1,0 +1,11 @@
+{
+  "validation": 0.9738959966983078,
+  "test": 0.9734920634920635,
+  "params": [
+    0.1,
+    1.5,
+    0.0
+  ],
+  "unique_table_bytes": 725760,
+  "pattern_queries": 64
+}

@@ -1,0 +1,102 @@
+{
+  "selection": "Earliest annotated stage first, then SHA-256 of pair-continuation-v1|solve-id|stage; one per test scramble symmetry class; no model scores or labels examined.",
+  "ties": "All methods break exact top-score ties by SHA-256(pair-distance-tie-v1|solve-id|target index). Uniform expectation is reported separately.",
+  "split": "test",
+  "starts": 240,
+  "stage_counts": {
+    "1": 240
+  },
+  "athletes": 32,
+  "largest_athlete_starts": 133,
+  "total_offered_pairs": 955,
+  "total_eligible_pairs": 960,
+  "human_target_offered": 240,
+  "mean_human_prefix_turns": 5.9625,
+  "models": {
+    "graph": {
+      "full_verified_solves": 240,
+      "matched_human_next_pair": 164,
+      "agreement": [
+        0.6833333333333333,
+        0.6263736263736264,
+        0.7410088001027748
+      ],
+      "agreement_on_offered_labels": 0.6833333333333333,
+      "uniform_top_tie_agreement": 0.6833333333333333,
+      "mean_generated_turns": 50.25,
+      "mean_full_turns_including_human_prefix": 56.2125,
+      "preferred_target_unavailable": 0,
+      "ambiguous_top_score_count": 0,
+      "equal_athlete_weight": 0.7310370276653171,
+      "exclude_largest_athlete": 0.6822429906542056
+    },
+    "flat": {
+      "full_verified_solves": 240,
+      "matched_human_next_pair": 149,
+      "agreement": [
+        0.6208333333333333,
+        0.5535579004329004,
+        0.7065253623188406
+      ],
+      "agreement_on_offered_labels": 0.6208333333333333,
+      "uniform_top_tie_agreement": 0.6208333333333333,
+      "mean_generated_turns": 50.545833333333334,
+      "mean_full_turns_including_human_prefix": 56.50833333333333,
+      "preferred_target_unavailable": 0,
+      "ambiguous_top_score_count": 0,
+      "equal_athlete_weight": 0.657508103190669,
+      "exclude_largest_athlete": 0.6261682242990654
+    },
+    "boosted": {
+      "full_verified_solves": 240,
+      "matched_human_next_pair": 160,
+      "agreement": [
+        0.6666666666666666,
+        0.5961489898989899,
+        0.7375
+      ],
+      "agreement_on_offered_labels": 0.6666666666666666,
+      "uniform_top_tie_agreement": 0.6666666666666666,
+      "mean_generated_turns": 50.475,
+      "mean_full_turns_including_human_prefix": 56.4375,
+      "preferred_target_unavailable": 0,
+      "ambiguous_top_score_count": 0,
+      "equal_athlete_weight": 0.7062882566994408,
+      "exclude_largest_athlete": 0.6635514018691588
+    },
+    "distance": {
+      "full_verified_solves": 240,
+      "matched_human_next_pair": 95,
+      "agreement": [
+        0.3958333333333333,
+        0.3333333333333333,
+        0.5142857142857142
+      ],
+      "agreement_on_offered_labels": 0.3958333333333333,
+      "uniform_top_tie_agreement": 0.3878472222222223,
+      "mean_generated_turns": 51.62083333333333,
+      "mean_full_turns_including_human_prefix": 57.583333333333336,
+      "preferred_target_unavailable": 0,
+      "ambiguous_top_score_count": 100,
+      "equal_athlete_weight": 0.42585068440331597,
+      "exclude_largest_athlete": 0.4205607476635514
+    }
+  },
+  "graph_minus": {
+    "flat": [
+      0.0625,
+      -0.011111111111111112,
+      0.12
+    ],
+    "boosted": [
+      0.016666666666666666,
+      -0.023529411764705882,
+      0.05883599202392803
+    ],
+    "distance": [
+      0.2875,
+      0.1948023215722331,
+      0.3364485981308411
+    ]
+  }
+}

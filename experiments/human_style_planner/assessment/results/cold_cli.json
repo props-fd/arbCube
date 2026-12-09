@@ -1,0 +1,95 @@
+{
+  "n": 12,
+  "median": 1.2245477505057352,
+  "p95": 1.313031491548463,
+  "maximum": 1.3953257910034154,
+  "under2": 12,
+  "under15": 12,
+  "runs": [
+    {
+      "id": "wca-4311029",
+      "wall_seconds": 1.3953257910034154,
+      "internal": 0.36247012502280995,
+      "turns": 62,
+      "instructions": 8
+    },
+    {
+      "id": "wca-4531648",
+      "wall_seconds": 1.2267852920049336,
+      "internal": 0.2186834999884013,
+      "turns": 65,
+      "instructions": 8
+    },
+    {
+      "id": "wca-482699",
+      "wall_seconds": 1.2102825829933863,
+      "internal": 0.21264054099447094,
+      "turns": 60,
+      "instructions": 8
+    },
+    {
+      "id": "wca-2432122",
+      "wall_seconds": 1.2060567919979803,
+      "internal": 0.20454783298191614,
+      "turns": 59,
+      "instructions": 8
+    },
+    {
+      "id": "wca-4747794",
+      "wall_seconds": 1.1800930410099681,
+      "internal": 0.2103923330141697,
+      "turns": 56,
+      "instructions": 8
+    },
+    {
+      "id": "wca-1353189",
+      "wall_seconds": 1.2194684160058387,
+      "internal": 0.21374995799851604,
+      "turns": 55,
+      "instructions": 8
+    },
+    {
+      "id": "wca-5268615",
+      "wall_seconds": 1.2310128750104923,
+      "internal": 0.22088500001700595,
+      "turns": 62,
+      "instructions": 8
+    },
+    {
+      "id": "wca-3655791",
+      "wall_seconds": 1.2456997919944115,
+      "internal": 0.22173566700075753,
+      "turns": 63,
+      "instructions": 8
+    },
+    {
+      "id": "wca-305564",
+      "wall_seconds": 1.227522124972893,
+      "internal": 0.21178770801634528,
+      "turns": 50,
+      "instructions": 7
+    },
+    {
+      "id": "wca-3220848",
+      "wall_seconds": 1.2189882500097156,
+      "internal": 0.21241612499579787,
+      "turns": 57,
+      "instructions": 8
+    },
+    {
+      "id": "wca-920156",
+      "wall_seconds": 1.2223102090065368,
+      "internal": 0.21673062499030493,
+      "turns": 59,
+      "instructions": 8
+    },
+    {
+      "id": "wca-5932643",
+      "wall_seconds": 1.2296509169973433,
+      "internal": 0.22161279199644923,
+      "turns": 64,
+      "instructions": 8
+    }
+  ],
+  "model": "CLI default"
+}

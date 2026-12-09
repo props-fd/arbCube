@@ -1,0 +1,181 @@
+{
+  "methods": [
+    "wide_graph",
+    "wide_large_graph",
+    "balanced_graph",
+    "depth_graph",
+    "macro_graph"
+  ],
+  "weights": {
+    "wide_graph": 0.2389060080029599,
+    "wide_large_graph": 0.7610939919970402,
+    "balanced_graph": 0.0,
+    "depth_graph": 0.0,
+    "macro_graph": 9.855397747893235e-17
+  },
+  "temperatures": {
+    "wide_graph": 1.0,
+    "wide_large_graph": 1.0,
+    "balanced_graph": 1.0,
+    "depth_graph": 1.0,
+    "macro_graph": 2.300975890892824
+  },
+  "selection": "Equal weight to original and depth-expanded validation mean cross entropy. Temperature calibrated on validation, then fit nonnegative mixture.",
+  "panels": {
+    "validation": {
+      "correct": 9692,
+      "accuracy": 1.0,
+      "paired_against": {
+        "wide_graph": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wide_large_graph": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "balanced_graph": [
+          0.005365249690466364,
+          0.003817581510524144,
+          0.007119273627734214
+        ],
+        "depth_graph": [
+          0.024349979364424266,
+          0.020635575732562937,
+          0.02816756087494841
+        ],
+        "macro_graph": [
+          0.19634750309533636,
+          0.18427569129178703,
+          0.20821295914156004
+        ]
+      }
+    },
+    "hard_val": {
+      "correct": 5376,
+      "accuracy": 0.84,
+      "paired_against": {
+        "wide_graph": [
+          0.00296875,
+          -0.00125,
+          0.00703125
+        ],
+        "wide_large_graph": [
+          0.00015625,
+          -0.0021875,
+          0.00234375
+        ],
+        "balanced_graph": [
+          0.2909375,
+          0.27437109374999996,
+          0.30766015625
+        ],
+        "depth_graph": [
+          0.31109375,
+          0.29421875,
+          0.3290625
+        ],
+        "macro_graph": [
+          0.4246875,
+          0.40577734374999996,
+          0.44359375
+        ]
+      }
+    },
+    "test": {
+      "correct": 12600,
+      "accuracy": 1.0,
+      "paired_against": {
+        "wide_graph": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wide_large_graph": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "balanced_graph": [
+          0.0057936507936507935,
+          0.004285714285714286,
+          0.0074603174603174605
+        ],
+        "depth_graph": [
+          0.023333333333333334,
+          0.020158730158730157,
+          0.02666666666666667
+        ],
+        "macro_graph": [
+          0.20865079365079364,
+          0.19785714285714287,
+          0.21936507936507937
+        ]
+      }
+    },
+    "hard_panel": {
+      "correct": 4419,
+      "accuracy": 0.920625,
+      "paired_against": {
+        "wide_graph": [
+          0.0014583333333333334,
+          -0.001875,
+          0.004791666666666666
+        ],
+        "wide_large_graph": [
+          -0.0014583333333333334,
+          -0.0035416666666666665,
+          0.000625
+        ],
+        "balanced_graph": [
+          0.3491666666666667,
+          0.329375,
+          0.36875
+        ],
+        "depth_graph": [
+          0.38416666666666666,
+          0.364375,
+          0.4041666666666667
+        ],
+        "macro_graph": [
+          0.526875,
+          0.5074947916666667,
+          0.5458333333333333
+        ]
+      }
+    },
+    "confirmation": {
+      "correct": 7106,
+      "accuracy": 0.911025641025641,
+      "paired_against": {
+        "wide_graph": [
+          -0.0002564102564102564,
+          -0.003076923076923077,
+          0.002564102564102564
+        ],
+        "wide_large_graph": [
+          0.0003846153846153846,
+          -0.001282051282051282,
+          0.0020512820512820513
+        ],
+        "balanced_graph": [
+          0.34474358974358976,
+          0.32987179487179485,
+          0.3594871794871795
+        ],
+        "depth_graph": [
+          0.3644871794871795,
+          0.34910256410256413,
+          0.38025641025641027
+        ],
+        "macro_graph": [
+          0.5226923076923077,
+          0.5074358974358975,
+          0.5375641025641026
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "wide/big/far_test.npz": "cd97305eb242954e97637a901fda65eb9dc7a4f180f35c73742d2d3be005ac9e",
+  "wide/big/far_train.npz": "c3402d9aeed5f5ddb50b4caac95eed00d3e599e7509d3b8db64cbe794ecd4f72",
+  "wide/big/far_validation.npz": "219468f04e1220e55f89d3521d2464faf65427fff2e6975e35116fed58658720",
+  "wide/big/near_test.npz": "a7a65134cba167c3405fe76a5a0d053e4aa7f6105a2fa4bae2663ecb8bd20e17",
+  "wide/big/near_train.npz": "8e5bbdf64aeab3711537310b5ec707feab877c01339cc35e1e5d013d3da7a55e",
+  "wide/big/near_validation.npz": "c58db94d4363f09468185b49834f7b24133bce6fc60878cd658ca66d33315b79",
+  "wide/depth_model.py": "45fe13a05a4fb7d322a75b47eef17f94d70c4be8f9fb664ae4053203cdfcd73a",
+  "wide/depth_run.py": "ad049e2e928d72f2541c624f40c66833c9ab936ff2f1d9194f67c3e26162f9a3"
+}

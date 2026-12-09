@@ -1,0 +1,18 @@
+{
+  "sampled_held_out_boards": 1075,
+  "stride": 101,
+  "relations": {
+    "physical": {
+      "n_pairs": 25800,
+      "sharing_both_edge_colors": 25800,
+      "currently_separated": 13739,
+      "currently_adjacent": 12061
+    },
+    "false_partners": {
+      "n_pairs": 25800,
+      "sharing_both_edge_colors": 0,
+      "currently_separated": 21355,
+      "currently_adjacent": 4445
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "winner": "markov@8",
+  "scores": {
+    "markov@0": {
+      "n": 24,
+      "mean_human_logp": -1.944976384441058,
+      "mean_htm": 51.791666666666664,
+      "median_seconds": 0.07274324999889359
+    },
+    "markov@0.5": {
+      "n": 24,
+      "mean_human_logp": -1.7894174108902614,
+      "mean_htm": 55.625,
+      "median_seconds": 0.0725986455072416
+    },
+    "markov@2": {
+      "n": 24,
+      "mean_human_logp": -1.715710923075676,
+      "mean_htm": 59.541666666666664,
+      "median_seconds": 0.07370891699974891
+    },
+    "markov@8": {
+      "n": 24,
+      "mean_human_logp": -1.713310956954956,
+      "mean_htm": 60.916666666666664,
+      "median_seconds": 0.07435233349679038
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "all": {
+    "boards": 3150,
+    "classes": 3150,
+    "accuracy": {
+      "graph": 1.0,
+      "shared": 1.0,
+      "rewired": 1.0,
+      "boost": 1.0,
+      "hand": 1.0
+    },
+    "paired_pp": {
+      "shared": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rewired": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "boost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hand": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "symmetry_disjoint": {
+    "boards": 1651,
+    "classes": 1599,
+    "accuracy": {
+      "graph": 1.0,
+      "shared": 1.0,
+      "rewired": 1.0,
+      "boost": 1.0,
+      "hand": 1.0
+    },
+    "paired_pp": {
+      "shared": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rewired": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "boost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hand": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

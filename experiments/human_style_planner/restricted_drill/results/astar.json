@@ -1,0 +1,47 @@
+{
+  "classical": {
+    "n": 128,
+    "solved_and_shortest": 128,
+    "mean_expanded": 52.0625,
+    "median_expanded": 28.5,
+    "max_expanded": 292
+  },
+  "linear": {
+    "n": 128,
+    "solved_and_shortest": 128,
+    "mean_expanded": 51.875,
+    "median_expanded": 28.5,
+    "max_expanded": 291
+  },
+  "shared": {
+    "n": 128,
+    "solved_and_shortest": 128,
+    "mean_expanded": 52.8125,
+    "median_expanded": 28.0,
+    "max_expanded": 291
+  },
+  "graph": {
+    "n": 128,
+    "solved_and_shortest": 128,
+    "mean_expanded": 53.3828125,
+    "median_expanded": 28.5,
+    "max_expanded": 292
+  },
+  "graph_minus_expansions": {
+    "classical": [
+      1.3203125,
+      0.421875,
+      2.6171875
+    ],
+    "linear": [
+      1.5078125,
+      0.4375,
+      2.9140625
+    ],
+    "shared": [
+      0.5703125,
+      0.21875,
+      0.9609375
+    ]
+  }
+}

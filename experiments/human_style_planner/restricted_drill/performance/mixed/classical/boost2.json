@@ -1,0 +1,71 @@
+{
+  "candidates": [
+    {
+      "leaves": 31,
+      "weight": 0.2,
+      "validation": 0.9114733801073049
+    },
+    {
+      "leaves": 31,
+      "weight": 0.55,
+      "validation": 0.9119892695006191
+    },
+    {
+      "leaves": 31,
+      "weight": 1.0,
+      "validation": 0.9120924473792819
+    },
+    {
+      "leaves": 31,
+      "weight": 2.0,
+      "validation": 0.9118860916219562
+    },
+    {
+      "leaves": 31,
+      "weight": 5.0,
+      "validation": 0.9119892695006191
+    },
+    {
+      "leaves": 31,
+      "weight": 100,
+      "validation": 0.9119892695006191
+    },
+    {
+      "leaves": 95,
+      "weight": 0.2,
+      "validation": 0.9141560049525381
+    },
+    {
+      "leaves": 95,
+      "weight": 0.55,
+      "validation": 0.915394139496492
+    },
+    {
+      "leaves": 95,
+      "weight": 1.0,
+      "validation": 0.9157036731324804
+    },
+    {
+      "leaves": 95,
+      "weight": 2.0,
+      "validation": 0.9161163846471316
+    },
+    {
+      "leaves": 95,
+      "weight": 5.0,
+      "validation": 0.9165290961617829
+    },
+    {
+      "leaves": 95,
+      "weight": 100,
+      "validation": 0.9166322740404458
+    }
+  ],
+  "best": {
+    "leaves": 95,
+    "weight": 100,
+    "validation": 0.9166322740404458
+  },
+  "test_correct": 11581,
+  "test_accuracy": 0.9191269841269841
+}

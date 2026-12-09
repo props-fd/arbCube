@@ -1,0 +1,123 @@
+{
+  "validation": [
+    {
+      "leaves": 15,
+      "iterations": 60,
+      "temperature": 3.0,
+      "ce": 1.3554078181587892,
+      "accuracy": 0.5652084350585938
+    },
+    {
+      "leaves": 15,
+      "iterations": 60,
+      "temperature": 5.0,
+      "ce": 1.2641697611694362,
+      "accuracy": 0.5652084350585938
+    },
+    {
+      "leaves": 15,
+      "iterations": 60,
+      "temperature": 8.0,
+      "ce": 1.206221653671015,
+      "accuracy": 0.5652084350585938
+    },
+    {
+      "leaves": 15,
+      "iterations": 60,
+      "temperature": 12.0,
+      "ce": 1.2186113410343,
+      "accuracy": 0.5652084350585938
+    },
+    {
+      "leaves": 15,
+      "iterations": 160,
+      "temperature": 3.0,
+      "ce": 1.3038762319404031,
+      "accuracy": 0.5762484669685364
+    },
+    {
+      "leaves": 15,
+      "iterations": 160,
+      "temperature": 5.0,
+      "ce": 1.2075331217041936,
+      "accuracy": 0.5762484669685364
+    },
+    {
+      "leaves": 15,
+      "iterations": 160,
+      "temperature": 8.0,
+      "ce": 1.1683984067666233,
+      "accuracy": 0.5762484669685364
+    },
+    {
+      "leaves": 15,
+      "iterations": 160,
+      "temperature": 12.0,
+      "ce": 1.2291489346641786,
+      "accuracy": 0.5762484669685364
+    },
+    {
+      "leaves": 31,
+      "iterations": 60,
+      "temperature": 3.0,
+      "ce": 1.3109358991149227,
+      "accuracy": 0.5794469714164734
+    },
+    {
+      "leaves": 31,
+      "iterations": 60,
+      "temperature": 5.0,
+      "ce": 1.2150739116436047,
+      "accuracy": 0.5794469714164734
+    },
+    {
+      "leaves": 31,
+      "iterations": 60,
+      "temperature": 8.0,
+      "ce": 1.1734303168068023,
+      "accuracy": 0.5794469714164734
+    },
+    {
+      "leaves": 31,
+      "iterations": 60,
+      "temperature": 12.0,
+      "ce": 1.228074022209521,
+      "accuracy": 0.5794469714164734
+    },
+    {
+      "leaves": 31,
+      "iterations": 160,
+      "temperature": 3.0,
+      "ce": 1.2750647644898225,
+      "accuracy": 0.586772620677948
+    },
+    {
+      "leaves": 31,
+      "iterations": 160,
+      "temperature": 5.0,
+      "ce": 1.1793740095994383,
+      "accuracy": 0.586772620677948
+    },
+    {
+      "leaves": 31,
+      "iterations": 160,
+      "temperature": 8.0,
+      "ce": 1.1582691780032723,
+      "accuracy": 0.586772620677948
+    },
+    {
+      "leaves": 31,
+      "iterations": 160,
+      "temperature": 12.0,
+      "ce": 1.2546177252466943,
+      "accuracy": 0.586772620677948
+    }
+  ],
+  "picked": {
+    "leaves": 31,
+    "iterations": 160,
+    "temperature": 8.0,
+    "ce": 1.1582691780032723,
+    "accuracy": 0.586772620677948
+  }
+}

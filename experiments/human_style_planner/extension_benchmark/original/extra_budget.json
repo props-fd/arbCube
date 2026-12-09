@@ -1,0 +1,12 @@
+{
+  "cubie_graph": {
+    "identical_selected_parameters": true,
+    "n_state_dict_tensors": 28,
+    "selected_extended_epoch": 0
+  },
+  "cubie_rewired": {
+    "identical_selected_parameters": true,
+    "n_state_dict_tensors": 28,
+    "selected_extended_epoch": 0
+  }
+}

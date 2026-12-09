@@ -1,0 +1,7 @@
+{
+  "checked_states": 4000,
+  "independent_exact_successors": 256,
+  "five_piece_bellman_equalities": 1536,
+  "four_piece_dominance_checks": 4608,
+  "goal_checks": 108
+}

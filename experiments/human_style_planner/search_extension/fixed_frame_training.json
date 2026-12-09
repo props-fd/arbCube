@@ -1,0 +1,10 @@
+{
+  "solves": 4505,
+  "canonical_turns": 240262,
+  "contexts": 34249,
+  "source": "human_trajectories.jsonl.gz",
+  "sha256": "b02a391e22c23978b9eb74e651b6945d078ff1e6a26e21d310d7cfa12cb6e7c6",
+  "backoff_count": 5,
+  "previous_actions": 4,
+  "held_policy_weight": 0.5
+}

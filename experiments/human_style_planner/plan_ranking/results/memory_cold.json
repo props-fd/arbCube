@@ -1,0 +1,81 @@
+{
+  "runs": [
+    {
+      "id": "wca-4311029",
+      "seconds": 7.564389332954306,
+      "turns": 56,
+      "steps": 8
+    },
+    {
+      "id": "wca-4840339",
+      "seconds": 11.56861650000792,
+      "turns": 63,
+      "steps": 8
+    },
+    {
+      "id": "wca-2435186",
+      "seconds": 7.6280530000221916,
+      "turns": 67,
+      "steps": 8
+    },
+    {
+      "id": "wca-3672441",
+      "seconds": 7.193446666991804,
+      "turns": 72,
+      "steps": 8
+    },
+    {
+      "id": "wca-4840624",
+      "seconds": 7.440091459022369,
+      "turns": 67,
+      "steps": 8
+    },
+    {
+      "id": "wca-2599307",
+      "seconds": 6.989155417017173,
+      "turns": 60,
+      "steps": 8
+    },
+    {
+      "id": "wca-3264673",
+      "seconds": 5.683174834004603,
+      "turns": 63,
+      "steps": 7
+    },
+    {
+      "id": "wca-45870",
+      "seconds": 5.473000458965544,
+      "turns": 65,
+      "steps": 7
+    },
+    {
+      "id": "wca-1703234",
+      "seconds": 5.669212875014637,
+      "turns": 58,
+      "steps": 7
+    },
+    {
+      "id": "wca-4942130",
+      "seconds": 5.383662125037517,
+      "turns": 71,
+      "steps": 8
+    },
+    {
+      "id": "wca-4828534",
+      "seconds": 5.72355900000548,
+      "turns": 64,
+      "steps": 8
+    },
+    {
+      "id": "wca-3511646",
+      "seconds": 5.721574167022482,
+      "turns": 62,
+      "steps": 8
+    }
+  ],
+  "median": 6.3563572085113265,
+  "max": 11.56861650000792,
+  "under2": 0,
+  "under15": 12,
+  "description": "Wall time includes a fresh interpreter, model and in-memory index, search, internal verification, and JSON output."
+}

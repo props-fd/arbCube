@@ -1,0 +1,12 @@
+{
+  "cases": 4800,
+  "solved": 17,
+  "shortest": 15,
+  "mean_queries": 6.670208333333333,
+  "by_grammar": [
+    8,
+    3,
+    2,
+    2
+  ]
+}

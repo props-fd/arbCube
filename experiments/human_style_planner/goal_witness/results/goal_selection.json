@@ -1,0 +1,494 @@
+{
+  "selection": {
+    "classical": {
+      "selected": "small_tree",
+      "validation": {
+        "ridge": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.017733044922351837
+        },
+        "small_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.01665744491970579
+        },
+        "medium_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.016690910470459806
+        }
+      }
+    },
+    "linear_classical": {
+      "selected": "small_tree",
+      "validation": {
+        "ridge": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.017977917566895485
+        },
+        "small_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.01643342089718743
+        },
+        "medium_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.01654054904944274
+        }
+      }
+    },
+    "graph": {
+      "selected": "small_tree",
+      "validation": {
+        "ridge": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.0174986831843853
+        },
+        "small_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.01552266396813847
+        },
+        "medium_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.015652891744457227
+        }
+      }
+    },
+    "flat": {
+      "selected": "small_tree",
+      "validation": {
+        "ridge": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.01786729507148266
+        },
+        "small_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.01669183074006683
+        },
+        "medium_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.01684876048010604
+        }
+      }
+    },
+    "move_mlp": {
+      "selected": "small_tree",
+      "validation": {
+        "ridge": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.01766432449221611
+        },
+        "small_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.016171653374031085
+        },
+        "medium_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.016298914713300933
+        }
+      }
+    },
+    "factorized": {
+      "selected": "small_tree",
+      "validation": {
+        "ridge": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.017848841845989227
+        },
+        "small_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.015823603174652198
+        },
+        "medium_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.015868298358699767
+        }
+      }
+    },
+    "rewired": {
+      "selected": "small_tree",
+      "validation": {
+        "ridge": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.017437856644392014
+        },
+        "small_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.015557282272230232
+        },
+        "medium_tree": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0,
+          "mse": 0.01581969280372179
+        }
+      }
+    }
+  },
+  "splits": {
+    "validation": {
+      "n": 640,
+      "competitions": 640,
+      "metrics": {
+        "classical": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0
+        },
+        "linear_classical": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0
+        },
+        "graph": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0
+        },
+        "flat": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0
+        },
+        "move_mlp": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0
+        },
+        "factorized": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0
+        },
+        "rewired": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0
+        },
+        "fixed_goal": {
+          "shortest": 0.109375,
+          "mean_length": 7.4421875,
+          "regret": 1.70625
+        },
+        "oracle": {
+          "shortest": 1.0,
+          "mean_length": 5.7359375,
+          "regret": 0.0
+        }
+      },
+      "graph_minus": {
+        "classical": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "linear_classical": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "flat": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "move_mlp": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "factorized": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rewired": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "fixed_goal": {
+          "delta": 0.890625,
+          "ci": [
+            0.865625,
+            0.9140625
+          ]
+        },
+        "oracle": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "large": {
+      "n": 1600,
+      "competitions": 1491,
+      "metrics": {
+        "classical": {
+          "shortest": 1.0,
+          "mean_length": 6.545,
+          "regret": 0.0
+        },
+        "linear_classical": {
+          "shortest": 0.999375,
+          "mean_length": 6.545625,
+          "regret": 0.000625
+        },
+        "graph": {
+          "shortest": 0.999375,
+          "mean_length": 6.545625,
+          "regret": 0.000625
+        },
+        "flat": {
+          "shortest": 0.999375,
+          "mean_length": 6.545625,
+          "regret": 0.000625
+        },
+        "move_mlp": {
+          "shortest": 0.999375,
+          "mean_length": 6.545625,
+          "regret": 0.000625
+        },
+        "factorized": {
+          "shortest": 0.999375,
+          "mean_length": 6.545625,
+          "regret": 0.000625
+        },
+        "rewired": {
+          "shortest": 1.0,
+          "mean_length": 6.545,
+          "regret": 0.0
+        },
+        "fixed_goal": {
+          "shortest": 0.139375,
+          "mean_length": 7.974375,
+          "regret": 1.429375
+        },
+        "oracle": {
+          "shortest": 1.0,
+          "mean_length": 6.545,
+          "regret": 0.0
+        }
+      },
+      "graph_minus": {
+        "classical": {
+          "delta": -0.000625,
+          "ci": [
+            -0.001891580907069349,
+            0.0
+          ]
+        },
+        "linear_classical": {
+          "delta": 0.0,
+          "ci": [
+            -0.0018715201599996262,
+            0.0018714909544603868
+          ]
+        },
+        "flat": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "move_mlp": {
+          "delta": 0.0,
+          "ci": [
+            -0.0018715201599996262,
+            0.0018714909544603868
+          ]
+        },
+        "factorized": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rewired": {
+          "delta": -0.000625,
+          "ci": [
+            -0.001891580907069349,
+            0.0
+          ]
+        },
+        "fixed_goal": {
+          "delta": 0.86,
+          "ci": [
+            0.8423990353795904,
+            0.8771280388348599
+          ]
+        },
+        "oracle": {
+          "delta": -0.000625,
+          "ci": [
+            -0.001891580907069349,
+            0.0
+          ]
+        }
+      }
+    },
+    "official": {
+      "n": 240,
+      "competitions": 240,
+      "metrics": {
+        "classical": {
+          "shortest": 0.9958333333333333,
+          "mean_length": 6.566666666666666,
+          "regret": 0.004166666666666667
+        },
+        "linear_classical": {
+          "shortest": 0.9958333333333333,
+          "mean_length": 6.566666666666666,
+          "regret": 0.004166666666666667
+        },
+        "graph": {
+          "shortest": 0.9958333333333333,
+          "mean_length": 6.566666666666666,
+          "regret": 0.004166666666666667
+        },
+        "flat": {
+          "shortest": 0.9916666666666667,
+          "mean_length": 6.570833333333334,
+          "regret": 0.008333333333333333
+        },
+        "move_mlp": {
+          "shortest": 0.9958333333333333,
+          "mean_length": 6.566666666666666,
+          "regret": 0.004166666666666667
+        },
+        "factorized": {
+          "shortest": 0.9916666666666667,
+          "mean_length": 6.570833333333334,
+          "regret": 0.008333333333333333
+        },
+        "rewired": {
+          "shortest": 0.9916666666666667,
+          "mean_length": 6.570833333333334,
+          "regret": 0.008333333333333333
+        },
+        "fixed_goal": {
+          "shortest": 0.11666666666666667,
+          "mean_length": 7.991666666666666,
+          "regret": 1.4291666666666667
+        },
+        "oracle": {
+          "shortest": 1.0,
+          "mean_length": 6.5625,
+          "regret": 0.0
+        }
+      },
+      "graph_minus": {
+        "classical": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "linear_classical": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "flat": {
+          "delta": 0.004166666666666667,
+          "ci": [
+            0.0,
+            0.0125
+          ]
+        },
+        "move_mlp": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "factorized": {
+          "delta": 0.004166666666666667,
+          "ci": [
+            0.0,
+            0.0125
+          ]
+        },
+        "rewired": {
+          "delta": 0.004166666666666667,
+          "ci": [
+            0.0,
+            0.0125
+          ]
+        },
+        "fixed_goal": {
+          "delta": 0.8791666666666667,
+          "ci": [
+            0.8375,
+            0.9166666666666666
+          ]
+        },
+        "oracle": {
+          "delta": -0.004166666666666667,
+          "ci": [
+            -0.0125,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

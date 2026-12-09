@@ -1,0 +1,24 @@
+{
+  "large": {
+    "encoder_overlap_boards": 107,
+    "calibrator_overlap_boards": 53,
+    "clean_boards": 1445,
+    "graph_correct_clean": 1444,
+    "classical_correct_clean": 1445,
+    "raw_tuned_free_correct": 1598,
+    "raw_tuned_free_total": 1600
+  },
+  "official": {
+    "encoder_overlap_boards": 7,
+    "calibrator_overlap_boards": 4,
+    "clean_boards": 229,
+    "graph_correct_clean": 228,
+    "classical_correct_clean": 228,
+    "raw_tuned_free_correct": 238,
+    "raw_tuned_free_total": 240
+  },
+  "replay": {
+    "verified_scramble_goal_pairs": 685,
+    "method_board_pairs": 2160
+  }
+}

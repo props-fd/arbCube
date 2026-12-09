@@ -1,0 +1,47 @@
+{
+  "weights": {
+    "v_rewired": 0.05,
+    "v_factor": 0.05
+  },
+  "panels": {
+    "validation": {
+      "n": 4000,
+      "accuracy": {
+        "v_rewired": 0.755,
+        "v_factor": 0.7535,
+        "three_ply_classical": 0.7525
+      },
+      "paired": {}
+    },
+    "extra": {
+      "n": 6492,
+      "accuracy": {
+        "v_rewired": 0.6580406654343808,
+        "v_factor": 0.65788662969809,
+        "two_ply_classical": 0.5751694393099199,
+        "three_ply_classical": 0.63909426987061
+      },
+      "paired": {}
+    },
+    "official": {
+      "n": 240,
+      "accuracy": {
+        "v_rewired": 0.6208333333333333,
+        "v_factor": 0.6333333333333333,
+        "two_ply_classical": 0.5375,
+        "three_ply_classical": 0.625
+      },
+      "paired": {}
+    },
+    "fresh": {
+      "n": 12000,
+      "accuracy": {
+        "v_rewired": 0.6476666666666666,
+        "v_factor": 0.6461666666666667,
+        "two_ply_classical": 0.574,
+        "three_ply_classical": 0.6355
+      },
+      "paired": {}
+    }
+  }
+}

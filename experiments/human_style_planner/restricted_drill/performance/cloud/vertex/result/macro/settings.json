@@ -1,0 +1,15 @@
+{
+  "data": "/tmp/tmpmd9i4j8n/macro/data",
+  "out": "/tmp/tmpmd9i4j8n/outputs/macro",
+  "models": [
+    "graph",
+    "shared",
+    "rewired"
+  ],
+  "epochs": 12,
+  "width": 24,
+  "batch": 384,
+  "limit": null,
+  "seed": 7321,
+  "device": "cuda"
+}
