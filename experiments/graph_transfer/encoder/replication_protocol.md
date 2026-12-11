@@ -1,5 +1,0 @@
-# Fresh 5D confirmation
-
-After estimating the topology interaction and the secondary edge-operator interaction on the first 128 cases, freeze all weights, probe choices, search rules, and both fit seeds. Use the first 128 distinct six-turn all-axis target endpoints from the shared sampler with fresh seed 4861934, excluding previous 5D training starts and all previously evaluated 5D starts in the previous study and the new main benchmark. Do not retrain or select models. Apply the original and rewired graph or cycled operators to their corresponding saved encoders and readouts.
-
-Two co-primary estimands on new puzzles: (source intact − source rewired) − (random intact − random rewired); and (source intact − source cycled) − (random intact − random cycled). Resample the 128 independent test endpoints together across both fit seeds for 20,000 bootstrap draws. Report 95% intervals plus Bonferroni simultaneous-family marginal intervals of 97.5% each for the two co-primary contrasts. Use the latter to judge replicated direction. Retain the complete sequences and all unsuccessful trials; replay each success using the independent forward permutation implementation.

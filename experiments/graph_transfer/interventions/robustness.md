@@ -1,5 +1,0 @@
-# Sensitivity across all matched permutations
-
-After seeing the primary 3D and 4D findings, run a robustness check on the preexisting seed-zero 3D model. Keep the same 128 states, budgets and full-solve outcome in each dimension. Conjugate the 3×3 grid by all 4! × 4! simultaneous relabelings of its corners and boundary noncorners. Deduplicate adjacency matrices. Of the 72 distinct layouts, eight retain exactly six of the twelve genuine undirected edges, including the primary rewire. Evaluate all eight to match the original intervention severity exactly. Average over this finite family within each case, then bootstrap paired cases. This follow-up checks sensitivity to which specific six edges were kept.
-
-After the seed-zero results were available, repeat the exhaustive eight-layout check on seeds one and two. Report results both by seed and averaged across the original three fixed checkpoints. All resampling keeps layouts and checkpoints together within the original endpoint. The latter analysis checks the influence of training-seed heterogeneity on the initially selected seed-zero sensitivity probe.
