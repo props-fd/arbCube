@@ -1,13 +1,25 @@
-# arbCube: which graph connections help a Rubik's Cube coach?
+# How to Cheat at the Rubik's Cube World Championship
 
-CS224W project. Given a 3×3 competition scramble, a graph-guided planner returns the starting grip, named stages and every turn through to a solved cube, in a style learned from 10,089 replay-verified human solves by 418 people.
+**GNNs for finding fast, humanlike solves in real time.** Stanford CS 224W (Machine Learning with Graphs) course project by Zachary Ewing, Bennett McAulay and Peter Mugaba Noertoft.
 
-- [Full report (PDF)](experiments/human_style_planner/report/report.pdf) · [source](experiments/human_style_planner/report/report.md)
-- [Short report (PDF)](experiments/human_style_planner/report/summary.pdf)
-- [Illustrated article (HTML)](experiments/human_style_planner/report/report.html)
-- [Executed PyTorch Geometric tutorial](experiments/human_style_planner/tutorial.ipynb)
+Optimal solvers such as Kociemba's algorithm and DeepCubeA return solutions no person could plan in 15 seconds of inspection. Given a World Cube Association competition scramble, our planner returns at most eight named CFOP stages (cross, four corner–edge pairs, last layer) that solve the cube, read like an expert human solve, and arrive in under 2 seconds on a laptop CPU. It solved all 240 official scrambles we tested.
 
-All code, data, trained models, results and reproduction instructions are in [`experiments/human_style_planner/`](experiments/human_style_planner/README.md). Commands in that guide run from that directory.
+All code, data, trained models, results and solution sequences are in [`experiments/human_style_planner/`](experiments/human_style_planner/README.md). Run the commands below from that directory.
+
+## Where each part of the report lives
+
+| Report section | Code, results and instructions |
+|---|---|
+| Datasets: 10,089 human solve reconstructions from 418 people and the PyG `InMemoryDataset` | [Data and loader](experiments/human_style_planner/data/README.md) |
+| Datasets: two-face drills with exact labels | [Drill generation and split audit](experiments/human_style_planner/restricted_drill/performance/data/README.md) |
+| Model 1: Four-Macro Move-Tree GNN and route training | [Move-tree policies and matched comparisons](experiments/human_style_planner/restricted_drill/performance/route_policy/README.md) |
+| Model 2: Six-Piece Pattern-Distance GNN | [Pattern-distance models](experiments/human_style_planner/restricted_drill/performance/mixed/README.md) · [All drill results](experiments/human_style_planner/restricted_drill/performance/README.md) |
+| Model 3: sticker R-GCN ablations, architecture comparison and GNNExplainer | [Model experiments](experiments/human_style_planner/model/README.md) |
+| Model 3: Corner–Edge Pair GNN and human move prediction | [Pair GNN](experiments/human_style_planner/model/cubie_policy.py) · [Ten-action temporal policy](experiments/human_style_planner/temporal_policy/README.md) · [Piece tracking](experiments/human_style_planner/piece_tracks/README.md) · [Boosted-tree baseline](experiments/human_style_planner/history_tree/README.md) |
+| Generating full solve plans on 240 WCA scrambles | [Full-plan ranking](experiments/human_style_planner/plan_ranking/README.md) · [Stage search](experiments/human_style_planner/temporal_planner/README.md) · [Benchmark](experiments/human_style_planner/extension_benchmark/README.md) |
+| Style judge, Kociemba and DeepCubeA comparisons | [Assessment](experiments/human_style_planner/assessment/README.md) |
+
+Also included: the [preliminary report (PDF)](experiments/human_style_planner/report/report.pdf), its [short version](experiments/human_style_planner/report/summary.pdf) and an [executed PyTorch Geometric tutorial](experiments/human_style_planner/tutorial.ipynb).
 
 ## Quick start
 
