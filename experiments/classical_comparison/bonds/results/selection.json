@@ -1,8 +1,0 @@
-{
-  "classical": "bonds",
-  "graph": "4d_graph",
-  "zero_target": "3d_graph",
-  "node_only": "4d_node+pdb0.35",
-  "pdb": "sum",
-  "hand": "bonds"
-}
