@@ -21,7 +21,7 @@ All code, data, trained models, results and solution sequences are in [`experime
 | Generating full solve plans on 240 WCA scrambles | [Full-plan ranking](experiments/human_style_planner/plan_ranking/README.md) · [Stage search](experiments/human_style_planner/temporal_planner/README.md) · [Benchmark](experiments/human_style_planner/extension_benchmark/README.md) |
 | Style judge, Kociemba and DeepCubeA comparisons | [Assessment](experiments/human_style_planner/assessment/README.md) |
 
-Figure 8 of the final report is drawn by [`report/stage_accuracy_figure.py`](experiments/human_style_planner/report/stage_accuracy_figure.py) from `action_effect/results/metrics.json`.
+Figure 7 of the final report is drawn by [`report/physical_pairs_tall_figure.py`](experiments/human_style_planner/report/physical_pairs_tall_figure.py), and Figure 8 by [`report/stage_accuracy_figure.py`](experiments/human_style_planner/report/stage_accuracy_figure.py) from `action_effect/results/metrics.json`.
 
 Also included: the [preliminary report (PDF)](experiments/human_style_planner/report/report.pdf), its [short version](experiments/human_style_planner/report/summary.pdf) and an [executed PyTorch Geometric tutorial](experiments/human_style_planner/tutorial.ipynb).
 
